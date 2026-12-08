@@ -121,7 +121,7 @@ export async function meiliSearch(q: string, lat?: number, lng?: number): Promis
       q: normalize(q),
       limit: 200,
       attributesToRetrieve: ["id"],
-      ...(lat != null && lng != null ? { sort: [`_geo(${lat},${lng}):asc`] } : {}),
+      ...(lat != null && lng != null ? { sort: [`_geoPoint(${lat},${lng}):asc`] } : {}),
     }),
   });
   return res.hits.map((h) => h.id);

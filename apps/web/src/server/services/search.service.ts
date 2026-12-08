@@ -1,4 +1,5 @@
 import { normalize } from "@wajha/search-normalize";
+import { cached, cacheVersion } from "@/lib/cache";
 import { meiliSearch } from "@/lib/meili";
 import {
   findBranchesByBrandsOrCategories, findBranchesByIds, findDictionarySources, type GeoFilter,
@@ -25,7 +26,7 @@ async function rankAll(input: SearchInput): Promise<BranchHit[]> {
   if (!normalize(input.q)) return [];
   let ids: string[];
   try {
-    ids = await meiliSearch(input.q, input.lat, input.lng);
+    ids = await rankedIds(input);
   } catch (e) {
     console.warn("meilisearch unavailable, falling back to postgres:", (e as Error).message);
     return fallbackSearch(input);
@@ -34,6 +35,19 @@ async function rankAll(input: SearchInput): Promise<BranchHit[]> {
   const rows = await findBranchesByIds(ids, input);
   const order = new Map(ids.map((id, i) => [id, i]));
   return rows.sort((a, b) => order.get(a.id)! - order.get(b.id)!);
+}
+
+/**
+ * Only Meilisearch's ranking (ids) is cached, never live fields: "open now", minutes to close
+ * and exact distance always come fresh from Postgres. The point is rounded to ~1 km so nearby
+ * users share entries. Branch edits bump the "search" version, invalidating everything at once.
+ */
+async function rankedIds(input: SearchInput): Promise<string[]> {
+  const r = (x?: number) => (x == null ? "" : x.toFixed(2));
+  const lat = input.lat == null ? undefined : Number(r(input.lat));
+  const lng = input.lng == null ? undefined : Number(r(input.lng));
+  const key = `search:${await cacheVersion("search")}:${normalize(input.q)}:${r(lat)}:${r(lng)}`;
+  return cached(key, 300, () => meiliSearch(input.q, lat, lng));
 }
 
 // ---- Fallback when Meilisearch is down: in-memory dictionary + Postgres KNN ----

@@ -6,10 +6,11 @@
 ## التشغيل
 
 ```bash
-docker compose up -d                      # PostGIS:5442, Meilisearch:7700, Valkey:6379, tiles:8080
+docker compose up -d                      # PostGIS:5442, Meilisearch:7700, Valkey:6390, tiles:8080
 npm install
 npm run dev -w @wajha/web                 # http://localhost:3000
 npm run reindex -w @wajha/web             # إعادة بناء فهرس Meilisearch
+npm run worker -w @wajha/web              # المهام الخلفية (مزامنة الفهرس) — شغّله مع dev
 npm test -w @wajha/search-normalize       # اختبارات التطبيع
 npm test -w @wajha/web                    # اختبارات الصلاحيات
 npm run create-user -w @wajha/web -- a@b.com 'Pass12345678' --brand <slug> --role owner
@@ -58,8 +59,11 @@ infra/db/                    # مخطط قاعدة البيانات وبيانا
     - المورد الذي لا يملكه المستخدم يعيد **404** لا 403، حتى لا نكشف وجوده. 403 فقط لحقل ممنوع على مورد يملكه.
     - كلمات المرور: Argon2id فقط. الجلسة: رمز عشوائي في كوكي httpOnly، ونخزن الـ SHA-256 فقط.
     - كل تعديل من لوحة العلامة يُكتب في `audit_log` داخل نفس الـ transaction.
-12. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
-    يجب أن يبقى البحث يعمل عبر fallback. بعد تعديل فرع استدعِ `syncBranches(ids)`.
+12. **Valkey (تخزين مؤقت ومهام):** اختياري دائماً — إن توقف يجب أن يعمل كل شيء بدونه (بدون كاش،
+    محدِّد في الذاكرة، مزامنة مباشرة). لا تخزّن أبداً حقولاً حيّة (مفتوح الآن، المسافة) في الكاش.
+    للإبطال استعمل `bumpCacheVersion(ns)` لا حذف المفاتيح. المنفذ 6390 (6379 لمشروع آخر).
+13. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
+    يجب أن يبقى البحث يعمل عبر fallback. بعد تعديل فرع استدعِ `enqueueMeiliSync(ids)` و`bumpCacheVersion("search")`.
 
 ## قواعد الـ Frontend
 

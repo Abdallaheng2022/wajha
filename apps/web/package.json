@@ -9,12 +9,14 @@
     "lint": "eslint",
     "reindex": "tsx --env-file=.env.local scripts/reindex.mts",
     "create-user": "tsx --env-file=.env.local scripts/create-user.mts",
-    "test": "node --experimental-strip-types --test src/server/auth/permissions.test.ts"
+    "test": "node --experimental-strip-types --test src/server/auth/permissions.test.ts",
+    "worker": "tsx --env-file=.env.local scripts/worker.mts"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
     "@protomaps/basemaps": "^5.7.2",
     "@wajha/search-normalize": "*",
+    "ioredis": "^6.1.1",
     "maplibre-gl": "^6.21.0",
     "next": "16.5.1",
     "pg": "^8.23.1",

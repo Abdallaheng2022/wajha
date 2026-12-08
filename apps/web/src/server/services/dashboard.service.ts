@@ -1,6 +1,7 @@
 import "server-only";
 import { HttpError } from "@/lib/http";
-import { syncBranches } from "@/lib/meili";
+import { bumpCacheVersion } from "@/lib/cache";
+import { enqueueMeiliSync } from "@/server/jobs/meili-sync";
 import { canEditBranch, editableFields } from "@/server/auth/permissions";
 import { findBranchById, findManagedBranches, updateBranchWithAudit } from "@/server/repositories/dashboard.repository";
 import type { SessionUser } from "@/types/auth";
@@ -20,7 +21,8 @@ export async function updateBranch(user: SessionUser, id: string, input: Record<
   if (!Object.keys(changes).length) throw new HttpError(400, "invalid_input", "لا توجد تغييرات");
 
   const updated = await updateBranchWithAudit(user.id, branch, changes);
-  // Keep search in sync; a failure here must not undo a saved edit (reindex fixes it later).
-  syncBranches([id]).catch((e) => console.warn("meili sync failed:", (e as Error).message));
+  // Search is updated in the background; a failure here must not undo a saved edit.
+  await bumpCacheVersion("search");
+  enqueueMeiliSync([id]).catch((e) => console.warn("meili sync failed:", (e as Error).message));
   return updated;
 }

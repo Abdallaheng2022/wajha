@@ -45,4 +45,5 @@ java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey
 - [ ] صفحة الفرع المستقلة + SEO للأحياء
 - [ ] Photon (عنوان ↔ إحداثيات)
 - [x] لوحة العلامة: تسجيل الدخول (Argon2id + جلسات في القاعدة)، صلاحيات owner/branch_manager، تعديل الفرع مع سجل تدقيق — `/login` و`/dashboard`
+- [x] Valkey: كاش لترتيب البحث (5 دقائق)، محدِّد محاولات الدخول، طابور خلفي لمزامنة الفهرس (`npm run worker`)
 - [ ] لوحة العلامة: استيراد Excel، تعديل جماعي، ساعات العمل والعروض

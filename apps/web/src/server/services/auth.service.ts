@@ -7,15 +7,15 @@ import { findUserForLogin } from "@/server/repositories/users.repository";
 
 export async function login(email: string, password: string) {
   const key = email.toLowerCase();
-  const wait = isLocked(key);
+  const wait = await isLocked(key);
   if (wait) throw new HttpError(429, "too_many_attempts", `محاولات كثيرة. حاول بعد ${Math.ceil(wait / 60)} دقيقة`);
 
   const user = await findUserForLogin(key);
   if (!(await verifyPassword(user?.password_hash ?? null, password)) || !user) {
-    recordFailure(key);
+    await recordFailure(key);
     // Same message for wrong email and wrong password.
     throw new HttpError(401, "invalid_credentials", "البريد أو كلمة المرور غير صحيحة");
   }
-  clearFailures(key);
+  await clearFailures(key);
   await startSession(user.id);
 }

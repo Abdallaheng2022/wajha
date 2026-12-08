@@ -6,6 +6,7 @@ const Schema = z.object({
   DATABASE_URL: z.url(),
   MEILI_URL: z.url().default("http://localhost:7700"),
   MEILI_MASTER_KEY: z.string().min(1),
+  REDIS_URL: z.url().default("redis://localhost:6390"),
 });
 
 const parsed = Schema.safeParse(process.env);

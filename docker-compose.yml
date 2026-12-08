@@ -26,7 +26,7 @@ services:
 
   redis:
     image: valkey/valkey:8-alpine
-    ports: ["6379:6379"]
+    ports: ["6390:6379"]   # 6379 is used by another local project
 
   # Serves maps-data/turkey.pmtiles (generate with scripts in README)
   tiles:
