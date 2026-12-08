@@ -40,7 +40,7 @@ java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey
 
 - [x] المرحلة 1: المخطط، PostGIS، `is_open_now` بتوقيت إسطنبول، تطبيع البحث
 - [x] تطبيق Next.js + MapLibre: بحث، تجميع الدبابيس، مفتوح/مغلق، «يغلق بعد X دقيقة»، اتصال/واتساب/اتجاهات
-- [x] `/api/search` (مؤقتاً على Postgres مع تحمّل الأخطاء)، `/api/branches/:id`، `/api/events`
+- [x] `/api/v1/search` (Meilisearch + fallback على Postgres، مع page/limit)، `/api/v1/branches/:id`، `/api/v1/events` — شكل رد موحّد (انظر CLAUDE.md)
 - [x] البحث عبر Meilisearch (مرادفات من جدول الفئات، تحمّل أخطاء، ترتيب بالصلة ثم المسافة) مع رجوع تلقائي إلى Postgres
 - [ ] صفحة الفرع المستقلة + SEO للأحياء
 - [ ] Photon (عنوان ↔ إحداثيات)

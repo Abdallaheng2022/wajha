@@ -1,10 +1,11 @@
 import { normalize } from "@wajha/search-normalize";
 import { db } from "./db";
+import { env } from "./env";
 
 // Meilisearch over plain fetch (no SDK). All text is normalized by the same
 // function at index and query time; synonyms come from the categories table.
-const URL_ = process.env.MEILI_URL ?? "http://localhost:7700";
-const KEY = process.env.MEILI_MASTER_KEY ?? "";
+const URL_ = env.MEILI_URL;
+const KEY = env.MEILI_MASTER_KEY;
 export const INDEX = "branches";
 
 async function meili<T = unknown>(path: string, init: RequestInit = {}): Promise<T> {

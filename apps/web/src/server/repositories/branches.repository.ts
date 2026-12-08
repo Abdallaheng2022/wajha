@@ -1,16 +1,8 @@
-import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
 import { db, LOCAL_NOW } from "@/lib/db";
+import type { BranchDetails } from "@/types/branch";
 
-export async function GET(
-  _req: NextRequest,
-  { params }: { params: Promise<{ id: string }> },
-) {
-  const { id } = await params;
-  if (!z.uuid().safeParse(id).success)
-    return NextResponse.json({ error: "not_found" }, { status: 404 });
-
-  const { rows } = await db.query(
+export async function findBranchDetails(id: string): Promise<BranchDetails | null> {
+  const { rows } = await db.query<BranchDetails>(
     `SELECT b.id, b.name, b.address, ST_X(b.geom) lng, ST_Y(b.geom) lat,
             b.phone, b.whatsapp, b.updated_at,
             r.slug brand_slug, r.name_ar, r.name_tr, r.name_en, r.logo_url,
@@ -31,6 +23,5 @@ export async function GET(
      WHERE b.id = $1 AND b.status = 'active'`,
     [id],
   );
-  if (!rows[0]) return NextResponse.json({ error: "not_found" }, { status: 404 });
-  return NextResponse.json(rows[0]);
+  return rows[0] ?? null;
 }

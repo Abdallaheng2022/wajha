@@ -6,11 +6,12 @@ type StyleSpecification = maplibregl.StyleSpecification;
 import { Protocol } from "pmtiles";
 import { layers, namedFlavor } from "@protomaps/basemaps";
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { BranchHit } from "@/lib/search";
+import type { BranchHit } from "@/types/branch";
+import { publicEnv } from "@/lib/public-env";
 
 const ISTANBUL: [number, number] = [28.97, 41.02];
 const ATTRIBUTION = "© OpenStreetMap contributors";
-const PMTILES_URL = process.env.NEXT_PUBLIC_PMTILES_URL;
+const PMTILES_URL = publicEnv.PMTILES_URL;
 
 let protocolAdded = false;
 
@@ -63,7 +64,7 @@ export default function BranchMap({
   const map = useRef<maplibregl.Map | null>(null);
   const userMarker = useRef<maplibregl.Marker | null>(null);
   const onSelectRef = useRef(onSelect);
-  onSelectRef.current = onSelect;
+  useEffect(() => { onSelectRef.current = onSelect; }, [onSelect]);
 
   useEffect(() => {
     if (!protocolAdded) {
