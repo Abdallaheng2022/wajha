@@ -1,11 +1,11 @@
-# Şube · شُبَه
+# Wajha · وِجهة
 
 كل فروع العلامة في حيّك، على خريطة واحدة — بلا خدمات Google.
 
 ## البنية
 
 ```
-sube/
+wajha/
 ├── docker-compose.yml          PostGIS · Meilisearch · Valkey · Nginx (PMTiles)
 ├── infra/db/                   المخطط (001) وبيانات تجريبية (002) — تُحمَّل تلقائياً أول تشغيل
 ├── packages/search-normalize/  تطبيع النص العربي/التركي للبحث (§8)
@@ -19,9 +19,9 @@ sube/
 cp .env.example .env
 docker compose up -d                 # قاعدة البيانات على المنفذ 5442
 npm install
-npm test --workspace @sube/search-normalize
-npm run reindex --workspace @sube/web   # بناء فهرس Meilisearch من القاعدة
-npm run dev --workspace @sube/web       # http://localhost:3000
+npm test --workspace @wajha/search-normalize
+npm run reindex --workspace @wajha/web   # بناء فهرس Meilisearch من القاعدة
+npm run dev --workspace @wajha/web       # http://localhost:3000
 ```
 
 ## تجهيز الخرائط (مرة واحدة)

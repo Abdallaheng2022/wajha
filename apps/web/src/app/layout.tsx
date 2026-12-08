@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "شُبَه · Şube — كل الفروع على خريطة واحدة",
+  title: "وِجهة · Wajha — كل الفروع على خريطة واحدة",
   description: "ابحث عن شاورما أو صيدلية أو أي علامة، وشاهد كل فروعها في حيّك والفرع المفتوح الآن.",
 };
 

@@ -1,5 +1,5 @@
 {
-  "name": "sube",
+  "name": "wajha",
   "private": true,
   "workspaces": ["apps/*", "packages/*"],
   "scripts": {

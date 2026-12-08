@@ -68,7 +68,7 @@ export default function Home() {
     <main className="flex h-dvh flex-col md:flex-row">
       <aside className="z-10 flex max-h-[55dvh] flex-col bg-white shadow-lg md:max-h-none md:w-[420px]">
         <header className="bg-brand px-4 pb-4 pt-3 text-white">
-          <h1 className="mb-3 text-xl font-bold">شُبَه <span className="text-sm font-normal opacity-70">· Şube</span></h1>
+          <h1 className="mb-3 text-xl font-bold">وِجهة <span className="text-sm font-normal opacity-70">· Wajha</span></h1>
           <form onSubmit={(e) => { e.preventDefault(); search(q, pos, openNow); }} className="flex gap-2">
             <input
               value={q} onChange={(e) => setQ(e.target.value)} autoFocus

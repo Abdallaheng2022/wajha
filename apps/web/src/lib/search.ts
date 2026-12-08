@@ -1,4 +1,4 @@
-import { normalize } from "@sube/search-normalize";
+import { normalize } from "@wajha/search-normalize";
 import { db, LOCAL_NOW } from "./db";
 import { meiliSearch } from "./meili";
 

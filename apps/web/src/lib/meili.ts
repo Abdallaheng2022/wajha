@@ -1,4 +1,4 @@
-import { normalize } from "@sube/search-normalize";
+import { normalize } from "@wajha/search-normalize";
 import { db } from "./db";
 
 // Meilisearch over plain fetch (no SDK). All text is normalized by the same

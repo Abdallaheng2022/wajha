@@ -1,4 +1,4 @@
--- Şube schema (plan §7). Brand data is kept separate from OSM data (ODbL §5).
+-- Wajha schema (plan §7). Brand data is kept separate from OSM data (ODbL §5).
 CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
