@@ -1,0 +1,46 @@
+# Şube · شُبَه
+
+كل فروع العلامة في حيّك، على خريطة واحدة — بلا خدمات Google.
+
+## البنية
+
+```
+sube/
+├── docker-compose.yml          PostGIS · Meilisearch · Valkey · Nginx (PMTiles)
+├── infra/db/                   المخطط (001) وبيانات تجريبية (002) — تُحمَّل تلقائياً أول تشغيل
+├── packages/search-normalize/  تطبيع النص العربي/التركي للبحث (§8)
+├── apps/web/                   Next.js 16: الواجهة + API (بحث، فرع، أحداث مجهولة)
+└── maps-data/                  turkey.pmtiles (غير محفوظ في git)
+```
+
+## التشغيل
+
+```bash
+cp .env.example .env
+docker compose up -d                 # قاعدة البيانات على المنفذ 5442
+npm install
+npm test --workspace @sube/search-normalize
+npm run dev --workspace @sube/web   # http://localhost:3000
+```
+
+## تجهيز الخرائط (مرة واحدة)
+
+```bash
+cd maps-data
+wget https://download.geofabrik.de/europe/turkey-latest.osm.pbf
+wget https://github.com/onthegomap/planetiler/releases/latest/download/planetiler.jar
+java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey.pmtiles
+# تُخدَم على http://localhost:8080/turkey.pmtiles
+```
+
+يجب أن تظهر نسبة «© OpenStreetMap contributors» على كل خريطة (ODbL).
+
+## خارطة الطريق
+
+- [x] المرحلة 1: المخطط، PostGIS، `is_open_now` بتوقيت إسطنبول، تطبيع البحث
+- [x] تطبيق Next.js + MapLibre: بحث، تجميع الدبابيس، مفتوح/مغلق، «يغلق بعد X دقيقة»، اتصال/واتساب/اتجاهات
+- [x] `/api/search` (مؤقتاً على Postgres مع تحمّل الأخطاء)، `/api/branches/:id`، `/api/events`
+- [ ] نقل البحث إلى Meilisearch مع المرادفات
+- [ ] صفحة الفرع المستقلة + SEO للأحياء
+- [ ] Photon (عنوان ↔ إحداثيات)
+- [ ] لوحة العلامة: تسجيل الدخول (Argon2id)، استيراد Excel، تعديل جماعي

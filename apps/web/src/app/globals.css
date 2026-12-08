@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0f4c5c;
+  --color-accent: #e8651a;
+  /* System fonts only: no Google Fonts requests */
+  --font-sans: "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1f2937;
+}

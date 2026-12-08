@@ -1,0 +1,10 @@
+{
+  "name": "sube",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "test": "npm test --workspaces --if-present"
+  }
+}
