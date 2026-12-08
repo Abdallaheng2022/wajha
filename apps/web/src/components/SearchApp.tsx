@@ -1,13 +1,18 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useState } from "react";
+import Link from "next/link";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ResultList } from "@/components/ResultList";
-import { SearchHeader } from "@/components/SearchHeader";
+import { SearchBox } from "@/components/SearchBox";
+import { Logo } from "@/components/ui/Logo";
 import { ApiClientError, searchBranches, trackEvent } from "@/lib/api-client";
 import type { BranchHit } from "@/types/branch";
 
-const BranchMap = dynamic(() => import("@/components/BranchMap"), { ssr: false });
+const BranchMap = dynamic(() => import("@/components/BranchMap"), {
+  ssr: false,
+  loading: () => <div className="size-full bg-[#eef0f2]" />,
+});
 
 type Pos = { lat: number; lng: number };
 
@@ -15,58 +20,90 @@ export function SearchApp() {
   const [q, setQ] = useState("");
   const [openNow, setOpenNow] = useState(false);
   const [pos, setPos] = useState<Pos | null>(null);
+  const [locating, setLocating] = useState(false);
   const [results, setResults] = useState<BranchHit[] | null>(null);
   const [total, setTotal] = useState(0);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
+  const [sheetOpen, setSheetOpen] = useState(true); // mobile bottom sheet
+  const reqId = useRef(0);
 
   const search = useCallback(async (query: string, p: Pos | null, open: boolean) => {
-    if (!query.trim()) return;
+    if (!query.trim()) { setResults(null); setError(null); return; }
+    const id = ++reqId.current; // ignore out-of-order responses while typing
     setLoading(true);
     setError(null);
     try {
       const res = await searchBranches({ q: query, lat: p?.lat, lng: p?.lng, openNow: open });
+      if (id !== reqId.current) return;
       setResults(res.data);
       setTotal(res.meta.total);
       setSelected(null);
+      setSheetOpen(true);
     } catch (e) {
-      setError(e instanceof ApiClientError ? e.message : "تعذّر البحث، حاول مرة أخرى");
+      if (id === reqId.current) setError(e instanceof ApiClientError ? e.message : "تعذّر البحث، تحقق من الاتصال");
     } finally {
-      setLoading(false);
+      if (id === reqId.current) setLoading(false);
     }
   }, []);
 
+  // Shareable links: /?q=شاورما opens with that search.
+  useEffect(() => {
+    const initial = new URLSearchParams(location.search).get("q");
+    if (initial) setQ(initial); // eslint-disable-line react-hooks/set-state-in-effect
+  }, []);
+
+  // Search as you type (debounced).
+  useEffect(() => {
+    const t = setTimeout(() => search(q, pos, openNow), 350);
+    return () => clearTimeout(t);
+  }, [q, pos, openNow, search]);
+
   // Location is asked only on the user's tap (explicit consent, KVKK); never stored server-side.
-  const locate = () =>
+  const locate = () => {
+    if (pos) { setPos(null); return; }
+    setLocating(true);
     navigator.geolocation.getCurrentPosition(
-      (g) => {
-        const p = { lat: g.coords.latitude, lng: g.coords.longitude };
-        setPos(p);
-        if (q) search(q, p, openNow);
-      },
-      () => setError("تعذّر تحديد موقعك. يمكنك البحث بدونه."),
+      (g) => { setPos({ lat: g.coords.latitude, lng: g.coords.longitude }); setLocating(false); },
+      () => { setError("تعذّر تحديد موقعك. اسمح للمتصفح بالوصول للموقع أو ابحث بدونه."); setLocating(false); },
       { enableHighAccuracy: true, timeout: 10_000 },
     );
+  };
 
-  const select = (id: string) => { setSelected(id); trackEvent("view", id); };
+  const select = (id: string) => { setSelected(id); setSheetOpen(true); trackEvent("view", id); };
+  const pick = (c: string) => setQ(c);
 
   return (
-    <main className="flex h-dvh flex-col md:flex-row">
-      <aside className="z-10 flex max-h-[55dvh] flex-col bg-white shadow-lg md:max-h-none md:w-[420px]">
-        <SearchHeader
-          q={q} onQChange={setQ} onSubmit={() => search(q, pos, openNow)}
-          hasLocation={!!pos} onLocate={locate}
-          openNow={openNow} onOpenNowChange={(v) => { setOpenNow(v); if (q) search(q, pos, v); }}
-        />
-        <div className="flex-1 overflow-y-auto">
-          <ResultList results={results} total={total} loading={loading} error={error}
-            selectedId={selected} onSelect={select} />
+    <main className="relative h-dvh overflow-hidden">
+      <div className="absolute inset-0">
+        <BranchMap branches={results ?? []} selectedId={selected} userPos={pos} onSelect={select} />
+      </div>
+
+      {/* Desktop: floating side panel. Mobile: bottom sheet. */}
+      <aside
+        className={`absolute z-10 flex flex-col bg-white shadow-2xl
+          max-md:inset-x-0 max-md:bottom-0 max-md:rounded-t-3xl max-md:transition-[max-height] max-md:duration-300
+          ${sheetOpen ? "max-md:max-h-[72dvh]" : "max-md:max-h-[11.5rem]"}
+          md:start-4 md:top-4 md:bottom-4 md:w-[400px] md:rounded-3xl`}>
+        <button type="button" onClick={() => setSheetOpen((v) => !v)} aria-label={sheetOpen ? "تصغير القائمة" : "توسيع القائمة"}
+          className="mx-auto mt-2 h-1.5 w-12 shrink-0 rounded-full bg-gray-300 md:hidden" />
+        <div className="shrink-0 border-b border-gray-100 p-4 pb-3 max-md:pt-2">
+          <div className="mb-3 flex items-center justify-between max-md:hidden">
+            <Logo />
+            <Link href="/login" className="text-xs font-medium text-gray-500 hover:text-brand">لأصحاب العلامات</Link>
+          </div>
+          <SearchBox
+            q={q} onQChange={setQ} onSubmit={() => search(q, pos, openNow)} onFocus={() => setSheetOpen(true)}
+            hasLocation={!!pos} locating={locating} onLocate={locate}
+            openNow={openNow} onOpenNowChange={setOpenNow}
+          />
+        </div>
+        <div className="scroll-thin min-h-0 flex-1 overflow-y-auto bg-gray-50/60">
+          <ResultList query={q} results={results} total={total} loading={loading} error={error}
+            selectedId={selected} onSelect={select} onPick={pick} onRetry={() => search(q, pos, openNow)} />
         </div>
       </aside>
-      <section className="relative flex-1" aria-label="الخريطة">
-        <BranchMap branches={results ?? []} selectedId={selected} userPos={pos} onSelect={select} />
-      </section>
     </main>
   );
 }

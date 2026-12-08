@@ -1,36 +1,66 @@
+import { useEffect, useRef } from "react";
 import { ButtonLink } from "@/components/ui/Button";
+import { Icon } from "@/components/ui/Icon";
 import { OpenBadge } from "@/components/OpenBadge";
 import { trackEvent } from "@/lib/api-client";
-import { formatDistance, geoHref, telHref, whatsappHref } from "@/lib/format";
+import { directionsHref, formatDistance, telHref, whatsappHref } from "@/lib/format";
 import type { BranchHit } from "@/types/branch";
 
 type Props = { branch: BranchHit; selected: boolean; onSelect: (id: string) => void };
 
 export function BranchCard({ branch: b, selected, onSelect }: Props) {
+  const ref = useRef<HTMLLIElement>(null);
+  // When picked from the map, bring the card into view.
+  useEffect(() => {
+    if (selected) ref.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, [selected]);
+
+  const distance = formatDistance(b.distance_m);
   return (
-    <li className={`border-b ${selected ? "bg-amber-50" : ""}`}>
+    <li ref={ref}
+      className={`rounded-2xl border bg-white transition ${selected ? "border-brand shadow-md ring-1 ring-brand" : "border-gray-100 hover:border-gray-200 hover:shadow-sm"}`}>
       <button type="button" onClick={() => onSelect(b.id)} aria-expanded={selected}
-        className="block w-full px-4 py-3 text-start hover:bg-gray-50">
-        <span className="flex items-baseline justify-between gap-2">
-          <span className="font-semibold">
-            {b.brand_name}
-            {b.verified && <span title="بيانات من العلامة نفسها" className="ms-1 text-sm text-green-600">✓ موثّق</span>}
-          </span>
-          <span className="shrink-0 text-sm text-gray-500" dir="ltr">{formatDistance(b.distance_m)}</span>
+        className="flex w-full items-start gap-3 p-3.5 text-start">
+        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-lg font-bold text-brand">
+          {b.brand_name.trim().charAt(0)}
         </span>
-        <span className="block text-sm text-gray-600">{b.name} · {b.address}</span>
-        <span className="mt-1 block text-sm"><OpenBadge branch={b} /></span>
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center gap-1.5">
+            <span className="truncate font-semibold text-gray-900">{b.brand_name}</span>
+            {b.verified && (
+              <span title="بيانات من العلامة نفسها" className="grid size-4 shrink-0 place-items-center rounded-full bg-brand text-white">
+                <Icon name="check" className="size-3" />
+              </span>
+            )}
+          </span>
+          <span className="mt-0.5 block truncate text-sm text-gray-500">{b.name} · {b.address}</span>
+          <span className="mt-2 flex items-center gap-2">
+            <OpenBadge branch={b} />
+            {distance && (
+              <span className="inline-flex items-center gap-1 text-xs text-gray-500" dir="ltr">
+                {distance}<Icon name="pin" className="size-3.5" />
+              </span>
+            )}
+          </span>
+        </span>
       </button>
       {selected && (
-        <div className="flex gap-2 px-4 pb-3">
-          {b.phone && <ButtonLink href={telHref(b.phone)} onClick={() => trackEvent("call", b.id)}>اتصال</ButtonLink>}
+        <div className="flex gap-2 border-t border-gray-100 p-3">
+          <ButtonLink variant="primary" href={directionsHref(b.lat, b.lng)} target="_blank" rel="noopener"
+            onClick={() => trackEvent("directions", b.id)}>
+            <Icon name="route" className="size-4" />الاتجاهات
+          </ButtonLink>
+          {b.phone && (
+            <ButtonLink variant="outline" href={telHref(b.phone)} onClick={() => trackEvent("call", b.id)}>
+              <Icon name="phone" className="size-4" />اتصال
+            </ButtonLink>
+          )}
           {b.whatsapp && (
             <ButtonLink variant="success" href={whatsappHref(b.whatsapp)} target="_blank" rel="noopener"
-              onClick={() => trackEvent("whatsapp", b.id)}>واتساب</ButtonLink>
+              onClick={() => trackEvent("whatsapp", b.id)}>
+              <Icon name="chat" className="size-4" />واتساب
+            </ButtonLink>
           )}
-          <ButtonLink variant="outline" href={geoHref(b.lat, b.lng)} onClick={() => trackEvent("directions", b.id)}>
-            اتجاهات
-          </ButtonLink>
         </div>
       )}
     </li>
