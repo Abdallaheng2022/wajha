@@ -1,0 +1,38 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { canEditBranch, editableFields } from "./permissions.ts";
+import type { SessionUser } from "../../types/auth.ts";
+
+const BRAND = "brand-a", OTHER = "brand-b";
+const b1 = { id: "b1", brand_id: BRAND }, b2 = { id: "b2", brand_id: BRAND }, x = { id: "x", brand_id: OTHER };
+const user = (p: Partial<SessionUser>): SessionUser => ({ id: "u", email: "u@x", is_admin: false, memberships: [], ...p });
+
+test("admin can edit any branch and status", () => {
+  const u = user({ is_admin: true });
+  assert.ok(canEditBranch(u, x));
+  assert.ok(editableFields(u, OTHER).includes("status"));
+});
+
+test("owner edits only their brand's branches", () => {
+  const u = user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] });
+  assert.ok(canEditBranch(u, b1) && canEditBranch(u, b2));
+  assert.equal(canEditBranch(u, x), false);
+  assert.ok(editableFields(u, BRAND).includes("status"));
+});
+
+test("branch manager edits only listed branches and not status", () => {
+  const u = user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1"] }] });
+  assert.ok(canEditBranch(u, b1));
+  assert.equal(canEditBranch(u, b2), false);
+  assert.equal(canEditBranch(u, x), false);
+  assert.equal(editableFields(u, BRAND).includes("status"), false);
+});
+
+test("branch manager with null branch_ids gets nothing", () => {
+  const u = user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: null }] });
+  assert.equal(canEditBranch(u, b1), false);
+});
+
+test("user without membership gets nothing", () => {
+  assert.equal(canEditBranch(user({}), b1), false);
+});

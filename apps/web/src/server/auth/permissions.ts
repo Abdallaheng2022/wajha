@@ -1,0 +1,22 @@
+import type { SessionUser } from "../../types/auth.ts";
+
+// Pure authorization rules (no I/O) so they are easy to unit-test.
+//  - admin: everything
+//  - owner: every branch of brands they own
+//  - branch_manager: only the branches listed in branch_ids (null = none)
+
+export function canEditBranch(user: SessionUser, branch: { id: string; brand_id: string }): boolean {
+  if (user.is_admin) return true;
+  const m = user.memberships.find((x) => x.brand_id === branch.brand_id);
+  if (!m) return false;
+  if (m.role === "owner") return true;
+  return m.branch_ids?.includes(branch.id) ?? false;
+}
+
+/** Fields each role may change. Managers cannot hide/close a branch; that is an owner decision. */
+export function editableFields(user: SessionUser, brandId: string): readonly string[] {
+  const base = ["name", "address", "phone", "whatsapp"] as const;
+  if (user.is_admin) return [...base, "status"];
+  const m = user.memberships.find((x) => x.brand_id === brandId);
+  return m?.role === "owner" ? [...base, "status"] : base;
+}

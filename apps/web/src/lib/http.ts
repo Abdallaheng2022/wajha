@@ -44,3 +44,10 @@ export const Pagination = z.object({
   page: z.coerce.number().int().min(1).default(1),
   limit: z.coerce.number().int().min(1).max(100).default(20),
 });
+
+/** CSRF defence-in-depth for cookie-authenticated mutations: the Origin must match this host. */
+export function assertSameOrigin(req: Request) {
+  const origin = req.headers.get("origin");
+  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host");
+  if (!origin || new URL(origin).host !== host) throw new HttpError(403, "bad_origin", "طلب من مصدر غير مسموح");
+}

@@ -44,4 +44,5 @@ java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey
 - [x] البحث عبر Meilisearch (مرادفات من جدول الفئات، تحمّل أخطاء، ترتيب بالصلة ثم المسافة) مع رجوع تلقائي إلى Postgres
 - [ ] صفحة الفرع المستقلة + SEO للأحياء
 - [ ] Photon (عنوان ↔ إحداثيات)
-- [ ] لوحة العلامة: تسجيل الدخول (Argon2id)، استيراد Excel، تعديل جماعي
+- [x] لوحة العلامة: تسجيل الدخول (Argon2id + جلسات في القاعدة)، صلاحيات owner/branch_manager، تعديل الفرع مع سجل تدقيق — `/login` و`/dashboard`
+- [ ] لوحة العلامة: استيراد Excel، تعديل جماعي، ساعات العمل والعروض

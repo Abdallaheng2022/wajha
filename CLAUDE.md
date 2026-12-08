@@ -11,6 +11,8 @@ npm install
 npm run dev -w @wajha/web                 # http://localhost:3000
 npm run reindex -w @wajha/web             # إعادة بناء فهرس Meilisearch
 npm test -w @wajha/search-normalize       # اختبارات التطبيع
+npm test -w @wajha/web                    # اختبارات الصلاحيات
+npm run create-user -w @wajha/web -- a@b.com 'Pass12345678' --brand <slug> --role owner
 npx tsc --noEmit -p apps/web              # فحص الأنواع — شغّله قبل كل commit
 ```
 
@@ -49,7 +51,14 @@ infra/db/                    # مخطط قاعدة البيانات وبيانا
 9. **قاعدة البيانات:** نبقى على `pg` + SQL. **لا Prisma** — لا يدعم استعلامات PostGIS.
    أي تغيير في المخطط = ملف جديد مرقّم في `infra/db/` (لا تعدّل ملفاً قديماً).
 10. **الخصوصية (KVKK):** الأحداث مجهولة: لا IP، لا معرّف مستخدم، لا إحداثيات دقيقة.
-11. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
+11. **تسجيل الدخول والصلاحيات:**
+    - كل مسار محمي يبدأ بـ `requireUser()` من `server/auth/session.ts`، وكل طلب يغيّر بيانات يبدأ بـ `assertSameOrigin(req)`.
+    - قرار الصلاحية في `server/auth/permissions.ts` فقط (دوال نقية لها اختبارات). أي قاعدة جديدة تُضاف هناك مع اختبارها.
+    - `proxy.ts` للتوجيه فقط وليس حماية. لا تعتمد عليه.
+    - المورد الذي لا يملكه المستخدم يعيد **404** لا 403، حتى لا نكشف وجوده. 403 فقط لحقل ممنوع على مورد يملكه.
+    - كلمات المرور: Argon2id فقط. الجلسة: رمز عشوائي في كوكي httpOnly، ونخزن الـ SHA-256 فقط.
+    - كل تعديل من لوحة العلامة يُكتب في `audit_log` داخل نفس الـ transaction.
+12. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
     يجب أن يبقى البحث يعمل عبر fallback. بعد تعديل فرع استدعِ `syncBranches(ids)`.
 
 ## قواعد الـ Frontend

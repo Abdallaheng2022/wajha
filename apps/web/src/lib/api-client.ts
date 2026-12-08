@@ -1,4 +1,5 @@
-import type { ApiErrorBody, ListResponse } from "@/types/api";
+import type { ApiErrorBody, ItemResponse, ListResponse } from "@/types/api";
+import type { ManagedBranch, SessionUser } from "@/types/auth";
 import type { BranchHit, EventType } from "@/types/branch";
 
 const BASE = "/api/v1";
@@ -34,3 +35,16 @@ export function trackEvent(type: EventType, branch_id: string) {
     fetch(`${BASE}/events`, { method: "POST", body, headers: { "content-type": "application/json" }, keepalive: true })
       .catch(() => {});
 }
+
+// ---- Auth & dashboard ----
+
+const json = (method: string, body: unknown): RequestInit =>
+  ({ method, body: JSON.stringify(body), headers: { "content-type": "application/json" } });
+
+export const login = (email: string, password: string) => request<void>("/auth/login", json("POST", { email, password }));
+export const logout = () => request<void>("/auth/logout", { method: "POST" });
+export const getMe = () => request<ItemResponse<SessionUser>>("/auth/me");
+export const listMyBranches = (page = 1, limit = 50) =>
+  request<ListResponse<ManagedBranch>>(`/dashboard/branches?page=${page}&limit=${limit}`);
+export const updateMyBranch = (id: string, changes: Partial<ManagedBranch>) =>
+  request<ItemResponse<ManagedBranch>>(`/dashboard/branches/${id}`, json("PATCH", changes));
