@@ -20,3 +20,8 @@ export function editableFields(user: SessionUser, brandId: string): readonly str
   const m = user.memberships.find((x) => x.brand_id === brandId);
   return m?.role === "owner" ? [...base, "status"] : base;
 }
+
+/** Adding new branches (e.g. Excel import) is an owner decision; managers may only update theirs. */
+export function canCreateBranch(user: SessionUser, brandId: string): boolean {
+  return user.is_admin || user.memberships.some((m) => m.brand_id === brandId && m.role === "owner");
+}

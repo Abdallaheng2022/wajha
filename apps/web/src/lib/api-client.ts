@@ -1,6 +1,7 @@
 import type { ApiErrorBody, ItemResponse, ListResponse } from "@/types/api";
 import type { ManagedBranch, SessionUser } from "@/types/auth";
 import type { BranchHit, EventType } from "@/types/branch";
+import type { BrandOption, ImportPreview } from "@/types/import";
 
 const BASE = "/api/v1";
 
@@ -48,3 +49,15 @@ export const listMyBranches = (page = 1, limit = 50) =>
   request<ListResponse<ManagedBranch>>(`/dashboard/branches?page=${page}&limit=${limit}`);
 export const updateMyBranch = (id: string, changes: Partial<ManagedBranch>) =>
   request<ItemResponse<ManagedBranch>>(`/dashboard/branches/${id}`, json("PATCH", changes));
+
+// ---- Excel import ----
+
+export const listImportBrands = () => request<ListResponse<BrandOption>>("/dashboard/brands");
+export const importTemplateUrl = (brandId: string) => `${BASE}/dashboard/imports/template?brand_id=${encodeURIComponent(brandId)}`;
+export function importBranches(brandId: string, file: File, apply: boolean) {
+  const form = new FormData();
+  form.set("brand_id", brandId);
+  form.set("apply", String(apply));
+  form.set("file", file);
+  return request<ItemResponse<ImportPreview>>("/dashboard/imports", { method: "POST", body: form });
+}

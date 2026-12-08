@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BranchEditRow } from "@/components/BranchEditRow";
+import { ImportPanel } from "@/components/ImportPanel";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { ApiClientError, getMe, listMyBranches, logout } from "@/lib/api-client";
@@ -21,6 +22,7 @@ export function Dashboard() {
   const [reload, setReload] = useState(0);
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
+  const [importing, setImporting] = useState(false);
   const router = useRouter();
 
   useEffect(() => {
@@ -58,10 +60,20 @@ export function Dashboard() {
       </header>
 
       <section className="mx-auto max-w-5xl space-y-5 px-4 py-6">
-        <div>
-          <h1 className="text-2xl font-bold text-brand-900">لوحة العلامة</h1>
-          <p className="mt-1 text-sm text-gray-500">عدّل بيانات فروعك، وتظهر التعديلات في البحث خلال لحظات.</p>
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-bold text-brand-900">لوحة العلامة</h1>
+            <p className="mt-1 text-sm text-gray-500">عدّل بيانات فروعك، وتظهر التعديلات في البحث خلال لحظات.</p>
+          </div>
+          {user && !importing && (
+            <button type="button" onClick={() => setImporting(true)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-brand-100 bg-white px-4 py-2.5 text-sm font-medium text-brand shadow-sm hover:bg-brand-50">
+              <Icon name="upload" className="size-4" /> استيراد من Excel
+            </button>
+          )}
         </div>
+
+        {importing && <ImportPanel onClose={() => setImporting(false)} onApplied={() => setReload((x) => x + 1)} />}
 
         {error && (
           <div role="alert" className="rounded-2xl border border-red-100 bg-white p-6 text-center">

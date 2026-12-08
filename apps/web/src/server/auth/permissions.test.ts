@@ -36,3 +36,11 @@ test("branch manager with null branch_ids gets nothing", () => {
 test("user without membership gets nothing", () => {
   assert.equal(canEditBranch(user({}), b1), false);
 });
+
+test("only owners and admins can create branches", async () => {
+  const { canCreateBranch } = await import("./permissions.ts");
+  assert.ok(canCreateBranch(user({ is_admin: true }), OTHER));
+  assert.ok(canCreateBranch(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), BRAND));
+  assert.equal(canCreateBranch(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), OTHER), false);
+  assert.equal(canCreateBranch(user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1"] }] }), BRAND), false);
+});
