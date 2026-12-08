@@ -20,7 +20,8 @@ cp .env.example .env
 docker compose up -d                 # قاعدة البيانات على المنفذ 5442
 npm install
 npm test --workspace @sube/search-normalize
-npm run dev --workspace @sube/web   # http://localhost:3000
+npm run reindex --workspace @sube/web   # بناء فهرس Meilisearch من القاعدة
+npm run dev --workspace @sube/web       # http://localhost:3000
 ```
 
 ## تجهيز الخرائط (مرة واحدة)
@@ -40,7 +41,7 @@ java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey
 - [x] المرحلة 1: المخطط، PostGIS، `is_open_now` بتوقيت إسطنبول، تطبيع البحث
 - [x] تطبيق Next.js + MapLibre: بحث، تجميع الدبابيس، مفتوح/مغلق، «يغلق بعد X دقيقة»، اتصال/واتساب/اتجاهات
 - [x] `/api/search` (مؤقتاً على Postgres مع تحمّل الأخطاء)، `/api/branches/:id`، `/api/events`
-- [ ] نقل البحث إلى Meilisearch مع المرادفات
+- [x] البحث عبر Meilisearch (مرادفات من جدول الفئات، تحمّل أخطاء، ترتيب بالصلة ثم المسافة) مع رجوع تلقائي إلى Postgres
 - [ ] صفحة الفرع المستقلة + SEO للأحياء
 - [ ] Photon (عنوان ↔ إحداثيات)
 - [ ] لوحة العلامة: تسجيل الدخول (Argon2id)، استيراد Excel، تعديل جماعي

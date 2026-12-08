@@ -1,5 +1,6 @@
 import { normalize } from "@sube/search-normalize";
 import { db, LOCAL_NOW } from "./db";
+import { meiliSearch } from "./meili";
 
 // Interim search over Postgres until Meilisearch indexing lands.
 // Brands + categories are small, so we normalize them in memory and cache.
@@ -73,41 +74,69 @@ export type BranchHit = {
   distance_m: number | null;
 };
 
-export async function searchBranches(opts: {
-  q: string;
-  lat?: number;
-  lng?: number;
-  openNow?: boolean;
-  lang: "ar" | "tr" | "en";
-}): Promise<BranchHit[]> {
+type Opts = { q: string; lat?: number; lng?: number; openNow?: boolean; lang: "ar" | "tr" | "en" };
+
+/** Meilisearch for matching + ranking; Postgres for live fields (open now, distance). */
+export async function searchBranches(opts: Opts): Promise<BranchHit[]> {
+  if (!normalize(opts.q)) return [];
+  let ids: string[];
+  try {
+    ids = await meiliSearch(opts.q, opts.lat, opts.lng);
+  } catch (e) {
+    console.warn("meilisearch unavailable, falling back to postgres:", (e as Error).message);
+    return searchBranchesPg(opts);
+  }
+  if (!ids.length) return [];
+  const rows = await enrich({ ...opts, ids });
+  const order = new Map(ids.map((id, i) => [id, i]));
+  return rows.sort((a, b) => order.get(a.id)! - order.get(b.id)!);
+}
+
+function selectSql(opts: Opts, firstParam: number) {
+  const hasPoint = opts.lat != null && opts.lng != null;
+  const nameCol = { ar: "name_ar", tr: "name_tr", en: "name_en" }[opts.lang];
+  const point = `ST_SetSRID(ST_MakePoint($${firstParam}, $${firstParam + 1}), 4326)`;
+  return {
+    params: hasPoint ? [opts.lng, opts.lat] : [],
+    cols: `b.id, b.name, b.address, ST_X(b.geom) lng, ST_Y(b.geom) lat,
+           b.phone, b.whatsapp, r.slug brand_slug,
+           coalesce(r.${nameCol}, r.name_tr) brand_name,
+           r.verified_at IS NOT NULL verified,
+           is_open_at(b.id, ${LOCAL_NOW}) open_now,
+           minutes_to_close(b.id, ${LOCAL_NOW}) minutes_to_close,
+           ${hasPoint ? `round(ST_Distance(b.geom::geography, ${point}::geography))` : "NULL"}::float distance_m,
+           ${hasPoint ? `b.geom <-> ${point}` : "0"} AS knn`,
+  };
+}
+
+async function enrich(opts: Opts & { ids: string[] }): Promise<BranchHit[]> {
+  const sel = selectSql(opts, 2);
+  const { rows } = await db.query(
+    `SELECT * FROM (SELECT ${sel.cols}
+       FROM branches b JOIN brands r ON r.id = b.brand_id
+       WHERE b.status = 'active' AND b.id = ANY($1::uuid[])) s
+     ${opts.openNow ? "WHERE open_now" : ""}`,
+    [opts.ids, ...sel.params],
+  );
+  return rows.map(({ knn: _k, ...r }) => r as BranchHit);
+}
+
+/** Fallback when Meilisearch is down: in-memory dictionary match + Postgres KNN. */
+async function searchBranchesPg(opts: Opts): Promise<BranchHit[]> {
   const q = normalize(opts.q);
-  if (!q) return [];
   const d = await loadDict();
   const brandIds = d.brands.filter((b) => hit(b.terms, q)).map((b) => b.id);
   const catIds = d.categories.filter((c) => hit(c.terms, q)).map((c) => c.id);
   if (!brandIds.length && !catIds.length) return [];
-
-  const hasPoint = opts.lat != null && opts.lng != null;
-  const nameCol = { ar: "name_ar", tr: "name_tr", en: "name_en" }[opts.lang];
-  const point = `ST_SetSRID(ST_MakePoint($3, $4), 4326)`;
-
+  const sel = selectSql(opts, 3);
   const { rows } = await db.query(
-    `SELECT * FROM (
-       SELECT b.id, b.name, b.address, ST_X(b.geom) lng, ST_Y(b.geom) lat,
-              b.phone, b.whatsapp, r.slug brand_slug,
-              coalesce(r.${nameCol}, r.name_tr) brand_name,
-              r.verified_at IS NOT NULL verified,
-              is_open_at(b.id, ${LOCAL_NOW}) open_now,
-              minutes_to_close(b.id, ${LOCAL_NOW}) minutes_to_close,
-              ${hasPoint ? `round(ST_Distance(b.geom::geography, ${point}::geography))` : "NULL"}::float distance_m
-              ${hasPoint ? `, b.geom <-> ${point} AS knn` : ", 0 AS knn"}
+    `SELECT * FROM (SELECT ${sel.cols}
        FROM branches b JOIN brands r ON r.id = b.brand_id
        WHERE b.status = 'active'
-         AND (r.id = ANY($1::uuid[]) OR r.category_id = ANY($2::int[]))
-     ) s
+         AND (r.id = ANY($1::uuid[]) OR r.category_id = ANY($2::int[]))) s
      ${opts.openNow ? "WHERE open_now" : ""}
      ORDER BY knn, brand_name LIMIT 200`,
-    hasPoint ? [brandIds, catIds, opts.lng, opts.lat] : [brandIds, catIds],
+    [brandIds, catIds, ...sel.params],
   );
   return rows.map(({ knn: _k, ...r }) => r as BranchHit);
 }

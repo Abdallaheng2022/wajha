@@ -6,18 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "reindex": "tsx --env-file=.env.local scripts/reindex.mts"
   },
   "dependencies": {
     "@protomaps/basemaps": "^5.7.2",
+    "@sube/search-normalize": "*",
     "maplibre-gl": "^6.21.0",
     "next": "16.5.1",
     "pg": "^8.23.1",
     "pmtiles": "^4.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zod": "^4.6.7",
-    "@sube/search-normalize": "*"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -28,6 +29,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }
