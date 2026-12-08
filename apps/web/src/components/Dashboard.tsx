@@ -124,7 +124,7 @@ export function Dashboard() {
             ) : (
               <ul className="grid gap-4 lg:grid-cols-2">
                 {shown.map((b) => (
-                  <BranchEditRow key={b.id} branch={b} canChangeStatus={canChangeStatus(b.brand_id)}
+                  <BranchEditRow key={b.id} branch={b} siblings={branches!.filter((x) => x.brand_id === b.brand_id && x.id !== b.id)} canChangeStatus={canChangeStatus(b.brand_id)}
                     onSaved={(nb) => setBranches((xs) => xs!.map((x) => (x.id === nb.id ? nb : x)))} />
                 ))}
               </ul>

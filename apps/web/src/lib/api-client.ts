@@ -2,6 +2,7 @@ import type { ApiErrorBody, ItemResponse, ListResponse } from "@/types/api";
 import type { ManagedBranch, SessionUser } from "@/types/auth";
 import type { BranchHit, EventType } from "@/types/branch";
 import type { BrandOption, ImportPreview } from "@/types/import";
+import type { Schedule } from "@/types/hours";
 
 const BASE = "/api/v1";
 
@@ -61,3 +62,10 @@ export function importBranches(brandId: string, file: File, apply: boolean) {
   form.set("file", file);
   return request<ItemResponse<ImportPreview>>("/dashboard/imports", { method: "POST", body: form });
 }
+
+// ---- Opening hours ----
+
+export const getBranchHours = (id: string) => request<ItemResponse<Schedule>>(`/dashboard/branches/${id}/hours`);
+export const saveBranchHours = (id: string, schedule: Schedule, applyTo: string[] = []) =>
+  request<ItemResponse<{ schedule: Schedule; updated: number }>>(`/dashboard/branches/${id}/hours`,
+    json("PUT", { ...schedule, apply_to: applyTo }));

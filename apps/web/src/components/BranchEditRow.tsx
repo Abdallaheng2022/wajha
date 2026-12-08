@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { HoursDialog } from "@/components/hours/HoursDialog";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { ApiClientError, updateMyBranch } from "@/lib/api-client";
 import type { ManagedBranch } from "@/types/auth";
@@ -12,12 +13,13 @@ const STATUS = {
 } as const;
 
 type Key = "name" | "address" | "phone" | "whatsapp";
-type Props = { branch: ManagedBranch; canChangeStatus: boolean; onSaved: (b: ManagedBranch) => void };
+type Props = { branch: ManagedBranch; siblings: ManagedBranch[]; canChangeStatus: boolean; onSaved: (b: ManagedBranch) => void };
 
-export function BranchEditRow({ branch, canChangeStatus, onSaved }: Props) {
+export function BranchEditRow({ branch, siblings, canChangeStatus, onSaved }: Props) {
   const [draft, setDraft] = useState(branch);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [hours, setHours] = useState(false);
 
   const keys: (keyof ManagedBranch)[] = ["name", "address", "phone", "whatsapp", ...(canChangeStatus ? ["status" as const] : [])];
   const changes = Object.fromEntries(keys.filter((k) => (draft[k] ?? "") !== (branch[k] ?? "")).map((k) => [k, draft[k]]));
@@ -88,6 +90,10 @@ export function BranchEditRow({ branch, canChangeStatus, onSaved }: Props) {
             {msg.ok && <Icon name="check" className="size-4" />}{msg.text}
           </span>
         )}
+        <button type="button" onClick={() => setHours(true)}
+          className="inline-flex items-center gap-1.5 rounded-xl border border-gray-200 px-3 py-2 text-sm text-gray-700 hover:bg-gray-50">
+          <Icon name="clock" className="size-4" /> ساعات العمل
+        </button>
         <div className="ms-auto flex gap-2">
           {dirty && !busy && (
             <button type="button" onClick={() => { setDraft(branch); setMsg(null); }}
@@ -99,6 +105,7 @@ export function BranchEditRow({ branch, canChangeStatus, onSaved }: Props) {
           </button>
         </div>
       </div>
+      {hours && <HoursDialog branch={branch} siblings={siblings} onClose={() => setHours(false)} />}
     </li>
   );
 }
