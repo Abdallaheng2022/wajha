@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BranchEditRow } from "@/components/BranchEditRow";
 import { ImportPanel } from "@/components/ImportPanel";
+import { OffersPanel } from "@/components/offers/OffersPanel";
+import { Tabs } from "@/components/ui/Tabs";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { ApiClientError, getMe, listMyBranches, logout } from "@/lib/api-client";
@@ -23,6 +25,7 @@ export function Dashboard() {
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
   const [importing, setImporting] = useState(false);
+  const [tab, setTab] = useState<"branches" | "offers">("branches");
   const router = useRouter();
 
   useEffect(() => {
@@ -34,6 +37,9 @@ export function Dashboard() {
   // Mirrors server rule (permissions.editableFields); the server re-checks on save.
   const canChangeStatus = (brandId: string) =>
     !!user && (user.is_admin || user.memberships.some((m) => m.brand_id === brandId && m.role === "owner"));
+
+  // Brands whose offers this user manages (owners/admins), named from the branch list.
+  const offerBrands = [...new Map((branches ?? []).filter((b) => canChangeStatus(b.brand_id)).map((b) => [b.brand_id, { id: b.brand_id, name: b.brand_name }])).values()];
 
   const count = (s: Filter) => branches?.filter((b) => s === "all" || b.status === s).length ?? 0;
   const shown = useMemo(() => {
@@ -65,7 +71,7 @@ export function Dashboard() {
             <h1 className="text-2xl font-bold text-brand-900">لوحة العلامة</h1>
             <p className="mt-1 text-sm text-gray-500">عدّل بيانات فروعك، وتظهر التعديلات في البحث خلال لحظات.</p>
           </div>
-          {user && !importing && (
+          {user && !importing && tab === "branches" && (
             <button type="button" onClick={() => setImporting(true)}
               className="inline-flex items-center gap-1.5 rounded-xl border border-brand-100 bg-white px-4 py-2.5 text-sm font-medium text-brand shadow-sm hover:bg-brand-50">
               <Icon name="upload" className="size-4" /> استيراد من Excel
@@ -73,7 +79,13 @@ export function Dashboard() {
           )}
         </div>
 
-        {importing && <ImportPanel onClose={() => setImporting(false)} onApplied={() => setReload((x) => x + 1)} />}
+        {offerBrands.length > 0 && (
+          <Tabs value={tab} onChange={setTab} items={[["branches", "الفروع", "store"], ["offers", "العروض", "tag"]]} />
+        )}
+
+        {tab === "offers" && branches && <OffersPanel brands={offerBrands} branches={branches} />}
+
+        {tab === "branches" && importing && <ImportPanel onClose={() => setImporting(false)} onApplied={() => setReload((x) => x + 1)} />}
 
         {error && (
           <div role="alert" className="rounded-2xl border border-red-100 bg-white p-6 text-center">
@@ -97,7 +109,7 @@ export function Dashboard() {
           </div>
         )}
 
-        {branches && branches.length > 0 && (
+        {tab === "branches" && branches && branches.length > 0 && (
           <>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {FILTERS.map((f) => (

@@ -3,6 +3,7 @@ import type { ManagedBranch, SessionUser } from "@/types/auth";
 import type { BranchHit, EventType } from "@/types/branch";
 import type { BrandOption, ImportPreview } from "@/types/import";
 import type { Schedule } from "@/types/hours";
+import type { Offer, OfferInput } from "@/types/offer";
 
 const BASE = "/api/v1";
 
@@ -69,3 +70,13 @@ export const getBranchHours = (id: string) => request<ItemResponse<Schedule>>(`/
 export const saveBranchHours = (id: string, schedule: Schedule, applyTo: string[] = []) =>
   request<ItemResponse<{ schedule: Schedule; updated: number }>>(`/dashboard/branches/${id}/hours`,
     json("PUT", { ...schedule, apply_to: applyTo }));
+
+// ---- Offers ----
+
+export const listOffers = (brandId: string, page = 1, limit = 50) =>
+  request<ListResponse<Offer>>(`/dashboard/offers?brand_id=${encodeURIComponent(brandId)}&page=${page}&limit=${limit}`);
+export const createOffer = (brandId: string, o: OfferInput) =>
+  request<ItemResponse<Offer>>("/dashboard/offers", json("POST", { brand_id: brandId, ...o }));
+export const updateOffer = (id: string, o: Partial<OfferInput>) =>
+  request<ItemResponse<Offer>>(`/dashboard/offers/${id}`, json("PATCH", o));
+export const deleteOffer = (id: string) => request<void>(`/dashboard/offers/${id}`, { method: "DELETE" });

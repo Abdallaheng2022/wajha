@@ -14,6 +14,8 @@ export type BranchHit = {
   open_now: boolean;
   minutes_to_close: number | null;
   distance_m: number | null;
+  /** Title of an offer running now at this branch (soonest to end), if any. */
+  offer: string | null;
 };
 
 export type OpeningHour = {

@@ -13,3 +13,20 @@ export function directionsHref(lat: number, lng: number) {
     ? `geo:${lat},${lng}?q=${lat},${lng}`
     : `https://www.openstreetmap.org/directions?route=%3B${lat}%2C${lng}`;
 }
+
+// Offers are entered in Istanbul time (UTC+3 all year since 2016), whatever the browser's zone.
+const IST = "Europe/Istanbul";
+
+/** ISO → value for <input type="datetime-local"> in Istanbul time ("YYYY-MM-DDTHH:MM"). */
+export function toIstanbulInput(iso: string) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", {
+    timeZone: IST, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+  }).formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+}
+
+export const fromIstanbulInput = (v: string) => (v ? new Date(`${v}:00+03:00`).toISOString() : "");
+
+export const formatDateTime = (iso: string) =>
+  new Intl.DateTimeFormat("ar", { timeZone: IST, day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .format(new Date(iso));

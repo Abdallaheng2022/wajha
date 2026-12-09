@@ -9,7 +9,7 @@
     "lint": "eslint",
     "reindex": "tsx --env-file=.env.local scripts/reindex.mts",
     "create-user": "tsx --env-file=.env.local scripts/create-user.mts",
-    "test": "node --experimental-strip-types --test src/server/auth/permissions.test.ts src/server/imports/branch-import.test.ts src/lib/schedule.test.ts",
+    "test": "node --experimental-strip-types --test src/server/auth/permissions.test.ts src/server/imports/branch-import.test.ts src/lib/schedule.test.ts src/lib/offers.test.ts",
     "worker": "tsx --env-file=.env.local scripts/worker.mts",
     "predev": "node scripts/copy-maplibre-worker.mjs",
     "prebuild": "node scripts/copy-maplibre-worker.mjs"

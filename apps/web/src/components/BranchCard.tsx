@@ -34,6 +34,11 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
             )}
           </span>
           <span className="mt-0.5 block truncate text-sm text-gray-500">{b.name} · {b.address}</span>
+          {b.offer && (
+            <span className="mt-2 flex items-center gap-1.5 rounded-lg bg-accent-50 px-2 py-1 text-xs font-medium text-accent">
+              <Icon name="tag" className="size-3.5 shrink-0" /><span className="truncate">{b.offer}</span>
+            </span>
+          )}
           <span className="mt-2 flex items-center gap-2">
             <OpenBadge branch={b} />
             {distance && (

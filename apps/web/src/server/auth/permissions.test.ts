@@ -44,3 +44,10 @@ test("only owners and admins can create branches", async () => {
   assert.equal(canCreateBranch(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), OTHER), false);
   assert.equal(canCreateBranch(user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1"] }] }), BRAND), false);
 });
+
+test("only owners and admins manage offers", async () => {
+  const { canManageOffers } = await import("./permissions.ts");
+  assert.ok(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), BRAND));
+  assert.equal(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1"] }] }), BRAND), false);
+  assert.equal(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), OTHER), false);
+});

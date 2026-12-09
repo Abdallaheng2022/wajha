@@ -25,3 +25,8 @@ export function editableFields(user: SessionUser, brandId: string): readonly str
 export function canCreateBranch(user: SessionUser, brandId: string): boolean {
   return user.is_admin || user.memberships.some((m) => m.brand_id === brandId && m.role === "owner");
 }
+
+/** Offers are a brand-wide marketing decision: owners and admins only. */
+export function canManageOffers(user: SessionUser, brandId: string): boolean {
+  return canCreateBranch(user, brandId);
+}

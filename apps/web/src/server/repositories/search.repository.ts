@@ -27,6 +27,10 @@ function selectSql(f: GeoFilter, firstParam: number) {
            r.verified_at IS NOT NULL verified,
            is_open_at(b.id, ${LOCAL_NOW}) open_now,
            minutes_to_close(b.id, ${LOCAL_NOW}) minutes_to_close,
+           (SELECT o.title FROM offers o
+             WHERE o.brand_id = r.id AND now() >= o.starts_at AND now() < o.ends_at
+               AND (o.branch_ids IS NULL OR b.id = ANY(o.branch_ids))
+             ORDER BY o.ends_at LIMIT 1) offer,
            ${hasPoint ? `round(ST_Distance(b.geom::geography, ${point}::geography))` : "NULL"}::float distance_m,
            ${hasPoint ? `b.geom <-> ${point}` : "0"} AS knn`,
   };
