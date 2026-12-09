@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { ButtonLink } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -49,7 +50,7 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
           </span>
           {b.from_osm && (
             <span className="mt-1.5 block text-[11px] text-gray-400">
-              بيانات من OpenStreetMap ولم تؤكدها العلامة بعد
+              {b.verified ? "أصل البيانات من OpenStreetMap" : "بيانات من OpenStreetMap ولم تؤكدها العلامة بعد"}
             </span>
           )}
         </span>
@@ -72,6 +73,12 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
             </ButtonLink>
           )}
         </div>
+      )}
+      {selected && !b.verified && (
+        <Link href={`/claim/${b.brand_slug}`}
+          className="block border-t border-gray-100 px-3.5 py-2.5 text-xs text-gray-500 hover:bg-gray-50 hover:text-brand">
+          هل أنت صاحب «{b.brand_name}»؟ <span className="font-medium text-brand underline">طالِب بصفحتك وحدّث بياناتك</span>
+        </Link>
       )}
     </li>
   );

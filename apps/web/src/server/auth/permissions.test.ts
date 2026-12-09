@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { canEditBranch, editableFields } from "./permissions.ts";
+import { canEditBranch, editableFields, canReviewClaims, canBeClaimed } from "./permissions.ts";
 import type { SessionUser } from "../../types/auth.ts";
 
 const BRAND = "brand-a", OTHER = "brand-b";
@@ -50,4 +50,15 @@ test("only owners and admins manage offers", async () => {
   assert.ok(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), BRAND));
   assert.equal(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1"] }] }), BRAND), false);
   assert.equal(canManageOffers(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] }), OTHER), false);
+});
+
+test("only admins review brand claims", () => {
+  assert.ok(canReviewClaims(user({ is_admin: true })));
+  assert.ok(!canReviewClaims(user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] })));
+});
+
+test("only unverified, listed brands can be claimed", () => {
+  assert.ok(canBeClaimed({ verified: false, blocked: false }));
+  assert.ok(!canBeClaimed({ verified: true, blocked: false }));
+  assert.ok(!canBeClaimed({ verified: false, blocked: true }));
 });

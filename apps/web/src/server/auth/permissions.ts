@@ -30,3 +30,13 @@ export function canCreateBranch(user: SessionUser, brandId: string): boolean {
 export function canManageOffers(user: SessionUser, brandId: string): boolean {
   return canCreateBranch(user, brandId);
 }
+
+/** Brand claims are checked by hand (phone call, company email): platform admins only. */
+export function canReviewClaims(user: SessionUser): boolean {
+  return user.is_admin;
+}
+
+/** A brand can be claimed while nobody verified it, and never if we do not list it. */
+export function canBeClaimed(brand: { verified: boolean; blocked: boolean }): boolean {
+  return !brand.verified && !brand.blocked;
+}

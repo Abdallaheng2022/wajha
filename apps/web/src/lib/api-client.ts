@@ -4,6 +4,7 @@ import type { BranchHit, EventType } from "@/types/branch";
 import type { BrandOption, ImportPreview } from "@/types/import";
 import type { Schedule } from "@/types/hours";
 import type { Offer, OfferInput } from "@/types/offer";
+import type { ApprovedClaim, BrandClaim, ClaimableBrand, ClaimInput, ClaimSetup, ClaimStatus } from "@/types/claim";
 
 const BASE = "/api/v1";
 
@@ -80,3 +81,18 @@ export const createOffer = (brandId: string, o: OfferInput) =>
 export const updateOffer = (id: string, o: Partial<OfferInput>) =>
   request<ItemResponse<Offer>>(`/dashboard/offers/${id}`, json("PATCH", o));
 export const deleteOffer = (id: string) => request<void>(`/dashboard/offers/${id}`, { method: "DELETE" });
+
+// ---- Brand claims ----
+
+export const getClaimableBrand = (slug: string) =>
+  request<ItemResponse<ClaimableBrand>>(`/brands/${encodeURIComponent(slug)}`);
+export const submitClaim = (c: ClaimInput & { website?: string }) => request<void>("/claims", json("POST", c));
+export const getClaimSetup = (token: string) =>
+  request<ItemResponse<ClaimSetup>>(`/claims/setup?token=${encodeURIComponent(token)}`);
+export const finishClaimSetup = (token: string, password: string | null) =>
+  request<ItemResponse<{ signed_in: boolean }>>("/claims/setup", json("POST", { token, password }));
+export const listClaims = (status: ClaimStatus, page = 1, limit = 50) =>
+  request<ListResponse<BrandClaim>>(`/admin/claims?status=${status}&page=${page}&limit=${limit}`);
+export const approveClaim = (id: string) =>
+  request<ItemResponse<ApprovedClaim>>(`/admin/claims/${id}/approve`, { method: "POST" });
+export const rejectClaim = (id: string) => request<void>(`/admin/claims/${id}/reject`, { method: "POST" });
