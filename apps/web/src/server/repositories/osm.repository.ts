@@ -26,7 +26,7 @@ export async function applyOsmImport(brands: OsmBrand[]): Promise<OsmImportResul
 
     for (const b of brands) {
       const found = (await c.query<Existing>(
-        `SELECT id, source, verified_at IS NOT NULL claimed FROM brands
+        `SELECT id, source, verified_at IS NOT NULL OR blocked claimed FROM brands
          WHERE ($1::text IS NOT NULL AND wikidata = $1) OR slug = $2
          ORDER BY (wikidata = $1) DESC NULLS LAST LIMIT 1`,
         [b.wikidata, b.slug],

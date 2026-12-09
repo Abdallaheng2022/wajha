@@ -22,7 +22,7 @@ export async function findBranchDetails(id: string): Promise<BranchDetails | nul
              FROM offers o WHERE o.brand_id = r.id AND now() BETWEEN o.starts_at AND o.ends_at
                AND (o.branch_ids IS NULL OR b.id = ANY(o.branch_ids))) offers
      FROM branches b JOIN brands r ON r.id = b.brand_id
-     WHERE b.id = $1 AND b.status = 'active'`,
+     WHERE b.id = $1 AND b.status = 'active' AND NOT r.blocked`,
     [id],
   );
   return rows[0] ?? null;

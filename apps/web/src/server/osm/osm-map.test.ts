@@ -72,3 +72,8 @@ test("keeps slugs unique when two chains share a name", () => {
   ];
   assert.deepEqual(groupBrands(els).map((b) => b.slug), ["shell", "shell-2"]);
 });
+
+test("never imports blocked brands, in any format", () => {
+  const els = [1, 2, 3].map((i) => node(i, { brand: i === 3 ? "Carrefour Express" : "CarrefourSA", shop: "supermarket" }));
+  assert.deepEqual(groupBrands(els, 1), []);
+});

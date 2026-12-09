@@ -6,7 +6,7 @@ export type GeoFilter = { lat?: number; lng?: number; openNow?: boolean; lang: L
 export async function findDictionarySources() {
   const [b, c] = await Promise.all([
     db.query<{ id: string; slug: string; name_ar: string | null; name_tr: string; name_en: string | null }>(
-      `SELECT id, slug, name_ar, name_tr, name_en FROM brands`,
+      `SELECT id, slug, name_ar, name_tr, name_en FROM brands WHERE NOT blocked`,
     ),
     db.query<{ id: number; name_ar: string; name_tr: string; name_en: string | null; synonyms: string[] }>(
       `SELECT id, name_ar, name_tr, name_en, synonyms FROM categories`,
@@ -47,7 +47,7 @@ export async function findBranchesByIds(ids: string[], f: GeoFilter): Promise<Br
   const { rows } = await db.query(
     `SELECT * FROM (SELECT ${sel.cols}
        FROM branches b JOIN brands r ON r.id = b.brand_id
-       WHERE b.status = 'active' AND b.id = ANY($1::uuid[])) s
+       WHERE b.status = 'active' AND NOT r.blocked AND b.id = ANY($1::uuid[])) s
      ${f.openNow ? "WHERE open_now" : ""}`,
     [ids, ...sel.params],
   );
@@ -62,7 +62,7 @@ export async function findBranchesByBrandsOrCategories(
   const { rows } = await db.query(
     `SELECT * FROM (SELECT ${sel.cols}
        FROM branches b JOIN brands r ON r.id = b.brand_id
-       WHERE b.status = 'active'
+       WHERE b.status = 'active' AND NOT r.blocked
          AND (r.id = ANY($1::uuid[]) OR r.category_id = ANY($2::int[]))) s
      ${f.openNow ? "WHERE open_now" : ""}
      ORDER BY knn, brand_name LIMIT 200`,

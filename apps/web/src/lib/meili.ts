@@ -50,7 +50,7 @@ const DOC_SQL = `
          c.name_ar c_ar, c.name_tr c_tr, c.name_en c_en
   FROM branches b JOIN brands r ON r.id = b.brand_id
   LEFT JOIN categories c ON c.id = r.category_id
-  WHERE b.status = 'active'`;
+  WHERE b.status = 'active' AND NOT r.blocked`;
 
 type Row = Record<string, string | number | null>;
 

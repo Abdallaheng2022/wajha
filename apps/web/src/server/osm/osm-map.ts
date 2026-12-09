@@ -1,6 +1,7 @@
 // Pure mapping from OpenStreetMap elements (Overpass JSON) to Wajha brands and branches.
 // No I/O here, so the rules can be tested.
 import { BRAND_NAMES_AR } from "./brand-names-ar.ts";
+import { isBlockedBrand } from "./blocked-brands.ts";
 
 export type OsmElement = {
   type: "node" | "way" | "relation";
@@ -81,7 +82,7 @@ export function toBranch(e: OsmElement): (OsmBranch & { brandTags: Record<string
   const t = e.tags ?? {};
   const lat = e.lat ?? e.center?.lat, lng = e.lon ?? e.center?.lon;
   const category = categoryOf(t);
-  if (!t.brand || lat == null || lng == null || !category) return null;
+  if (!t.brand || isBlockedBrand(t.brand) || lat == null || lng == null || !category) return null;
   if (t["disused:shop"] || t["disused:amenity"] || t.opening_hours === "closed") return null;
   return {
     ref: `${e.type}/${e.id}`,
