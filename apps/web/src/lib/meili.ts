@@ -76,8 +76,9 @@ export async function configureIndex() {
       searchableAttributes: ["brand", "category", "branch"],
       filterableAttributes: ["_geo", "brand_id"],
       sortableAttributes: ["_geo"],
-      // relevance first, then distance
-      rankingRules: ["words", "typo", "proximity", "attribute", "sort", "exactness"],
+      // Every matched word with no typo counts as equally relevant, then nearest first:
+      // "ماركت" must give the closest supermarket, not the one with "Market" in its name.
+      rankingRules: ["words", "typo", "sort", "proximity", "attribute", "exactness"],
       synonyms: await buildSynonyms(),
       typoTolerance: { minWordSizeForTypos: { oneTypo: 4, twoTypos: 8 } },
       pagination: { maxTotalHits: 1000 },

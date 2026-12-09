@@ -33,7 +33,7 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
               </span>
             )}
           </span>
-          <span className="mt-0.5 block truncate text-sm text-gray-500">{b.name} · {b.address}</span>
+          <span className="mt-0.5 block truncate text-sm text-gray-500">{[b.name, b.address].filter(Boolean).join(" · ")}</span>
           {b.offer && (
             <span className="mt-2 flex items-center gap-1.5 rounded-lg bg-accent-50 px-2 py-1 text-xs font-medium text-accent">
               <Icon name="tag" className="size-3.5 shrink-0" /><span className="truncate">{b.offer}</span>
@@ -47,6 +47,11 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
               </span>
             )}
           </span>
+          {b.from_osm && (
+            <span className="mt-1.5 block text-[11px] text-gray-400">
+              بيانات من OpenStreetMap ولم تؤكدها العلامة بعد
+            </span>
+          )}
         </span>
       </button>
       {selected && (

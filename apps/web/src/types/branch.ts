@@ -11,6 +11,10 @@ export type BranchHit = {
   brand_slug: string;
   brand_name: string;
   verified: boolean;
+  /** False when nobody entered opening hours yet (common for OSM data): open/closed is unknown. */
+  has_hours: boolean;
+  /** Seeded from OpenStreetMap and not yet confirmed by the brand. Needs © OSM attribution. */
+  from_osm: boolean;
   open_now: boolean;
   minutes_to_close: number | null;
   distance_m: number | null;

@@ -14,7 +14,7 @@ type StyleSpecification = maplibregl.StyleSpecification;
 const ISTANBUL: [number, number] = [28.97, 41.02];
 const OSM = "© OpenStreetMap contributors";
 const PMTILES_URL = publicEnv.PMTILES_URL;
-const COLORS = { open: "#16a34a", soon: "#d97706", closed: "#9ca3af" };
+const COLORS = { open: "#16a34a", soon: "#d97706", closed: "#9ca3af", unknown: "#0f4c5c" };
 
 let initialised = false;
 function initOnce() {
@@ -113,7 +113,7 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect }: P
       m.addLayer({
         id: "branch", type: "circle", source: "branches", filter: ["!", ["has", "point_count"]],
         paint: {
-          "circle-color": ["match", ["get", "state"], "open", COLORS.open, "soon", COLORS.soon, COLORS.closed],
+          "circle-color": ["match", ["get", "state"], "open", COLORS.open, "soon", COLORS.soon, "unknown", COLORS.unknown, COLORS.closed],
           "circle-radius": 10, "circle-stroke-width": 3.5, "circle-stroke-color": "#fff",
         },
       });

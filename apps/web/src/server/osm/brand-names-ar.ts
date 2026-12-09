@@ -1,0 +1,27 @@
+// Arabic names for common chains in Istanbul, by slug. OSM rarely has brand:ar,
+// and Arabic speakers search by what they say aloud ("ستاربكس", "بيم").
+// Used only when OSM has no Arabic name; an admin's edit in the DB always wins.
+export const BRAND_NAMES_AR: Record<string, string> = {
+  a101: "إيه 101", bim: "بيم", sok: "شوك", migros: "ميغروس", carrefoursa: "كارفور",
+  "carrefour-express": "كارفور إكسبريس", macrocenter: "ماكرو سنتر", hakmar: "هاكمار",
+  "hakmar-express": "هاكمار إكسبريس", file: "فيله", "file-market": "فيله ماركت",
+  turkcell: "تركسل", vodafone: "فودافون", "turk-telekom": "ترك تيليكوم",
+  "garanti-bankasi": "بنك غرانتي", "turkiye-is-bankasi": "بنك إيش", akbank: "أك بنك",
+  "ziraat-bankasi": "بنك زراعات", "yapi-kredi": "يابي كريدي", vakifbank: "وقف بنك",
+  halkbank: "خلق بنك", qnb: "بنك قطر الوطني QNB", denizbank: "دنيز بنك", teb: "تي إي بي",
+  "kuveyt-turk": "الكويت ترك", "turkiye-finans": "تركيا فاينانس", "ziraat-katilim": "زراعات المشاركة",
+  "vakif-katilim": "وقف المشاركة", "albaraka-turk": "البركة ترك", ing: "آي إن جي", hsbc: "إتش إس بي سي",
+  opet: "أوبيت", shell: "شل", "petrol-ofisi": "بترول أوفيسي", totalenergies: "توتال", bp: "بي بي",
+  starbucks: "ستاربكس", "kahve-dunyasi": "قهوة دنياسي", espressolab: "إسبريسو لاب",
+  "caffe-nero": "كافيه نيرو", "gloria-jean-s": "غلوريا جينز", mado: "مادو", "simit-sarayi": "سميت سراي",
+  "istanbul-halk-ekmek": "خبز الشعب", "burger-king": "برغر كينغ", "mcdonald-s": "ماكدونالدز",
+  "domino-s": "دومينوز", "little-caesars": "ليتل سيزرز", "papa-john-s": "بابا جونز", popeyes: "بوبايز",
+  subway: "صب واي", kfc: "كنتاكي", komagene: "كوماغيني", "kofteci-yusuf": "كفتجي يوسف",
+  "tavuk-dunyasi": "دنيا الدجاج", cigkoftem: "تشي كفتم", bigchefs: "بيغ شيفز",
+  arcelik: "أرتشيليك", beko: "بيكو", vestel: "فستل", bosch: "بوش", samsung: "سامسونغ",
+  teknosa: "تكنوسا", mediamarkt: "ميديا ماركت", "vatan-bilgisayar": "وطن للكمبيوتر",
+  "lc-waikiki": "إل سي وايكيكي", defacto: "ديفاكتو", koton: "كوتون", mavi: "مافي", flo: "فلو",
+  penti: "بنتي", zara: "زارا", mango: "مانغو", boyner: "بوينر",
+  gratis: "غراتيس", watsons: "واتسونز", rossmann: "روسمان", "yves-rocher": "إيف روشيه",
+  ptt: "البريد التركي PTT",
+};

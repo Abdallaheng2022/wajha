@@ -7,6 +7,8 @@ export async function findBranchDetails(id: string): Promise<BranchDetails | nul
             b.phone, b.whatsapp, b.updated_at,
             r.slug brand_slug, r.name_ar, r.name_tr, r.name_en, r.logo_url,
             r.verified_at IS NOT NULL verified,
+            EXISTS (SELECT 1 FROM opening_hours h WHERE h.branch_id = b.id) has_hours,
+            b.source = 'osm' from_osm,
             is_open_at(b.id, ${LOCAL_NOW}) open_now,
             minutes_to_close(b.id, ${LOCAL_NOW}) minutes_to_close,
             (SELECT coalesce(json_agg(json_build_object(

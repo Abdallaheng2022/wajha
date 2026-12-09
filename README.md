@@ -36,6 +36,25 @@ java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey
 
 يجب أن تظهر نسبة «© OpenStreetMap contributors» على كل خريطة (ODbL).
 
+## بيانات أولية من OpenStreetMap
+
+لكي يجد الزبون الفروع القريبة من اليوم الأول، نستورد فروع السلاسل في إسطنبول من OpenStreetMap
+(عبر Overpass، بلا أي خدمة من Google):
+
+```bash
+psql "$DATABASE_URL" -f infra/db/006_osm_import.sql        # مرة واحدة
+npm run import-osm --workspace @wajha/web -- --dry-run      # معاينة بلا حفظ
+npm run import-osm --workspace @wajha/web                   # تنزيل وحفظ وإعادة فهرسة (~30 ث)
+npm run import-osm --workspace @wajha/web -- --file osm.json --min 3
+```
+
+- السلسلة = فرعان أو أكثر (`--min`). تُعلَّم بـ `source='osm'` وتظهر «غير مؤكدة» و«الساعات غير معروفة».
+- آمن عند التكرار (أسبوعياً مثلاً): العلامة المؤكدة (`verified_at`) أو المُدخلة يدوياً لا تُمسّ أبداً،
+  والفرع الذي اختفى من OSM يُخفى ولا يُحذف.
+- الأسماء العربية للسلاسل المشهورة في `server/osm/brand-names-ar.ts`.
+- الترخيص ODbL: نسبة «© OpenStreetMap contributors» ظاهرة على البطاقة والخريطة. إن نُشرت القاعدة نفسها
+  للعموم فجزء OSM منها يجب أن يُتاح بنفس الترخيص.
+
 ## خارطة الطريق
 
 - [x] المرحلة 1: المخطط، PostGIS، `is_open_now` بتوقيت إسطنبول، تطبيع البحث
