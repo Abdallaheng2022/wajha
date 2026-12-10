@@ -21,6 +21,8 @@ export function SearchApp() {
   const [openNow, setOpenNow] = useState(false);
   const [pos, setPos] = useState<Pos | null>(null);
   const [locating, setLocating] = useState(false);
+  // Browser accuracy in metres (desktop Wi-Fi/IP guesses are often off by hundreds of metres).
+  const [accuracy, setAccuracy] = useState<number | null>(null);
   const [results, setResults] = useState<BranchHit[] | null>(null);
   const [total, setTotal] = useState(0);
   const [loading, setLoading] = useState(false);
@@ -68,10 +70,10 @@ export function SearchApp() {
 
   // Location is asked only on the user's tap (explicit consent, KVKK); never stored server-side.
   const locate = () => {
-    if (pos) { setPos(null); return; }
+    if (pos) { setPos(null); setAccuracy(null); return; }
     setLocating(true);
     navigator.geolocation.getCurrentPosition(
-      (g) => { setPos({ lat: g.coords.latitude, lng: g.coords.longitude }); setLocating(false); },
+      (g) => { setPos({ lat: g.coords.latitude, lng: g.coords.longitude }); setAccuracy(Math.round(g.coords.accuracy)); setLocating(false); },
       () => { setError("تعذّر تحديد موقعك. اسمح للمتصفح بالوصول للموقع أو ابحث بدونه."); setLocating(false); },
       { enableHighAccuracy: true, timeout: 10_000 },
     );
@@ -84,9 +86,20 @@ export function SearchApp() {
     <main className="relative h-dvh overflow-hidden">
       <div className="absolute inset-0">
         <BranchMap branches={results ?? []} selectedId={selected} userPos={pos} onSelect={select}
-          onViewChange={(c) => { view.current = c; setMoved(true); }} />
+          onViewChange={(c) => { view.current = c; setMoved(true); }}
+          onUserMove={(c) => { setPos(c); setAccuracy(0); }} />
       </div>
-      {moved && !pos && q.trim() && (
+      {pos && accuracy != null && accuracy > 100 && (
+        <div role="status" className="absolute top-4 left-1/2 z-20 flex w-[min(92vw,26rem)] -translate-x-1/2 items-center gap-2 rounded-2xl bg-white p-3 text-sm text-gray-700 shadow-lg ring-1 ring-amber-200 md:ms-52">
+          <span className="flex-1">
+            موقعك تقريبي (± <bdi dir="ltr">{accuracy >= 1000 ? `${(accuracy / 1000).toFixed(1)} km` : `${accuracy} m`}</bdi>).
+            اسحب النقطة الزرقاء إلى مكانك، أو حرّك الخريطة إليه واضغط:
+          </span>
+          <button type="button" onClick={() => { setPos({ ...view.current }); setAccuracy(0); }}
+            className="shrink-0 rounded-xl bg-brand px-3 py-2 font-medium text-white hover:bg-brand-600">موقعي هنا</button>
+        </div>
+      )}
+      {moved && !pos && q.trim() && !accuracy && (
         <button type="button" onClick={() => search(q, null, openNow)}
           className="absolute top-4 left-1/2 z-10 -translate-x-1/2 rounded-full bg-white px-4 py-2 text-sm font-medium text-brand shadow-lg ring-1 ring-gray-200 hover:bg-brand-50 md:ms-52">
           ابحث في هذه المنطقة

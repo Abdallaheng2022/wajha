@@ -73,9 +73,11 @@ type Props = {
   onSelect: (id: string) => void;
   /** Centre of the visible map after the user moves it (not after our own fitBounds/easeTo). */
   onViewChange?: (c: { lat: number; lng: number }) => void;
+  /** The user dragged their location dot to correct an inaccurate browser position. */
+  onUserMove?: (c: { lat: number; lng: number }) => void;
 };
 
-export default function BranchMap({ branches, selectedId, userPos, onSelect, onViewChange }: Props) {
+export default function BranchMap({ branches, selectedId, userPos, onSelect, onViewChange, onUserMove }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const userMarker = useRef<maplibregl.Marker | null>(null);
@@ -83,6 +85,8 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
   useEffect(() => { onSelectRef.current = onSelect; }, [onSelect]);
   const onViewRef = useRef(onViewChange);
   useEffect(() => { onViewRef.current = onViewChange; }, [onViewChange]);
+  const onUserMoveRef = useRef(onUserMove);
+  useEffect(() => { onUserMoveRef.current = onUserMove; }, [onUserMove]);
 
   useEffect(() => {
     initOnce();
@@ -156,7 +160,8 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
       if (userPos) bounds.extend([userPos.lng, userPos.lat]);
       m.fitBounds(bounds, { padding: panelPadding(), maxZoom: 15, duration: 700 });
     };
-    if (m.isStyleLoaded() && m.getSource("branches")) apply();
+    // Not isStyleLoaded(): it is false while tiles load, and "load" never fires again → lost update.
+    if (m.getSource("branches")) apply();
     else m.once("load", apply);
   }, [branches, userPos]);
 
@@ -176,8 +181,11 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
     if (!map.current || !userPos) return;
     const dot = document.createElement("div");
     dot.className = "size-4 rounded-full border-[3px] border-white bg-blue-600 shadow-[0_0_0_6px_rgba(37,99,235,0.25)]";
-    dot.setAttribute("aria-label", "موقعك");
-    userMarker.current = new maplibregl.Marker({ element: dot }).setLngLat([userPos.lng, userPos.lat]).addTo(map.current);
+    dot.setAttribute("aria-label", "موقعك (اسحبه لتصحيحه)");
+    dot.style.cursor = "grab";
+    const mk = new maplibregl.Marker({ element: dot, draggable: true }).setLngLat([userPos.lng, userPos.lat]).addTo(map.current);
+    mk.on("dragend", () => { const p = mk.getLngLat(); onUserMoveRef.current?.({ lat: p.lat, lng: p.lng }); });
+    userMarker.current = mk;
   }, [userPos]);
 
   return <div ref={el} className="size-full" />;
