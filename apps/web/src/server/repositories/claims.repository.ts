@@ -47,8 +47,10 @@ export async function approveClaim(actor: string, id: string, tokenHash: Buffer,
   const c = await db.connect();
   try {
     await c.query("BEGIN");
-    const { rows } = await c.query<{ brand_id: string; verified: boolean; blocked: boolean }>(
-      `SELECT c.brand_id, r.verified_at IS NOT NULL verified, r.blocked
+    const { rows } = await c.query<{
+      brand_id: string; verified: boolean; blocked: boolean; email: string; name: string; brand_name: string;
+    }>(
+      `SELECT c.brand_id, c.email, c.name, coalesce(r.name_ar, r.name_tr) brand_name, r.verified_at IS NOT NULL verified, r.blocked
        FROM brand_claims c JOIN brands r ON r.id = c.brand_id
        WHERE c.id = $1 AND c.status = 'pending' FOR UPDATE OF c, r`,
       [id],
@@ -72,7 +74,7 @@ export async function approveClaim(actor: string, id: string, tokenHash: Buffer,
       [actor, `brand:${row.brand_id}`, JSON.stringify({ claim: id })],
     );
     await c.query("COMMIT");
-    return { brand_id: row.brand_id };
+    return { brand_id: row.brand_id, email: row.email, name: row.name, brand_name: row.brand_name };
   } catch (e) {
     await c.query("ROLLBACK");
     throw e;

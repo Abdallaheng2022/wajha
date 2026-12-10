@@ -2,6 +2,8 @@ import "server-only";
 import { createHash, randomBytes } from "node:crypto";
 import { HttpError } from "@/lib/http";
 import { bumpCacheVersion } from "@/lib/cache";
+import { sendMail } from "@/lib/mail";
+import { setupEmail } from "@/server/mail/setup-email";
 import { canBeClaimed, canReviewClaims } from "@/server/auth/permissions";
 import { hashPassword } from "@/server/auth/password";
 import { isLocked, recordFailure } from "@/server/auth/rate-limit";
@@ -58,7 +60,10 @@ export async function approve(user: SessionUser, id: string, origin: string): Pr
   const r = await approveClaim(user.id, id, sha(token), expires);
   if (!r) throw new HttpError(409, "not_pending", "الطلب ليس قيد المراجعة، أو العلامة مؤكدة بالفعل");
   await bumpCacheVersion("search"); // the verified badge shows in results
-  return { setup_url: `${origin}/claim/setup?token=${token}`, expires_at: expires.toISOString() };
+  const setup_url = `${origin}/claim/setup?token=${token}`;
+  // After commit: a mail failure must not undo the approval; the admin still gets the link.
+  const emailed = await sendMail({ to: r.email, ...setupEmail({ name: r.name, brand: r.brand_name, url: setup_url, expires }) });
+  return { setup_url, expires_at: expires.toISOString(), emailed };
 }
 
 export async function reject(user: SessionUser, id: string) {

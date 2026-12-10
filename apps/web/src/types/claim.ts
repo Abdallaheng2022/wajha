@@ -31,7 +31,8 @@ export type BrandClaim = Omit<ClaimInput, "brand_slug"> & {
   reviewed_at: string | null;
 };
 
-export type ApprovedClaim = { setup_url: string; expires_at: string };
+/** `emailed`: the link was sent to the claimant; the admin still sees it once as a fallback. */
+export type ApprovedClaim = { setup_url: string; expires_at: string; emailed: boolean };
 
 /** Setup page: who the link is for. */
 export type ClaimSetup = { email: string; brand_name: string; account_exists: boolean };

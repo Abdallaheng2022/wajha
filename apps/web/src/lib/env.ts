@@ -7,6 +7,9 @@ const Schema = z.object({
   MEILI_URL: z.url().default("http://localhost:7700"),
   MEILI_MASTER_KEY: z.string().min(1),
   REDIS_URL: z.url().default("redis://localhost:6390"),
+  // Outgoing mail (any SMTP provider, e.g. smtp://user:pass@host:587). Unset = links are only shown to the admin.
+  SMTP_URL: z.url().optional(),
+  MAIL_FROM: z.string().min(3).default("Wajha <no-reply@wajha.local>"),
   OVERPASS_URL: z.url().default("https://overpass-api.de/api/interpreter"),
 });
 

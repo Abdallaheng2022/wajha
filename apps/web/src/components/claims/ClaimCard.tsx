@@ -11,6 +11,7 @@ type Props = { claim: BrandClaim; onChanged: () => void };
 /** One request in the admin review list: details, then approve (shows the setup link once) or reject. */
 export function ClaimCard({ claim: c, onChanged }: Props) {
   const [link, setLink] = useState<string | null>(null);
+  const [emailed, setEmailed] = useState(false);
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -19,7 +20,7 @@ export function ClaimCard({ claim: c, onChanged }: Props) {
     setBusy(true);
     setError(null);
     try {
-      if (kind === "approve") setLink((await approveClaim(c.id)).data.setup_url);
+      if (kind === "approve") { const { data } = await approveClaim(c.id); setEmailed(data.emailed); setLink(data.setup_url); }
       else { await rejectClaim(c.id); onChanged(); }
     } catch (e) {
       setError(e instanceof ApiClientError ? e.message : "تعذّر الحفظ");
@@ -48,7 +49,11 @@ export function ClaimCard({ claim: c, onChanged }: Props) {
 
       {link ? (
         <div className="mt-4 rounded-xl border border-green-200 bg-green-50 p-3">
-          <p className="text-sm font-medium text-green-800">تمت الموافقة. أرسل هذا الرابط لصاحب الطلب (صالح 7 أيام، ولن يظهر مرة أخرى):</p>
+          <p className="text-sm font-medium text-green-800">
+            {emailed
+              ? <>تمت الموافقة وأُرسل رابط التفعيل إلى <bdi dir="ltr">{c.email}</bdi>. إن لم يصله، أرسل له هذا الرابط (صالح 7 أيام، ولن يظهر مرة أخرى):</>
+              : "تمت الموافقة، لكن البريد لم يُرسل. أرسل هذا الرابط لصاحب الطلب بنفسك (صالح 7 أيام، ولن يظهر مرة أخرى):"}
+          </p>
           <div className="mt-2 flex gap-2">
             <input readOnly value={link} dir="ltr" aria-label="رابط التفعيل" onFocus={(e) => e.currentTarget.select()}
               className="min-w-0 flex-1 rounded-lg border border-green-200 bg-white px-2 py-1.5 text-xs text-gray-700" />

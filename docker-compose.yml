@@ -28,6 +28,11 @@ services:
     image: valkey/valkey:8-alpine
     ports: ["6390:6379"]   # 6379 is used by another local project
 
+  # Dev mail catcher: SMTP on 1027, inbox UI on http://localhost:8027 (1026/8026 belong to another project)
+  mailpit:
+    image: axllent/mailpit
+    ports: ["1027:1025", "8027:8025"]
+
   # Serves maps-data/turkey.pmtiles (generate with scripts in README)
   tiles:
     image: nginx:alpine
