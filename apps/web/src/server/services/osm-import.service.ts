@@ -2,13 +2,19 @@ import { readFile } from "node:fs/promises";
 import { env } from "@/lib/env";
 import { reindexAll } from "@/lib/meili";
 import { bumpCacheVersion } from "@/lib/cache";
-import { groupBrands, type OsmElement } from "@/server/osm/osm-map";
+import { groupBrands, groupPublicPlaces, type OsmElement } from "@/server/osm/osm-map";
 import { applyOsmImport } from "@/server/repositories/osm.repository";
 
-// Branded shops and amenities inside Istanbul province (ISO 3166-2: TR-34).
-const QUERY = `[out:json][timeout:240];
+// Inside Istanbul province (ISO 3166-2: TR-34): branded shops and amenities, plus mosques and
+// pharmacies (unbranded ones become public collections). One query: the import hides OSM
+// branches missing from the snapshot, so every kind must be in the same run.
+const QUERY = `[out:json][timeout:300];
 area["ISO3166-2"="TR-34"]["admin_level"="4"]->.a;
-nwr["brand"](area.a)[~"^(amenity|shop)$"~"."];
+(
+  nwr["brand"](area.a)[~"^(amenity|shop)$"~"."];
+  nwr["amenity"="place_of_worship"]["religion"="muslim"](area.a);
+  nwr["amenity"="pharmacy"](area.a);
+);
 out center tags;`;
 
 export async function fetchOverpass(): Promise<OsmElement[]> {
@@ -28,7 +34,7 @@ export async function loadFile(path: string): Promise<OsmElement[]> {
 }
 
 export function planOsmImport(elements: OsmElement[], minBranches: number) {
-  const brands = groupBrands(elements, minBranches);
+  const brands = [...groupBrands(elements, minBranches), ...groupPublicPlaces(elements)];
   return { brands, branches: brands.reduce((n, b) => n + b.branches.length, 0) };
 }
 

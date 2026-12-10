@@ -26,7 +26,7 @@ function selectSql(f: GeoFilter, firstParam: number) {
            coalesce(r.${nameCol}, r.name_tr) brand_name,
            r.verified_at IS NOT NULL verified,
            EXISTS (SELECT 1 FROM opening_hours h WHERE h.branch_id = b.id) has_hours,
-           b.source = 'osm' from_osm,
+           b.source = 'osm' from_osm, r.kind = 'public' is_public,
            is_open_at(b.id, ${LOCAL_NOW}) open_now,
            minutes_to_close(b.id, ${LOCAL_NOW}) minutes_to_close,
            (SELECT o.title FROM offers o

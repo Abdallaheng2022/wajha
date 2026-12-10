@@ -47,9 +47,9 @@ export async function applyOsmImport(brands: OsmBrand[]): Promise<OsmImportResul
         res.brandsUpdated++;
       } else {
         brandId = (await c.query<{ id: string }>(
-          `INSERT INTO brands (slug, name_tr, name_ar, name_en, category_id, wikidata, source)
-           VALUES ($1, $2, $3, $4, $5, $6, 'osm') RETURNING id`,
-          [b.slug, b.name_tr, b.name_ar, b.name_en, catId, b.wikidata],
+          `INSERT INTO brands (slug, name_tr, name_ar, name_en, category_id, wikidata, source, kind)
+           VALUES ($1, $2, $3, $4, $5, $6, 'osm', $7) RETURNING id`,
+          [b.slug, b.name_tr, b.name_ar, b.name_en, catId, b.wikidata, b.kind ?? "brand"],
         )).rows[0].id;
         res.brandsCreated++;
       }
@@ -73,8 +73,10 @@ export async function applyOsmImport(brands: OsmBrand[]): Promise<OsmImportResul
       `UPDATE branches b SET status = 'hidden', updated_at = now()
        FROM brands r
        WHERE r.id = b.brand_id AND r.verified_at IS NULL AND r.source = 'osm'
-         AND b.source = 'osm' AND b.status = 'active' AND NOT (b.osm_ref = ANY($1::text[]))`,
-      [seen],
+         AND b.source = 'osm' AND b.status = 'active' AND NOT (b.osm_ref = ANY($1::text[]))
+         -- a snapshot without a public type (old --file) must not hide all its places
+         AND (r.kind = 'brand' OR r.slug = ANY($2::text[]))`,
+      [seen, brands.filter((b) => b.kind === "public").map((b) => b.slug)],
     );
     res.branchesHidden = hidden.rowCount ?? 0;
 

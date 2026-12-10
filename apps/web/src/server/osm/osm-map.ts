@@ -31,6 +31,8 @@ export type OsmBrand = {
   name_en: string | null;
   category: string;          // most common category of its branches
   branches: OsmBranch[];
+  /** "public": a collection of unbranded places (mosques, pharmacies), never claimable. */
+  kind?: "brand" | "public";
 };
 
 /** First match wins. Places without a match (ATMs, parking, ...) are skipped. */
@@ -146,4 +148,37 @@ export function groupBrands(elements: OsmElement[], minBranches = 2): OsmBrand[]
     if (n) b.slug = `${b.slug}-${n + 1}`;
   }
   return out;
+}
+
+/** Unbranded place types imported as one public collection each. */
+const PUBLIC: { slug: string; name_tr: string; name_ar: string; name_en: string; category: string;
+  match: (t: Record<string, string>) => boolean }[] = [
+  { slug: "public-mosques", name_tr: "Cami", name_ar: "جامع", name_en: "Mosque", category: "mosque",
+    match: (t) => t.amenity === "place_of_worship" && t.religion === "muslim" },
+  { slug: "public-pharmacies", name_tr: "Eczane", name_ar: "صيدلية", name_en: "Pharmacy", category: "pharmacy",
+    match: (t) => t.amenity === "pharmacy" },
+];
+
+/**
+ * Mosques and pharmacies without a brand (branded ones belong to their chain in groupBrands).
+ * The place's own name is the branch name; an Arabic name is shown first when OSM has one.
+ */
+export function groupPublicPlaces(elements: OsmElement[]): OsmBrand[] {
+  return PUBLIC.map((p) => {
+    const branches: OsmBranch[] = [];
+    for (const e of elements) {
+      const t = e.tags ?? {};
+      const lat = e.lat ?? e.center?.lat, lng = e.lon ?? e.center?.lon;
+      if (t.brand || !p.match(t) || lat == null || lng == null) continue;
+      if (t["disused:amenity"] || t.opening_hours === "closed") continue;
+      const name = clean(t.name), ar = clean(t["name:ar"]);
+      branches.push({
+        ref: `${e.type}/${e.id}`,
+        name: ar && name && ar !== name ? `${ar} · ${name}` : ar ?? name,
+        address: addressOf(t), phone: phoneOf(t), lat, lng, category: p.category,
+      });
+    }
+    return { key: `public:${p.category}`, slug: p.slug, wikidata: null, name_tr: p.name_tr, name_ar: p.name_ar,
+      name_en: p.name_en, category: p.category, branches, kind: "public" as const };
+  }).filter((b) => b.branches.length > 0);
 }

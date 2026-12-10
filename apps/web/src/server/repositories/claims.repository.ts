@@ -8,7 +8,7 @@ export async function findBrandForClaim(slug: string) {
   const { rows } = await db.query<{ id: string; slug: string; name: string; name_tr: string; branches: number; verified: boolean; blocked: boolean }>(
     `SELECT r.id, r.slug, coalesce(r.name_ar, r.name_tr) name, r.name_tr, ${BRANCH_COUNT} branches,
             r.verified_at IS NOT NULL verified, r.blocked
-     FROM brands r WHERE r.slug = $1`,
+     FROM brands r WHERE r.slug = $1 AND r.kind = 'brand'`, // public collections are not claimable
     [slug],
   );
   return rows[0] ?? null;

@@ -15,6 +15,8 @@ export type BranchHit = {
   has_hours: boolean;
   /** Seeded from OpenStreetMap and not yet confirmed by the brand. Needs © OSM attribution. */
   from_osm: boolean;
+  /** A public place (mosque, pharmacy): `name` is the place, `brand_name` its type; not claimable. */
+  is_public: boolean;
   open_now: boolean;
   minutes_to_close: number | null;
   distance_m: number | null;

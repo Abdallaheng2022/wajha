@@ -77,3 +77,19 @@ test("never imports blocked brands, in any format", () => {
   const els = [1, 2, 3].map((i) => node(i, { brand: i === 3 ? "Carrefour Express" : "CarrefourSA", shop: "supermarket" }));
   assert.deepEqual(groupBrands(els, 1), []);
 });
+
+test("groupPublicPlaces: unbranded mosques and pharmacies, Arabic name first", async () => {
+  const { groupPublicPlaces } = await import("./osm-map.ts");
+  const el = (id: number, tags: Record<string, string>): OsmElement => ({ type: "node", id, lat: 41, lon: 29, tags });
+  const out = groupPublicPlaces([
+    el(1, { amenity: "place_of_worship", religion: "muslim", name: "Süleymaniye Camii", "name:ar": "جامع السليمانية" }),
+    el(2, { amenity: "place_of_worship", religion: "christian", name: "Kilise" }),
+    el(3, { amenity: "pharmacy", name: "Şifa Eczanesi" }),
+    el(4, { amenity: "pharmacy", brand: "Chain", name: "Chain" }),
+    el(5, { amenity: "place_of_worship", religion: "muslim" }),
+  ]);
+  assert.deepEqual(out.map((b) => [b.slug, b.kind, b.branches.length]), [["public-mosques", "public", 2], ["public-pharmacies", "public", 1]]);
+  assert.equal(out[0].branches[0].name, "جامع السليمانية · Süleymaniye Camii");
+  assert.equal(out[0].branches[1].name, null);
+  assert.equal(out[1].branches[0].ref, "node/3");
+});
