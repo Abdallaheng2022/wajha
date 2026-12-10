@@ -21,6 +21,22 @@ export function editableFields(user: SessionUser, brandId: string): readonly str
   return m?.role === "owner" ? [...base, "status"] : base;
 }
 
+/**
+ * Bulk edit: every branch must be editable and every field allowed on its brand.
+ * Returns what blocks the edit (unknown/forbidden ids → 404; disallowed fields → 403), or null.
+ */
+export function bulkEditProblem(
+  user: SessionUser, branches: { id: string; brand_id: string }[], fields: string[],
+): { kind: "not_found" } | { kind: "forbidden"; fields: string[] } | null {
+  if (branches.some((b) => !canEditBranch(user, b))) return { kind: "not_found" };
+  const bad = new Set<string>();
+  for (const b of branches) {
+    const allowed = editableFields(user, b.brand_id);
+    for (const f of fields) if (!allowed.includes(f)) bad.add(f);
+  }
+  return bad.size ? { kind: "forbidden", fields: [...bad] } : null;
+}
+
 /** Adding new branches (e.g. Excel import) is an owner decision; managers may only update theirs. */
 export function canCreateBranch(user: SessionUser, brandId: string): boolean {
   return user.is_admin || user.memberships.some((m) => m.brand_id === brandId && m.role === "owner");

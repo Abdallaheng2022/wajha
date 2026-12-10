@@ -13,9 +13,12 @@ const STATUS = {
 } as const;
 
 type Key = "name" | "address" | "phone" | "whatsapp";
-type Props = { branch: ManagedBranch; siblings: ManagedBranch[]; canChangeStatus: boolean; onSaved: (b: ManagedBranch) => void };
+type Props = {
+  branch: ManagedBranch; siblings: ManagedBranch[]; canChangeStatus: boolean; onSaved: (b: ManagedBranch) => void;
+  selected: boolean; onToggle: () => void;
+};
 
-export function BranchEditRow({ branch, siblings, canChangeStatus, onSaved }: Props) {
+export function BranchEditRow({ branch, siblings, canChangeStatus, onSaved, selected, onToggle }: Props) {
   const [draft, setDraft] = useState(branch);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
@@ -54,8 +57,10 @@ export function BranchEditRow({ branch, siblings, canChangeStatus, onSaved }: Pr
 
   const st = STATUS[branch.status];
   return (
-    <li className="flex flex-col rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition hover:shadow-md">
+    <li className={`flex flex-col rounded-2xl border bg-white p-5 shadow-sm transition hover:shadow-md ${selected ? "border-brand ring-2 ring-brand-100" : "border-gray-200"}`}>
       <div className="mb-4 flex items-start gap-3">
+        <input type="checkbox" checked={selected} onChange={onToggle} aria-label={`تحديد ${branch.name || "الفرع"}`}
+          className="mt-3 size-5 shrink-0 accent-brand" />
         <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-lg font-bold text-brand">
           {(branch.brand_name || "؟").charAt(0)}
         </span>

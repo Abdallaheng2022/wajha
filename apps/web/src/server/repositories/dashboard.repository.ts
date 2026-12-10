@@ -28,6 +28,49 @@ export async function findBranchById(id: string) {
   return rows[0] ?? null;
 }
 
+export async function findBranchesByIds(ids: string[]) {
+  const { rows } = await db.query<ManagedBranch>(
+    `SELECT ${COLS} FROM branches b JOIN brands r ON r.id = b.brand_id WHERE b.id = ANY($1::uuid[])`, [ids],
+  );
+  return rows;
+}
+
+/**
+ * Same columns on many branches, all or nothing. One audit row per branch (action 'bulk_update')
+ * so each branch's history reads the same as a single edit.
+ */
+export async function bulkUpdateBranchesWithAudit(
+  actorId: string, before: ManagedBranch[], changes: Record<string, string | null>,
+): Promise<ManagedBranch[]> {
+  const cols = Object.keys(changes); // already whitelisted by the service
+  const ids = before.map((b) => b.id);
+  const client = await db.connect();
+  try {
+    await client.query("BEGIN");
+    await client.query(
+      `UPDATE branches SET ${cols.map((c, i) => `${c} = $${i + 2}`).join(", ")}, updated_at = now() WHERE id = ANY($1::uuid[])`,
+      [ids, ...cols.map((c) => changes[c])],
+    );
+    const { rows } = await client.query<ManagedBranch>(
+      `SELECT ${COLS} FROM branches b JOIN brands r ON r.id = b.brand_id WHERE b.id = ANY($1::uuid[])`, [ids],
+    );
+    const after = new Map(rows.map((x) => [x.id, x]));
+    await client.query(
+      `INSERT INTO audit_log (actor, action, entity, before, after)
+       SELECT $1, 'bulk_update', 'branch:' || x.id, x.b, x.a
+       FROM jsonb_to_recordset($2::jsonb) AS x(id text, b jsonb, a jsonb)`,
+      [actorId, JSON.stringify(before.map((b) => ({ id: b.id, b, a: after.get(b.id) })))],
+    );
+    await client.query("COMMIT");
+    return rows;
+  } catch (e) {
+    await client.query("ROLLBACK");
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
 /** Updates only the given columns and writes the audit row in the same transaction. */
 export async function updateBranchWithAudit(
   actorId: string, before: ManagedBranch, changes: Record<string, string | null>,

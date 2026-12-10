@@ -1,15 +1,15 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BranchEditRow } from "@/components/BranchEditRow";
+import { BulkBar } from "@/components/BulkBar";
 import { ImportPanel } from "@/components/ImportPanel";
 import { OffersPanel } from "@/components/offers/OffersPanel";
 import { Tabs } from "@/components/ui/Tabs";
 import { Icon } from "@/components/ui/Icon";
-import { Logo } from "@/components/ui/Logo";
-import { ApiClientError, getMe, listMyBranches, logout } from "@/lib/api-client";
+import { DashboardHeader } from "@/components/DashboardHeader";
+import { ApiClientError, getMe, listAllMyBranches } from "@/lib/api-client";
 import type { ManagedBranch, SessionUser } from "@/types/auth";
 
 type Filter = "all" | ManagedBranch["status"];
@@ -26,11 +26,12 @@ export function Dashboard() {
   const [filter, setFilter] = useState<Filter>("all");
   const [importing, setImporting] = useState(false);
   const [tab, setTab] = useState<"branches" | "offers">("branches");
+  const [selected, setSelected] = useState<Set<string>>(new Set());
   const router = useRouter();
 
   useEffect(() => {
-    Promise.all([getMe(), listMyBranches()])
-      .then(([me, list]) => { setUser(me.data); setBranches(list.data); setError(false); })
+    Promise.all([getMe(), listAllMyBranches()])
+      .then(([me, list]) => { setUser(me.data); setBranches(list); setSelected(new Set()); setError(false); })
       .catch((e) => (e instanceof ApiClientError && e.status === 401 ? router.replace("/login?next=/dashboard") : setError(true)));
   }, [router, reload]);
 
@@ -41,6 +42,10 @@ export function Dashboard() {
   // Brands whose offers this user manages (owners/admins), named from the branch list.
   const offerBrands = [...new Map((branches ?? []).filter((b) => canChangeStatus(b.brand_id)).map((b) => [b.brand_id, { id: b.brand_id, name: b.brand_name }])).values()];
 
+  const toggle = (id: string) => setSelected((s) => { const n = new Set(s); if (!n.delete(id)) n.add(id); return n; });
+  const picked = (branches ?? []).filter((b) => selected.has(b.id));
+  const merge = (nbs: ManagedBranch[]) => { const m = new Map(nbs.map((b) => [b.id, b])); setBranches((xs) => xs!.map((x) => m.get(x.id) ?? x)); };
+
   const count = (s: Filter) => branches?.filter((b) => s === "all" || b.status === s).length ?? 0;
   const shown = useMemo(() => {
     const n = q.trim().toLowerCase();
@@ -50,23 +55,7 @@ export function Dashboard() {
 
   return (
     <main className="min-h-dvh bg-gradient-to-b from-brand-50 to-gray-50">
-      <header className="sticky top-0 z-10 border-b border-gray-200/70 bg-white/85 backdrop-blur">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-          <Link href="/" aria-label="العودة إلى الخريطة"><Logo small /></Link>
-          {user && (
-            <div className="flex items-center gap-2">
-              {user.is_admin && (
-                <Link href="/admin/claims" className="rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 hover:bg-gray-50">طلبات المطالبة</Link>
-              )}
-              <span dir="ltr" className="hidden rounded-full bg-gray-100 px-3 py-1 text-xs text-gray-600 sm:inline">{user.email}</span>
-              <button type="button" onClick={() => logout().finally(() => router.replace("/login"))}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 hover:bg-gray-50">
-                <Icon name="logout" className="size-4" /> خروج
-              </button>
-            </div>
-          )}
-        </div>
-      </header>
+      <DashboardHeader user={user} />
 
       <section className="mx-auto max-w-5xl space-y-5 px-4 py-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
@@ -137,12 +126,25 @@ export function Dashboard() {
                 <button type="button" className="font-medium text-brand underline" onClick={() => { setQ(""); setFilter("all"); }}>عرض كل الفروع</button>
               </div>
             ) : (
+              <>
+              <div className="flex items-center gap-3 text-sm">
+                <button type="button" className="font-medium text-brand hover:underline"
+                  onClick={() => setSelected(new Set([...selected, ...shown.map((b) => b.id)]))}>
+                  تحديد المعروض (<bdi dir="ltr">{shown.length}</bdi>)
+                </button>
+                {selected.size > 0 && <span className="text-gray-400">للتعديل الجماعي على الحالة والهاتف والساعات</span>}
+              </div>
               <ul className="grid gap-4 lg:grid-cols-2">
                 {shown.map((b) => (
                   <BranchEditRow key={b.id} branch={b} siblings={branches!.filter((x) => x.brand_id === b.brand_id && x.id !== b.id)} canChangeStatus={canChangeStatus(b.brand_id)}
-                    onSaved={(nb) => setBranches((xs) => xs!.map((x) => (x.id === nb.id ? nb : x)))} />
+                    selected={selected.has(b.id)} onToggle={() => toggle(b.id)} onSaved={(nb) => merge([nb])} />
                 ))}
               </ul>
+              </>
+            )}
+            {picked.length > 0 && (
+              <BulkBar selected={picked} canChangeStatus={picked.every((b) => canChangeStatus(b.brand_id))}
+                onSaved={merge} onClear={() => setSelected(new Set())} />
             )}
           </>
         )}

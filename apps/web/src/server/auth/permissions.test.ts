@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { canEditBranch, editableFields, canReviewClaims, canBeClaimed } from "./permissions.ts";
+import { canEditBranch, editableFields, canReviewClaims, canBeClaimed, bulkEditProblem } from "./permissions.ts";
 import type { SessionUser } from "../../types/auth.ts";
 
 const BRAND = "brand-a", OTHER = "brand-b";
@@ -61,4 +61,14 @@ test("only unverified, listed brands can be claimed", () => {
   assert.ok(canBeClaimed({ verified: false, blocked: false }));
   assert.ok(!canBeClaimed({ verified: true, blocked: false }));
   assert.ok(!canBeClaimed({ verified: false, blocked: true }));
+});
+
+test("bulk edit: all branches must be editable, all fields allowed", () => {
+  const owner = user({ memberships: [{ brand_id: BRAND, role: "owner", branch_ids: null }] });
+  assert.equal(bulkEditProblem(owner, [b1, b2], ["status", "phone"]), null);
+  assert.deepEqual(bulkEditProblem(owner, [b1, x], ["phone"]), { kind: "not_found" });
+  const mgr = user({ memberships: [{ brand_id: BRAND, role: "branch_manager", branch_ids: ["b1", "b2"] }] });
+  assert.equal(bulkEditProblem(mgr, [b1, b2], ["phone", "whatsapp"]), null);
+  assert.deepEqual(bulkEditProblem(mgr, [b1, b2], ["phone", "status"]), { kind: "forbidden", fields: ["status"] });
+  assert.equal(bulkEditProblem(user({ is_admin: true }), [b1, x], ["status"]), null);
 });

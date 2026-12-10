@@ -9,12 +9,13 @@ import { validateSchedule } from "@/lib/schedule";
 import type { ManagedBranch } from "@/types/auth";
 import type { Schedule } from "@/types/hours";
 
-type Props = { branch: ManagedBranch; siblings: ManagedBranch[]; onClose: () => void };
+/** `preselect`: sibling ids ticked from the start (bulk edit applies to all selected). */
+type Props = { branch: ManagedBranch; siblings: ManagedBranch[]; preselect?: string[]; onClose: () => void };
 
-export function HoursDialog({ branch, siblings, onClose }: Props) {
+export function HoursDialog({ branch, siblings, preselect, onClose }: Props) {
   const [s, setS] = useState<Schedule | null>(null);
   const [saved, setSaved] = useState("");
-  const [applyTo, setApplyTo] = useState<string[]>([]);
+  const [applyTo, setApplyTo] = useState<string[]>(preselect ?? []);
   const [state, setState] = useState<"loading" | "error" | "idle" | "saving" | "done">("loading");
   const [msg, setMsg] = useState("");
 

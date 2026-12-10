@@ -50,6 +50,18 @@ export const logout = () => request<void>("/auth/logout", { method: "POST" });
 export const getMe = () => request<ItemResponse<SessionUser>>("/auth/me");
 export const listMyBranches = (page = 1, limit = 50) =>
   request<ListResponse<ManagedBranch>>(`/dashboard/branches?page=${page}&limit=${limit}`);
+/** Every branch the user manages, page by page (owners of big chains have hundreds). */
+export async function listAllMyBranches(): Promise<ManagedBranch[]> {
+  const all: ManagedBranch[] = [];
+  for (let page = 1; ; page++) {
+    const r = await listMyBranches(page, 100);
+    all.push(...r.data);
+    if (r.data.length < 100 || all.length >= r.meta.total) return all;
+  }
+}
+export type BulkChanges = Partial<Pick<ManagedBranch, "status" | "phone" | "whatsapp">>;
+export const bulkUpdateMyBranches = (ids: string[], changes: BulkChanges) =>
+  request<ListResponse<ManagedBranch>>("/dashboard/branches", json("PATCH", { ids, changes }));
 export const updateMyBranch = (id: string, changes: Partial<ManagedBranch>) =>
   request<ItemResponse<ManagedBranch>>(`/dashboard/branches/${id}`, json("PATCH", changes));
 
