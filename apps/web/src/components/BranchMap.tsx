@@ -71,14 +71,18 @@ type Props = {
   selectedId: string | null;
   userPos: { lat: number; lng: number } | null;
   onSelect: (id: string) => void;
+  /** Centre of the visible map after the user moves it (not after our own fitBounds/easeTo). */
+  onViewChange?: (c: { lat: number; lng: number }) => void;
 };
 
-export default function BranchMap({ branches, selectedId, userPos, onSelect }: Props) {
+export default function BranchMap({ branches, selectedId, userPos, onSelect, onViewChange }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const userMarker = useRef<maplibregl.Marker | null>(null);
   const onSelectRef = useRef(onSelect);
   useEffect(() => { onSelectRef.current = onSelect; }, [onSelect]);
+  const onViewRef = useRef(onViewChange);
+  useEffect(() => { onViewRef.current = onViewChange; }, [onViewChange]);
 
   useEffect(() => {
     initOnce();
@@ -87,6 +91,11 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect }: P
       attributionControl: { compact: true },
     });
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-left");
+    m.on("moveend", (e) => {
+      if (!("originalEvent" in e) || !e.originalEvent) return; // ignore programmatic moves (no loop)
+      const c = m.getCenter();
+      onViewRef.current?.({ lat: c.lat, lng: c.lng });
+    });
     m.on("load", () => {
       m.addSource("branches", {
         type: "geojson", data: toGeoJSON([]), cluster: true, clusterRadius: 44, clusterMaxZoom: 14,

@@ -28,6 +28,9 @@ export function SearchApp() {
   const [selected, setSelected] = useState<string | null>(null);
   const [sheetOpen, setSheetOpen] = useState(true); // mobile bottom sheet
   const reqId = useRef(0);
+  // Without GPS, search around what the user is looking at (the map centre), not all of Istanbul.
+  const view = useRef<Pos>({ lat: 41.0082, lng: 28.9784 });
+  const [moved, setMoved] = useState(false);
 
   const search = useCallback(async (query: string, p: Pos | null, open: boolean) => {
     if (!query.trim()) { setResults(null); setError(null); return; }
@@ -35,9 +38,12 @@ export function SearchApp() {
     setLoading(true);
     setError(null);
     try {
-      const res = await searchBranches({ q: query, lat: p?.lat, lng: p?.lng, openNow: open });
+      const at = p ?? view.current;
+      const res = await searchBranches({ q: query, lat: at.lat, lng: at.lng, openNow: open });
       if (id !== reqId.current) return;
-      setResults(res.data);
+      setMoved(false);
+      // Distance from the map centre is not "distance from you": only show it with real GPS.
+      setResults(p ? res.data : res.data.map((b) => ({ ...b, distance_m: null })));
       setTotal(res.meta.total);
       setSelected(null);
       setSheetOpen(true);
@@ -77,8 +83,15 @@ export function SearchApp() {
   return (
     <main className="relative h-dvh overflow-hidden">
       <div className="absolute inset-0">
-        <BranchMap branches={results ?? []} selectedId={selected} userPos={pos} onSelect={select} />
+        <BranchMap branches={results ?? []} selectedId={selected} userPos={pos} onSelect={select}
+          onViewChange={(c) => { view.current = c; setMoved(true); }} />
       </div>
+      {moved && !pos && q.trim() && (
+        <button type="button" onClick={() => search(q, null, openNow)}
+          className="absolute top-4 left-1/2 z-10 -translate-x-1/2 rounded-full bg-white px-4 py-2 text-sm font-medium text-brand shadow-lg ring-1 ring-gray-200 hover:bg-brand-50 md:ms-52">
+          ابحث في هذه المنطقة
+        </button>
+      )}
 
       {/* Desktop: floating side panel. Mobile: bottom sheet. */}
       <aside
