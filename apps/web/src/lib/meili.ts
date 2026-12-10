@@ -1,4 +1,5 @@
 import { normalize } from "@wajha/search-normalize";
+import { tiersFrom, type RankedId } from "@/server/search/rerank";
 import { db } from "./db";
 import { env } from "./env";
 
@@ -115,15 +116,16 @@ export async function syncBranches(ids: string[]) {
 }
 
 /** Returns matching branch ids, best first (relevance, then distance). */
-export async function meiliSearch(q: string, lat?: number, lng?: number): Promise<string[]> {
-  const res = await meili<{ hits: { id: string }[] }>(`/indexes/${INDEX}/search`, {
+export async function meiliSearch(q: string, lat?: number, lng?: number): Promise<RankedId[]> {
+  const res = await meili<{ hits: Parameters<typeof tiersFrom>[0] }>(`/indexes/${INDEX}/search`, {
     method: "POST",
     body: JSON.stringify({
       q: normalize(q),
       limit: 200,
       attributesToRetrieve: ["id"],
+      showRankingScoreDetails: true, // relevance tiers, for exact-distance re-ranking
       ...(lat != null && lng != null ? { sort: [`_geoPoint(${lat},${lng}):asc`] } : {}),
     }),
   });
-  return res.hits.map((h) => h.id);
+  return tiersFrom(res.hits);
 }

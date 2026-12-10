@@ -4,6 +4,7 @@ import { meiliSearch } from "@/lib/meili";
 import {
   findBranchesByBrandsOrCategories, findBranchesByIds, findDictionarySources, type GeoFilter,
 } from "@/server/repositories/search.repository";
+import { rerankByDistance, type RankedId } from "@/server/search/rerank";
 import { insertSearchEvent } from "@/server/repositories/events.repository";
 import type { BranchHit } from "@/types/branch";
 import type { PageMeta } from "@/types/api";
@@ -24,17 +25,15 @@ export async function searchBranches(input: SearchInput): Promise<{ items: Branc
 
 async function rankAll(input: SearchInput): Promise<BranchHit[]> {
   if (!normalize(input.q)) return [];
-  let ids: string[];
+  let ranked: RankedId[];
   try {
-    ids = await rankedIds(input);
+    ranked = await rankedIds(input);
   } catch (e) {
     console.warn("meilisearch unavailable, falling back to postgres:", (e as Error).message);
     return fallbackSearch(input);
   }
-  if (!ids.length) return [];
-  const rows = await findBranchesByIds(ids, input);
-  const order = new Map(ids.map((id, i) => [id, i]));
-  return rows.sort((a, b) => order.get(a.id)! - order.get(b.id)!);
+  if (!ranked.length) return [];
+  return rerankByDistance(ranked, await findBranchesByIds(ranked.map((r) => r.id), input));
 }
 
 /**
@@ -42,11 +41,11 @@ async function rankAll(input: SearchInput): Promise<BranchHit[]> {
  * and exact distance always come fresh from Postgres. The point is rounded to ~1 km so nearby
  * users share entries. Branch edits bump the "search" version, invalidating everything at once.
  */
-async function rankedIds(input: SearchInput): Promise<string[]> {
+async function rankedIds(input: SearchInput): Promise<RankedId[]> {
   const r = (x?: number) => (x == null ? "" : x.toFixed(2));
   const lat = input.lat == null ? undefined : Number(r(input.lat));
   const lng = input.lng == null ? undefined : Number(r(input.lng));
-  const key = `search:${await cacheVersion("search")}:${normalize(input.q)}:${r(lat)}:${r(lng)}`;
+  const key = `search2:${await cacheVersion("search")}:${normalize(input.q)}:${r(lat)}:${r(lng)}`;
   return cached(key, 300, () => meiliSearch(input.q, lat, lng));
 }
 
