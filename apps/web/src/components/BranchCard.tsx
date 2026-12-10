@@ -1,3 +1,4 @@
+import { PrayerTimes } from "@/components/PrayerTimes";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { ButtonLink } from "@/components/ui/Button";
@@ -77,6 +78,7 @@ export function BranchCard({ branch: b, selected, onSelect }: Props) {
           )}
         </div>
       )}
+      {selected && b.brand_slug === "public-mosques" && <PrayerTimes lat={b.lat} lng={b.lng} />}
       {selected && !b.verified && !b.is_public && (
         <Link href={`/claim/${b.brand_slug}`}
           className="block border-t border-gray-100 px-3.5 py-2.5 text-xs text-gray-500 hover:bg-gray-50 hover:text-brand">

@@ -8,7 +8,7 @@
 ```bash
 docker compose up -d                      # PostGIS:5442, Meilisearch:7700, Valkey:6390, tiles:8080, Mailpit:8027
 npm install
-npm run dev -w @wajha/web                 # http://localhost:3000
+npm run dev -w @wajha/web                 # http://localhost:3100 (3000 لمشروع آخر)
 npm run reindex -w @wajha/web             # إعادة بناء فهرس Meilisearch
 npm run worker -w @wajha/web              # المهام الخلفية (مزامنة الفهرس) — شغّله مع dev
 npm test -w @wajha/search-normalize       # اختبارات التطبيع

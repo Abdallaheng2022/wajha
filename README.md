@@ -21,7 +21,7 @@ docker compose up -d                 # قاعدة البيانات على الم
 npm install
 npm test --workspace @wajha/search-normalize
 npm run reindex --workspace @wajha/web   # بناء فهرس Meilisearch من القاعدة
-npm run dev --workspace @wajha/web       # http://localhost:3000
+npm run dev --workspace @wajha/web       # http://localhost:3100
 ```
 
 ## تجهيز الخرائط (مرة واحدة)
