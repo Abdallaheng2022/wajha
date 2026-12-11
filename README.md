@@ -27,7 +27,6 @@ npm run dev --workspace @wajha/web       # http://localhost:3100
 ## تجهيز الخرائط (مرة واحدة)
 
 ```bash
-cd maps-data
 ./infra/tiles/build-istanbul.sh        # يحتاج أداة pmtiles؛ يقتطع إسطنبول (~150MB) من Protomaps
 # تُخدَم على http://localhost:8080/istanbul.pmtiles
 ```
