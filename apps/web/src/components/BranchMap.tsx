@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import { Protocol } from "pmtiles";
 import { layers, namedFlavor } from "@protomaps/basemaps";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { openState } from "@/components/OpenBadge";
 import { publicEnv } from "@/lib/public-env";
+import { setSatellite } from "@/lib/satellite";
 import type { BranchHit } from "@/types/branch";
 
 type StyleSpecification = maplibregl.StyleSpecification;
@@ -81,6 +82,7 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const userMarker = useRef<maplibregl.Marker | null>(null);
+  const [sat, setSat] = useState(false);
   const onSelectRef = useRef(onSelect);
   useEffect(() => { onSelectRef.current = onSelect; }, [onSelect]);
   const onViewRef = useRef(onViewChange);
@@ -188,5 +190,21 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
     userMarker.current = mk;
   }, [userPos]);
 
-  return <div ref={el} className="size-full" />;
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    if (m.getSource("branches")) setSatellite(m, sat); else m.once("load", () => setSatellite(m, sat));
+  }, [sat]);
+
+  return (
+    <div className="relative size-full">
+      <div ref={el} className="size-full" />
+      <button
+        type="button" onClick={() => setSat((v) => !v)} aria-pressed={sat}
+        className="absolute left-2.5 top-[76px] rounded-md bg-white px-2.5 py-1.5 text-xs font-medium text-brand shadow ring-1 ring-black/10"
+      >
+        {sat ? "خريطة" : "قمر صناعي"}
+      </button>
+    </div>
+  );
 }

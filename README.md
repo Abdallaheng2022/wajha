@@ -28,10 +28,8 @@ npm run dev --workspace @wajha/web       # http://localhost:3100
 
 ```bash
 cd maps-data
-wget https://download.geofabrik.de/europe/turkey-latest.osm.pbf
-wget https://github.com/onthegomap/planetiler/releases/latest/download/planetiler.jar
-java -Xmx8g -jar planetiler.jar --osm-path=turkey-latest.osm.pbf --output=turkey.pmtiles
-# تُخدَم على http://localhost:8080/turkey.pmtiles
+./infra/tiles/build-istanbul.sh        # يحتاج أداة pmtiles؛ يقتطع إسطنبول (~150MB) من Protomaps
+# تُخدَم على http://localhost:8080/istanbul.pmtiles
 ```
 
 يجب أن تظهر نسبة «© OpenStreetMap contributors» على كل خريطة (ODbL).
