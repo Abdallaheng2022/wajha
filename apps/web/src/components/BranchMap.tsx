@@ -83,6 +83,8 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
   const map = useRef<maplibregl.Map | null>(null);
   const userMarker = useRef<maplibregl.Marker | null>(null);
   const [sat, setSat] = useState(false);
+  const branchesRef = useRef(branches);
+  useEffect(() => { branchesRef.current = branches; }, [branches]);
   const onSelectRef = useRef(onSelect);
   useEffect(() => { onSelectRef.current = onSelect; }, [onSelect]);
   const onViewRef = useRef(onViewChange);
@@ -188,6 +190,8 @@ export default function BranchMap({ branches, selectedId, userPos, onSelect, onV
     const mk = new maplibregl.Marker({ element: dot, draggable: true }).setLngLat([userPos.lng, userPos.lat]).addTo(map.current);
     mk.on("dragend", () => { const p = mk.getLngLat(); onUserMoveRef.current?.({ lat: p.lat, lng: p.lng }); });
     userMarker.current = mk;
+    // With results, the results effect fits both; alone, zoom to street level so the neighbourhood shows.
+    if (!branchesRef.current.length) map.current.easeTo({ center: [userPos.lng, userPos.lat], zoom: 15, duration: 700 });
   }, [userPos]);
 
   useEffect(() => {
