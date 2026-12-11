@@ -21,7 +21,7 @@ export function SearchBox(p: Props) {
         <Icon name="search" className="size-5 shrink-0 text-gray-400" />
         <input
           value={p.q} onChange={(e) => p.onQChange(e.target.value)} onFocus={p.onFocus} enterKeyHint="search"
-          aria-label="ابحث عن علامة أو صنف" placeholder="شاورما، كنافة، صيدلية، eczane…"
+          aria-label="ابحث عن علامة أو صنف أو حي" placeholder="شاورما، صيدلية، أو اسم حيّك…"
           className="min-w-0 flex-1 bg-transparent py-3 text-[15px] text-gray-900 outline-none placeholder:text-gray-400"
         />
         {p.q && (

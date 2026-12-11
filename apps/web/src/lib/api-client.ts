@@ -3,6 +3,7 @@ import type { ManagedBranch, SessionUser } from "@/types/auth";
 import type { BranchHit, EventType } from "@/types/branch";
 import type { BrandOption, ImportPreview } from "@/types/import";
 import type { Schedule } from "@/types/hours";
+import type { Locality } from "@/types/locality";
 import type { Offer, OfferInput } from "@/types/offer";
 import type { ApprovedClaim, BrandClaim, ClaimableBrand, ClaimInput, ClaimSetup, ClaimStatus } from "@/types/claim";
 
@@ -31,6 +32,9 @@ export function searchBranches(p: SearchParams) {
   if (p.openNow) qs.set("open_now", "1");
   return request<ListResponse<BranchHit>>(`/search?${qs}`);
 }
+
+export const searchLocalities = (q: string) =>
+  request<ListResponse<Locality>>(`/localities?${new URLSearchParams({ q })}`);
 
 /** Fire-and-forget analytics; survives page navigation thanks to sendBeacon. */
 export function trackEvent(type: EventType, branch_id: string) {

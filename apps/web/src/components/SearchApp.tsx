@@ -3,11 +3,13 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { LocalityChips } from "@/components/LocalityChips";
 import { ResultList } from "@/components/ResultList";
 import { SearchBox } from "@/components/SearchBox";
 import { Logo } from "@/components/ui/Logo";
-import { ApiClientError, searchBranches, trackEvent } from "@/lib/api-client";
+import { ApiClientError, searchBranches, searchLocalities, trackEvent } from "@/lib/api-client";
 import type { BranchHit } from "@/types/branch";
+import type { Locality } from "@/types/locality";
 
 const BranchMap = dynamic(() => import("@/components/BranchMap"), {
   ssr: false,
@@ -33,10 +35,12 @@ export function SearchApp() {
   // Without GPS, search around what the user is looking at (the map centre), not all of Istanbul.
   const view = useRef<Pos>({ lat: 41.0082, lng: 28.9784 });
   const [moved, setMoved] = useState(false);
+  const [places, setPlaces] = useState<Locality[]>([]);
 
   const search = useCallback(async (query: string, p: Pos | null, open: boolean) => {
-    if (!query.trim()) { setResults(null); setError(null); return; }
     const id = ++reqId.current; // ignore out-of-order responses while typing
+    if (!query.trim()) { setResults(null); setError(null); setPlaces([]); return; }
+    searchLocalities(query).then((r) => id === reqId.current && setPlaces(r.data), () => setPlaces([]));
     setLoading(true);
     setError(null);
     try {
@@ -81,6 +85,8 @@ export function SearchApp() {
 
   const select = (id: string) => { setSelected(id); setSheetOpen(true); trackEvent("view", id); };
   const pick = (c: string) => setQ(c);
+  // A chosen neighbourhood replaces the browser's guess; the dot can then be dragged to the exact street.
+  const pickPlace = (l: Locality) => { setPos({ lat: l.lat, lng: l.lng }); setAccuracy(0); setResults(null); setQ(""); };
 
   return (
     <main className="relative h-dvh overflow-hidden">
@@ -126,6 +132,7 @@ export function SearchApp() {
           />
         </div>
         <div className="scroll-thin min-h-0 flex-1 overflow-y-auto bg-gray-50/60">
+          <LocalityChips items={places} onPick={pickPlace} />
           <ResultList query={q} results={results} total={total} loading={loading} error={error}
             selectedId={selected} onSelect={select} onPick={pick} onRetry={() => search(q, pos, openNow)} />
         </div>

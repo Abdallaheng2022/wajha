@@ -1,0 +1,10138 @@
+[
+{
+"name": "Adalar",
+"ar": "جزر_الأمراء",
+"kind": "county",
+"district": "Adalar",
+"lat": 40.876259,
+"lng": 29.091033
+},
+{
+"name": "Araba Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Adalar",
+"lat": 40.874192,
+"lng": 29.128598
+},
+{
+"name": "Burgazada",
+"ar": "بورقازادا",
+"kind": "macrohood",
+"district": "Adalar",
+"lat": 40.880277,
+"lng": 29.069485
+},
+{
+"name": "Demokrasi Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Adalar",
+"lat": 40.86517,
+"lng": 28.993782
+},
+{
+"name": "Heybeliada",
+"ar": "هيبيلي ادا",
+"kind": "macrohood",
+"district": "Adalar",
+"lat": 40.877412,
+"lng": 29.099268
+},
+{
+"name": "Kınalıada",
+"ar": "كنالايدا",
+"kind": "macrohood",
+"district": "Adalar",
+"lat": 40.908891,
+"lng": 29.054798
+},
+{
+"name": "Maden",
+"ar": "معدن",
+"kind": "macrohood",
+"district": "Adalar",
+"lat": 40.873905,
+"lng": 29.130988
+},
+{
+"name": "Nizam",
+"ar": "نظام",
+"kind": "macrohood",
+"district": "Adalar",
+"lat": 40.873726,
+"lng": 29.128458
+},
+{
+"name": "Rıhtım Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Adalar",
+"lat": 40.873919,
+"lng": 29.12637
+},
+{
+"name": "Adnan Menderes",
+"ar": "عدنان منديريس",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.213253,
+"lng": 28.703907
+},
+{
+"name": "Anadolu",
+"ar": "أناضولو",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.185169,
+"lng": 28.749452
+},
+{
+"name": "Arnavutköy",
+"ar": "ارناؤوط كوي",
+"kind": "county",
+"district": "Arnavutköy",
+"lat": 41.184471,
+"lng": 28.741245
+},
+{
+"name": "Arnavutköy Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.182452,
+"lng": 28.742655
+},
+{
+"name": "Atatürk",
+"ar": "أتاتورك",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.188663,
+"lng": 28.758465
+},
+{
+"name": "Baklalı",
+"ar": "باكلالِ",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.258862,
+"lng": 28.652605
+},
+{
+"name": "Balaban",
+"ar": "بالا بانب يورون",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.309809,
+"lng": 28.61379
+},
+{
+"name": "Bolluca",
+"ar": "بولوجا",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.19866,
+"lng": 28.766648
+},
+{
+"name": "Boyalık",
+"ar": "بويالِك",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.263465,
+"lng": 28.629323
+},
+{
+"name": "Boğazköy İstiklal",
+"ar": "بوغاز كوي استيكلال",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.181665,
+"lng": 28.773836
+},
+{
+"name": "Deliklikaya",
+"ar": "ديليككايا",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.111523,
+"lng": 28.654529
+},
+{
+"name": "Dursunköy",
+"ar": "دورسون كوي",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.204103,
+"lng": 28.636201
+},
+{
+"name": "Durusu",
+"ar": "دوروسو",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.300846,
+"lng": 28.677486
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.218863,
+"lng": 28.702835
+},
+{
+"name": "Germe",
+"ar": null,
+"kind": "neighborhood",
+"district": "Arnavutköy",
+"lat": 41.273682,
+"lng": 28.661751
+},
+{
+"name": "Hacımaşlı",
+"ar": null,
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.155452,
+"lng": 28.712308
+},
+{
+"name": "Hadımköy",
+"ar": "هادِم كوي",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.158559,
+"lng": 28.621269
+},
+{
+"name": "Haraççı",
+"ar": null,
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.176365,
+"lng": 28.702428
+},
+{
+"name": "Hastane",
+"ar": "هاستاني",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.153773,
+"lng": 28.619452
+},
+{
+"name": "Hicret",
+"ar": "هجرت",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.197665,
+"lng": 28.755122
+},
+{
+"name": "Karaburun",
+"ar": null,
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.345881,
+"lng": 28.68202
+},
+{
+"name": "Karlıbayır",
+"ar": null,
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.181754,
+"lng": 28.714995
+},
+{
+"name": "Mareşal Fevzi Çakmak",
+"ar": "م. فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.203268,
+"lng": 28.721051
+},
+{
+"name": "Mavigöl",
+"ar": "مافيقول",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.204218,
+"lng": 28.764377
+},
+{
+"name": "Mehmet Akif Ersoy",
+"ar": "محمد عاكف ايرسوي",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.208215,
+"lng": 28.708814
+},
+{
+"name": "Mustafa Kemal Paşa",
+"ar": "مصطفى كمال باشا",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.186827,
+"lng": 28.735883
+},
+{
+"name": "Nene hatun",
+"ar": "نانيهاتون",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.201834,
+"lng": 28.728986
+},
+{
+"name": "Sazlıbosna",
+"ar": "سازليبوسنا",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.155732,
+"lng": 28.673678
+},
+{
+"name": "Sincanlar",
+"ar": null,
+"kind": "microhood",
+"district": "Arnavutköy",
+"lat": 41.14352,
+"lng": 28.800874
+},
+{
+"name": "Tayakadın",
+"ar": "تاياكادِن",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.269504,
+"lng": 28.689606
+},
+{
+"name": "Taşoluk",
+"ar": null,
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.196058,
+"lng": 28.716796
+},
+{
+"name": "Terkos",
+"ar": "تيركوس",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.303644,
+"lng": 28.676071
+},
+{
+"name": "Yassıören",
+"ar": "ياسِ اورين",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.234817,
+"lng": 28.595838
+},
+{
+"name": "Yavuz Selim",
+"ar": "يافوز سليم",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.206319,
+"lng": 28.730726
+},
+{
+"name": "Yeniköy",
+"ar": null,
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.31785,
+"lng": 28.723111
+},
+{
+"name": "Yeşilbayır",
+"ar": "يشيلبايير",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.1302,
+"lng": 28.608562
+},
+{
+"name": "Yeşilbayır Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Arnavutköy",
+"lat": 41.130268,
+"lng": 28.608536
+},
+{
+"name": "Yunus Emre",
+"ar": "يونس إمري",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.185192,
+"lng": 28.760527
+},
+{
+"name": "Çilingir",
+"ar": "تشيلينقر",
+"kind": "locality",
+"district": "Arnavutköy",
+"lat": 41.187745,
+"lng": 28.678083
+},
+{
+"name": "Ömerli",
+"ar": "عمرلي",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.116134,
+"lng": 28.638001
+},
+{
+"name": "İmrahor",
+"ar": "امراهور",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.215612,
+"lng": 28.746326
+},
+{
+"name": "İmrahor Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Arnavutköy",
+"lat": 41.215573,
+"lng": 28.74574
+},
+{
+"name": "İslambey",
+"ar": "اسلامبي",
+"kind": "macrohood",
+"district": "Arnavutköy",
+"lat": 41.188301,
+"lng": 28.741815
+},
+{
+"name": "Atatürk",
+"ar": null,
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.990839,
+"lng": 29.126553
+},
+{
+"name": "Ataşehir",
+"ar": "أتاشهر",
+"kind": "county",
+"district": "Ataşehir",
+"lat": 40.992938,
+"lng": 29.113519
+},
+{
+"name": "Aşıkveysel",
+"ar": "عشق فيصل",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 41.004573,
+"lng": 29.091795
+},
+{
+"name": "Barbaros",
+"ar": "بارباروس",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.990252,
+"lng": 29.1036
+},
+{
+"name": "Batı Ataşehir",
+"ar": "باتي أتاشهير",
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.994794,
+"lng": 29.107422
+},
+{
+"name": "Bağlariçi",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.979959,
+"lng": 29.110014
+},
+{
+"name": "Cumhuriyet Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.994018,
+"lng": 29.108813
+},
+{
+"name": "Doğu Ataşehir",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.992601,
+"lng": 29.127228
+},
+{
+"name": "Emekevler",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.988241,
+"lng": 29.142756
+},
+{
+"name": "Esatpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 41.004978,
+"lng": 29.08286
+},
+{
+"name": "Ferhatpaşa",
+"ar": "فرح باشا",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.986047,
+"lng": 29.18038
+},
+{
+"name": "Fetih",
+"ar": "فتح",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 41.004642,
+"lng": 29.076205
+},
+{
+"name": "Karakol Yolu",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.972988,
+"lng": 29.119209
+},
+{
+"name": "Kayışdağı",
+"ar": "كايشداغي",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.983697,
+"lng": 29.143198
+},
+{
+"name": "Kocaceviz",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.980531,
+"lng": 29.122454
+},
+{
+"name": "Küçükbakkalköy",
+"ar": "كوتشوك باكالكوي",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.980335,
+"lng": 29.113078
+},
+{
+"name": "Mevlana",
+"ar": "مولانا",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.985888,
+"lng": 29.153241
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنان",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.986237,
+"lng": 29.159506
+},
+{
+"name": "Mustafa Kemal",
+"ar": "مصطفى كمال",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 41.001533,
+"lng": 29.095236
+},
+{
+"name": "Otosanayi",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.96389,
+"lng": 29.109824
+},
+{
+"name": "Yeni Çamlıca",
+"ar": "ينيتشاملجا",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.990423,
+"lng": 29.163628
+},
+{
+"name": "Yenisahra",
+"ar": "ينيصاحارا",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.988728,
+"lng": 29.090679
+},
+{
+"name": "Yeniyol",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.973677,
+"lng": 29.113969
+},
+{
+"name": "Yenişehir",
+"ar": "يني شهير",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.993945,
+"lng": 29.140645
+},
+{
+"name": "Örnek",
+"ar": "أورنيك",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.995667,
+"lng": 29.078431
+},
+{
+"name": "Üçdutlar",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.983305,
+"lng": 29.107775
+},
+{
+"name": "İnönü",
+"ar": "أتاشهير",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.977294,
+"lng": 29.138522
+},
+{
+"name": "İçerenköy",
+"ar": "ايتشيرينكويو",
+"kind": "macrohood",
+"district": "Ataşehir",
+"lat": 40.970109,
+"lng": 29.111057
+},
+{
+"name": "İçerenköy Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Ataşehir",
+"lat": 40.968831,
+"lng": 29.115133
+},
+{
+"name": "Ambarlı",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.973732,
+"lng": 28.714165
+},
+{
+"name": "Ambarlı Köy Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Avcılar",
+"lat": 40.973437,
+"lng": 28.714219
+},
+{
+"name": "Ambarlı Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Avcılar",
+"lat": 40.974224,
+"lng": 28.714594
+},
+{
+"name": "Avcılar",
+"ar": "أوجيلر",
+"kind": "county",
+"district": "Avcılar",
+"lat": 40.979939,
+"lng": 28.721669
+},
+{
+"name": "Cihangir",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.987329,
+"lng": 28.709725
+},
+{
+"name": "Denizköşkler",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.976468,
+"lng": 28.733002
+},
+{
+"name": "Firuzköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 41.009394,
+"lng": 28.710488
+},
+{
+"name": "Gümüşpala",
+"ar": "قوموشبالا",
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.98106,
+"lng": 28.735703
+},
+{
+"name": "Ispartakule",
+"ar": null,
+"kind": "microhood",
+"district": "Avcılar",
+"lat": 41.068371,
+"lng": 28.703771
+},
+{
+"name": "Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.9799,
+"lng": 28.721643
+},
+{
+"name": "Mustafa Kemal Paşa",
+"ar": "مصطفى كمال باشا",
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 41.001792,
+"lng": 28.706042
+},
+{
+"name": "Tahtakale",
+"ar": "اهتاكالي",
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 41.058529,
+"lng": 28.728009
+},
+{
+"name": "Yeşilkent",
+"ar": "يشيلكنت",
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 41.031415,
+"lng": 28.70238
+},
+{
+"name": "Üniversite",
+"ar": null,
+"kind": "macrohood",
+"district": "Avcılar",
+"lat": 40.98879,
+"lng": 28.721652
+},
+{
+"name": "Bahçelievler",
+"ar": "باغجةلي أولر",
+"kind": "county",
+"district": "Bahçelievler",
+"lat": 41.00305,
+"lng": 28.86577
+},
+{
+"name": "Camlıkahve",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 41.01428,
+"lng": 28.863047
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهوريّت",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.017112,
+"lng": 28.852933
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.001653,
+"lng": 28.832943
+},
+{
+"name": "Hürriyet",
+"ar": "حرييت",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 40.994148,
+"lng": 28.841164
+},
+{
+"name": "Kocasinan Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.017036,
+"lng": 28.841975
+},
+{
+"name": "Siyavuşpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 40.998891,
+"lng": 28.853995
+},
+{
+"name": "Soğanlı",
+"ar": "سوغانلِى",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.0109,
+"lng": 28.855516
+},
+{
+"name": "UEFA Kupası Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 40.998867,
+"lng": 28.858503
+},
+{
+"name": "Yayla",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 41.002423,
+"lng": 28.86287
+},
+{
+"name": "Yenibosna Merkez",
+"ar": "ينيبوسنا ميركيز",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.013494,
+"lng": 28.825132
+},
+{
+"name": "Zafer",
+"ar": "زافر",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.000752,
+"lng": 28.837577
+},
+{
+"name": "Çalışlar",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 41.00165,
+"lng": 28.870676
+},
+{
+"name": "Çobançeşme",
+"ar": "تشوبانتشيشمي",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 41.004377,
+"lng": 28.826637
+},
+{
+"name": "Ömür",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 40.999051,
+"lng": 28.872993
+},
+{
+"name": "Ünverdi",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 41.003245,
+"lng": 28.865708
+},
+{
+"name": "Üçevler",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 41.008902,
+"lng": 28.841418
+},
+{
+"name": "Şirinevler",
+"ar": "شيرين ايفلر",
+"kind": "macrohood",
+"district": "Bahçelievler",
+"lat": 40.995652,
+"lng": 28.848635
+},
+{
+"name": "Şirinevler Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Bahçelievler",
+"lat": 40.99219,
+"lng": 28.845516
+},
+{
+"name": "Ataköy",
+"ar": null,
+"kind": "microhood",
+"district": "Bakırköy",
+"lat": 40.979965,
+"lng": 28.857825
+},
+{
+"name": "Ataköy 1. Kısım",
+"ar": null,
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.977329,
+"lng": 28.867513
+},
+{
+"name": "Ataköy 2-5-6. Kısım",
+"ar": null,
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.977617,
+"lng": 28.857788
+},
+{
+"name": "Ataköy 3-4-11. Kısım",
+"ar": "أتاكوي 3-4-11 كسيم",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.981302,
+"lng": 28.859436
+},
+{
+"name": "Ataköy 7-8-9-10. Kısım",
+"ar": null,
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.986388,
+"lng": 28.846466
+},
+{
+"name": "Bakırköy",
+"ar": "بكر كوي",
+"kind": "county",
+"district": "Bakırköy",
+"lat": 40.978259,
+"lng": 28.874446
+},
+{
+"name": "Basınköy",
+"ar": "باسين كوي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.979703,
+"lng": 28.780426
+},
+{
+"name": "Cevizlik",
+"ar": "جيفيزليك",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.978571,
+"lng": 28.87548
+},
+{
+"name": "Florya",
+"ar": null,
+"kind": "microhood",
+"district": "Bakırköy",
+"lat": 40.975948,
+"lng": 28.791013
+},
+{
+"name": "Kartaltepe",
+"ar": "كارتالتيبي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.985211,
+"lng": 28.875955
+},
+{
+"name": "Osmaniye",
+"ar": "عصمانيي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.993898,
+"lng": 28.879587
+},
+{
+"name": "Sakızağacı",
+"ar": "سكيزأغاجي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.977712,
+"lng": 28.879234
+},
+{
+"name": "Yenimahalle",
+"ar": "يني محلي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.979693,
+"lng": 28.878888
+},
+{
+"name": "Yeşilköy",
+"ar": "يشيل كوي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.958983,
+"lng": 28.822557
+},
+{
+"name": "Yeşilyurt",
+"ar": "يشيل يورت",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.964175,
+"lng": 28.838103
+},
+{
+"name": "Zeytinlik",
+"ar": "زيتينليك",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.978962,
+"lng": 28.872403
+},
+{
+"name": "Zuhuratbaba",
+"ar": "زهورات بابا",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.982414,
+"lng": 28.87113
+},
+{
+"name": "İncirli",
+"ar": null,
+"kind": "microhood",
+"district": "Bakırköy",
+"lat": 40.992164,
+"lng": 28.869851
+},
+{
+"name": "Şenlikköy",
+"ar": "شينليككوي",
+"kind": "macrohood",
+"district": "Bakırköy",
+"lat": 40.981149,
+"lng": 28.795145
+},
+{
+"name": "Altıntepsi",
+"ar": "آلتنتيبيسي",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.038874,
+"lng": 28.901587
+},
+{
+"name": "Bayrampaşa",
+"ar": "بيرم باشا",
+"kind": "county",
+"district": "Bayrampaşa",
+"lat": 41.034555,
+"lng": 28.911842
+},
+{
+"name": "Bereç",
+"ar": null,
+"kind": "microhood",
+"district": "Bayrampaşa",
+"lat": 41.053767,
+"lng": 28.91041
+},
+{
+"name": "Cevatpaşa",
+"ar": "جواد باشا",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.070013,
+"lng": 28.884858
+},
+{
+"name": "Kartaltepe",
+"ar": "كارتالتيبي",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.054732,
+"lng": 28.903413
+},
+{
+"name": "Kocatepe",
+"ar": "كوجاتيبي",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.051553,
+"lng": 28.897957
+},
+{
+"name": "Muratpaşa",
+"ar": "مراد باشا",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.047301,
+"lng": 28.906293
+},
+{
+"name": "Numunebağ",
+"ar": null,
+"kind": "microhood",
+"district": "Bayrampaşa",
+"lat": 41.037535,
+"lng": 28.913653
+},
+{
+"name": "Orta",
+"ar": null,
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.033312,
+"lng": 28.912594
+},
+{
+"name": "Ortamahalle",
+"ar": null,
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.033312,
+"lng": 28.912594
+},
+{
+"name": "Terazidere",
+"ar": null,
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.032747,
+"lng": 28.901411
+},
+{
+"name": "Vatan",
+"ar": "وطن",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.034429,
+"lng": 28.907068
+},
+{
+"name": "Yenidoğan",
+"ar": null,
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.037291,
+"lng": 28.912222
+},
+{
+"name": "Yıldırım",
+"ar": "يلديريم",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.063757,
+"lng": 28.891462
+},
+{
+"name": "İsmet Paşa",
+"ar": "إسمت باشا",
+"kind": "macrohood",
+"district": "Bayrampaşa",
+"lat": 41.041654,
+"lng": 28.906689
+},
+{
+"name": "100. Yıl",
+"ar": "يوزونجو يل",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.063656,
+"lng": 28.85257
+},
+{
+"name": "15 Temmuz",
+"ar": null,
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.037911,
+"lng": 28.819528
+},
+{
+"name": "Barbaros",
+"ar": "بارباروس",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.024529,
+"lng": 28.838717
+},
+{
+"name": "Bağcılar",
+"ar": "باغجيلر",
+"kind": "county",
+"district": "Bağcılar",
+"lat": 41.034547,
+"lng": 28.856756
+},
+{
+"name": "Bağlar",
+"ar": "باغلار",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.022887,
+"lng": 28.824829
+},
+{
+"name": "Demirkapı",
+"ar": "ديميركابي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.049786,
+"lng": 28.836748
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.05185,
+"lng": 28.845039
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.04579,
+"lng": 28.855618
+},
+{
+"name": "Göztepe",
+"ar": "قوزتيبي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.060509,
+"lng": 28.835553
+},
+{
+"name": "Güneşli",
+"ar": "قونيشلي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.033087,
+"lng": 28.830518
+},
+{
+"name": "Hürriyet",
+"ar": "حرييت",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.027884,
+"lng": 28.830821
+},
+{
+"name": "Kemalpaşa",
+"ar": "كمال باشا",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.051139,
+"lng": 28.851447
+},
+{
+"name": "Kirazlı",
+"ar": "كيرازلي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.034281,
+"lng": 28.836391
+},
+{
+"name": "Kâzım Karabekir",
+"ar": "كاظم كارابكير",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.025608,
+"lng": 28.845522
+},
+{
+"name": "Mahmutbey",
+"ar": "محمود بي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.055974,
+"lng": 28.824531
+},
+{
+"name": "Malta",
+"ar": null,
+"kind": "microhood",
+"district": "Bağcılar",
+"lat": 41.023178,
+"lng": 28.857342
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.032355,
+"lng": 28.863303
+},
+{
+"name": "Sancaktepe",
+"ar": null,
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.036676,
+"lng": 28.857115
+},
+{
+"name": "Yavuz Selim",
+"ar": "يافوز سليم",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.035596,
+"lng": 28.851684
+},
+{
+"name": "Yenigün",
+"ar": "ينيقون",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.022636,
+"lng": 28.859092
+},
+{
+"name": "Yenimahalle",
+"ar": "يني محلي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.041613,
+"lng": 28.83972
+},
+{
+"name": "Yıldıztepe",
+"ar": "يلديزتيبي",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.026199,
+"lng": 28.855698
+},
+{
+"name": "Çınar",
+"ar": "تشينار",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.036816,
+"lng": 28.86053
+},
+{
+"name": "İnönü",
+"ar": "إنونو",
+"kind": "macrohood",
+"district": "Bağcılar",
+"lat": 41.032884,
+"lng": 28.854192
+},
+{
+"name": "4. Etap",
+"ar": null,
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.101974,
+"lng": 28.810948
+},
+{
+"name": "5. Etap",
+"ar": null,
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.10349,
+"lng": 28.803787
+},
+{
+"name": "Altınşehir",
+"ar": "آلتنشهير",
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.0689,
+"lng": 28.752908
+},
+{
+"name": "Ayazma",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.074082,
+"lng": 28.778746
+},
+{
+"name": "Bahçeşehir",
+"ar": null,
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.064166,
+"lng": 28.685301
+},
+{
+"name": "Bahçeşehir 1. Kısım",
+"ar": "باهتشيشهير بيرينجي كيسم",
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.06384,
+"lng": 28.691179
+},
+{
+"name": "Bahçeşehir 2. Kısım",
+"ar": "باهتشيشهير 2. قيسم",
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.066477,
+"lng": 28.678074
+},
+{
+"name": "Bayramtepe",
+"ar": null,
+"kind": "neighborhood",
+"district": "Başakşehir",
+"lat": 41.073714,
+"lng": 28.7512
+},
+{
+"name": "Başak",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.103708,
+"lng": 28.807043
+},
+{
+"name": "Başakşehir",
+"ar": "بشاق شهر",
+"kind": "county",
+"district": "Başakşehir",
+"lat": 41.107579,
+"lng": 28.795071
+},
+{
+"name": "Başakşehir Kent Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.119476,
+"lng": 28.77136
+},
+{
+"name": "Boğazköy",
+"ar": "بوغازكوي",
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.081331,
+"lng": 28.670197
+},
+{
+"name": "Eski Şamlar",
+"ar": null,
+"kind": "locality",
+"district": "Başakşehir",
+"lat": 41.124301,
+"lng": 28.735897
+},
+{
+"name": "Güvercintepe",
+"ar": "قوفيرجينتيبي",
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.077152,
+"lng": 28.751881
+},
+{
+"name": "Hoşdere",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.083554,
+"lng": 28.658999
+},
+{
+"name": "Kayabaşı",
+"ar": "كاياباشي",
+"kind": "locality",
+"district": "Başakşehir",
+"lat": 41.111218,
+"lng": 28.742712
+},
+{
+"name": "Kayaşehir",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.108615,
+"lng": 28.767736
+},
+{
+"name": "Metrokent",
+"ar": null,
+"kind": "microhood",
+"district": "Başakşehir",
+"lat": 41.106802,
+"lng": 28.80361
+},
+{
+"name": "Onurkent",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.113456,
+"lng": 28.790892
+},
+{
+"name": "Vaditepe",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.077738,
+"lng": 28.693966
+},
+{
+"name": "Ziya Gökalp",
+"ar": "زييا قوقلب",
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.075184,
+"lng": 28.787908
+},
+{
+"name": "İkitelli OSB",
+"ar": null,
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.069873,
+"lng": 28.805079
+},
+{
+"name": "Şahintepe",
+"ar": "شاهينتيبي",
+"kind": "macrohood",
+"district": "Başakşehir",
+"lat": 41.073128,
+"lng": 28.726494
+},
+{
+"name": "Şamlar",
+"ar": null,
+"kind": "locality",
+"district": "Başakşehir",
+"lat": 41.12491,
+"lng": 28.739068
+},
+{
+"name": "Acarlar",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.11242,
+"lng": 29.126861
+},
+{
+"name": "Akbaba",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.150443,
+"lng": 29.115402
+},
+{
+"name": "Alibahadır",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.179684,
+"lng": 29.20309
+},
+{
+"name": "Anadolu Hisarı",
+"ar": "أناضولو حصاري",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.084092,
+"lng": 29.068368
+},
+{
+"name": "Anadolu Kavağı",
+"ar": "أنادولو كافاغى",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.17391,
+"lng": 29.088689
+},
+{
+"name": "Anadolufeneri",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.216755,
+"lng": 29.1534
+},
+{
+"name": "Baklacı",
+"ar": "باكلاجي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.062799,
+"lng": 29.160281
+},
+{
+"name": "Beykoz",
+"ar": "بيكوز",
+"kind": "county",
+"district": "Beykoz",
+"lat": 41.138738,
+"lng": 29.221599
+},
+{
+"name": "Bozhane",
+"ar": "بوزهانى",
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.164287,
+"lng": 29.272459
+},
+{
+"name": "Cumhuriyet Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.128892,
+"lng": 29.260434
+},
+{
+"name": "Cumhuriyetköy",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.129065,
+"lng": 29.260744
+},
+{
+"name": "Dereseki",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.15198,
+"lng": 29.129834
+},
+{
+"name": "Değirmendere",
+"ar": null,
+"kind": "neighborhood",
+"district": "Beykoz",
+"lat": 41.17955,
+"lng": 29.23155
+},
+{
+"name": "Elmalı",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.136832,
+"lng": 29.132428
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.090301,
+"lng": 29.123923
+},
+{
+"name": "Göksu",
+"ar": "قوكسو",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.078885,
+"lng": 29.073552
+},
+{
+"name": "Göllü",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.175291,
+"lng": 29.271656
+},
+{
+"name": "Görele",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.115185,
+"lng": 29.147861
+},
+{
+"name": "Göztepe",
+"ar": "قوزتيبي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.081094,
+"lng": 29.080025
+},
+{
+"name": "Gümüşsuyu",
+"ar": "قوموشسويو",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.127475,
+"lng": 29.101905
+},
+{
+"name": "Kanlıca",
+"ar": "كانلجا",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.09972,
+"lng": 29.066078
+},
+{
+"name": "Kavacık",
+"ar": "كافاجيك",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.093005,
+"lng": 29.086191
+},
+{
+"name": "Kaynarca",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.180162,
+"lng": 29.159345
+},
+{
+"name": "Kılıçlı",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.152948,
+"lng": 29.299799
+},
+{
+"name": "Mahmutşevketpaşa",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.152136,
+"lng": 29.188917
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.134454,
+"lng": 29.092646
+},
+{
+"name": "Ortaçeşme",
+"ar": "أورتا تشيشمي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.145472,
+"lng": 29.087327
+},
+{
+"name": "Ortaçeşme Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.148187,
+"lng": 29.087194
+},
+{
+"name": "Otağtepe",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.089829,
+"lng": 29.079875
+},
+{
+"name": "Paşabahçe",
+"ar": "باشابهتشي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.115874,
+"lng": 29.095423
+},
+{
+"name": "Paşamandıra",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.184258,
+"lng": 29.25001
+},
+{
+"name": "Plazalar",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.091424,
+"lng": 29.09488
+},
+{
+"name": "Polonezköy",
+"ar": "بولونز كوي",
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.110036,
+"lng": 29.211811
+},
+{
+"name": "Poyrazköy",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.206296,
+"lng": 29.133429
+},
+{
+"name": "Riva",
+"ar": "ريفا",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.224349,
+"lng": 29.218315
+},
+{
+"name": "Riva Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.224032,
+"lng": 29.217881
+},
+{
+"name": "Rüzgarlıbahçe",
+"ar": "روزقارليبهتشي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.095163,
+"lng": 29.098964
+},
+{
+"name": "Soğuksu",
+"ar": "سوغوكسو",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.113242,
+"lng": 29.107537
+},
+{
+"name": "Tokatköy",
+"ar": "تقى كوي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.151273,
+"lng": 29.090294
+},
+{
+"name": "Yalıköy",
+"ar": "ياليكوي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.137602,
+"lng": 29.085926
+},
+{
+"name": "Yavuz Selim",
+"ar": "يافوز سليم",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.081081,
+"lng": 29.156683
+},
+{
+"name": "Yeni Mahalle",
+"ar": "يني محلي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.068315,
+"lng": 29.082228
+},
+{
+"name": "Zerzavatçı",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.127313,
+"lng": 29.159118
+},
+{
+"name": "Çamlıbahçe",
+"ar": "تشامليبهتشي",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.148621,
+"lng": 29.083159
+},
+{
+"name": "Çavuşbaşı",
+"ar": null,
+"kind": "microhood",
+"district": "Beykoz",
+"lat": 41.082473,
+"lng": 29.138682
+},
+{
+"name": "Çavuşbaşı Çiftlik",
+"ar": "تشيفتلك",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.080584,
+"lng": 29.140227
+},
+{
+"name": "Çengeldere",
+"ar": "تشينقيلديري",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.095077,
+"lng": 29.146183
+},
+{
+"name": "Çiğdem",
+"ar": "تشيغدم",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.110392,
+"lng": 29.099622
+},
+{
+"name": "Çubuklu",
+"ar": "تشوبوكلو",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.107036,
+"lng": 29.082335
+},
+{
+"name": "Örnekköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.142423,
+"lng": 29.145988
+},
+{
+"name": "Öğümce",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.163285,
+"lng": 29.266707
+},
+{
+"name": "İncirköy",
+"ar": "إنجيركويو",
+"kind": "macrohood",
+"district": "Beykoz",
+"lat": 41.118642,
+"lng": 29.100021
+},
+{
+"name": "İshaklı",
+"ar": null,
+"kind": "locality",
+"district": "Beykoz",
+"lat": 41.139691,
+"lng": 29.302786
+},
+{
+"name": "Adnan Kahveci",
+"ar": "عدنان قاهفاجي",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 41.006199,
+"lng": 28.630923
+},
+{
+"name": "Barış",
+"ar": "باريش",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.998906,
+"lng": 28.652253
+},
+{
+"name": "Beylikdüzü",
+"ar": "بيلكدوزو",
+"kind": "county",
+"district": "Beylikdüzü",
+"lat": 41.003815,
+"lng": 28.637288
+},
+{
+"name": "Beylikdüzü OSB",
+"ar": null,
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.996962,
+"lng": 28.661412
+},
+{
+"name": "Beylikdüzü Organize Sanayi Bölgesi",
+"ar": null,
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.996962,
+"lng": 28.661412
+},
+{
+"name": "Büyükşehir",
+"ar": "بيوكشهير",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 41.008856,
+"lng": 28.647306
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 41.009833,
+"lng": 28.641247
+},
+{
+"name": "Dereağzı",
+"ar": "ديري أغا",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.986396,
+"lng": 28.616685
+},
+{
+"name": "Gürpınar",
+"ar": "قوربينار",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.989865,
+"lng": 28.611049
+},
+{
+"name": "Kavaklı",
+"ar": "كافاكلي",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.981949,
+"lng": 28.640326
+},
+{
+"name": "Marmara",
+"ar": "مرمرا",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.981859,
+"lng": 28.67194
+},
+{
+"name": "Sahil",
+"ar": null,
+"kind": "neighborhood",
+"district": "Beylikdüzü",
+"lat": 40.970875,
+"lng": 28.648953
+},
+{
+"name": "Yakuplu",
+"ar": "ياكوبلو",
+"kind": "macrohood",
+"district": "Beylikdüzü",
+"lat": 40.988419,
+"lng": 28.669736
+},
+{
+"name": "Arap Cami",
+"ar": "عرب جامع",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.023533,
+"lng": 28.971215
+},
+{
+"name": "Asmalı Mescit",
+"ar": "عصملي مسجد",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.030949,
+"lng": 28.974917
+},
+{
+"name": "Azapkapı",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.02507,
+"lng": 28.968651
+},
+{
+"name": "Bademlik",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.053123,
+"lng": 28.94755
+},
+{
+"name": "Bedrettin",
+"ar": "بدرالدين",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.028945,
+"lng": 28.968862
+},
+{
+"name": "Bereketzade",
+"ar": "بركاتزادي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.025336,
+"lng": 28.973318
+},
+{
+"name": "Beyoğlu",
+"ar": "بك أوغلي",
+"kind": "county",
+"district": "Beyoğlu",
+"lat": 41.028423,
+"lng": 28.973681
+},
+{
+"name": "Bostan",
+"ar": "بستان",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.038789,
+"lng": 28.976252
+},
+{
+"name": "Bülbül",
+"ar": "بلبل",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.039163,
+"lng": 28.979883
+},
+{
+"name": "Camiikebir",
+"ar": "الجامع الكبير",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.034777,
+"lng": 28.961141
+},
+{
+"name": "Cihangir",
+"ar": "جيهانقير",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.03304,
+"lng": 28.985319
+},
+{
+"name": "Dolapdere",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.038436,
+"lng": 28.97673
+},
+{
+"name": "Doğuş Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.027455,
+"lng": 28.986473
+},
+{
+"name": "Emekyemez",
+"ar": "ايكيميز",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.026003,
+"lng": 28.970385
+},
+{
+"name": "Evliya Çelebi",
+"ar": "ايفليي تشلبي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.0304,
+"lng": 28.973151
+},
+{
+"name": "Fetihtepe",
+"ar": "فاتح تيبي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.048293,
+"lng": 28.956875
+},
+{
+"name": "Firuzağa",
+"ar": "فيروز أغا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.030196,
+"lng": 28.98067
+},
+{
+"name": "Fındıklı",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.030712,
+"lng": 28.988543
+},
+{
+"name": "Galata",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.025286,
+"lng": 28.972792
+},
+{
+"name": "Gümüşsuyu",
+"ar": "قوموشسويو",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.037184,
+"lng": 28.988508
+},
+{
+"name": "Hacıahmet",
+"ar": "حجي أحمد",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.042188,
+"lng": 28.973941
+},
+{
+"name": "Hacıhüsrev",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.04107,
+"lng": 28.969381
+},
+{
+"name": "Hacımimi",
+"ar": "حجيميمي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.026805,
+"lng": 28.978278
+},
+{
+"name": "Halıcıoğlu",
+"ar": "حليجي أوغلو",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.048829,
+"lng": 28.949675
+},
+{
+"name": "Hasköy",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.043092,
+"lng": 28.953898
+},
+{
+"name": "Hüseyinağa",
+"ar": "حسين أغا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.034959,
+"lng": 28.978572
+},
+{
+"name": "Kabataş",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.035543,
+"lng": 28.993352
+},
+{
+"name": "Kadı Mehmet Efendi",
+"ar": "قاضي محمد افندي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.034421,
+"lng": 28.963916
+},
+{
+"name": "Kalyoncu Kulluğu",
+"ar": "كاليونجو كولوغو",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.036729,
+"lng": 28.975667
+},
+{
+"name": "Kamer Hatun",
+"ar": "كيمير هاتون",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.034911,
+"lng": 28.975177
+},
+{
+"name": "Kaptanpaşa",
+"ar": "قبطان باشا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.042277,
+"lng": 28.963838
+},
+{
+"name": "Karaköy",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.023435,
+"lng": 28.977217
+},
+{
+"name": "Kasımpaşa",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.035042,
+"lng": 28.965077
+},
+{
+"name": "Katip Mustafa Çelebi",
+"ar": "كاتب مصطفى تشلبي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.034483,
+"lng": 28.983013
+},
+{
+"name": "Kemankeş Karamustafa Paşa",
+"ar": "كمتنكيش كارامصطفى باشا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.024021,
+"lng": 28.978596
+},
+{
+"name": "Keçeci Piri",
+"ar": "كيتشيجي بيري",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.040688,
+"lng": 28.955568
+},
+{
+"name": "Kocatepe",
+"ar": "كوجاتيبي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.039597,
+"lng": 28.983572
+},
+{
+"name": "Kulaksız",
+"ar": "كولاكسيز",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.037692,
+"lng": 28.960796
+},
+{
+"name": "Kuledibi",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.025726,
+"lng": 28.973278
+},
+{
+"name": "Kuloğlu",
+"ar": "كول أغلو",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.032964,
+"lng": 28.98025
+},
+{
+"name": "Küçük Piyale",
+"ar": "كتشوك بييالي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.036844,
+"lng": 28.967614
+},
+{
+"name": "Kılıçali Paşa",
+"ar": "كيليتشالي باشا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.028405,
+"lng": 28.984088
+},
+{
+"name": "Müeyyedzade",
+"ar": "مؤيد زادي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.024894,
+"lng": 28.976043
+},
+{
+"name": "Piri Paşa",
+"ar": "بيري باشا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.04486,
+"lng": 28.951104
+},
+{
+"name": "Piyalepaşa",
+"ar": "بيياليباشا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.048263,
+"lng": 28.962248
+},
+{
+"name": "Pürtelaş Hasan Efendi",
+"ar": "بورتيلاش حسن أفندي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.030743,
+"lng": 28.987754
+},
+{
+"name": "Sururi Mehmet Efendi",
+"ar": "سوروري أحمد أفندي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.036841,
+"lng": 28.972357
+},
+{
+"name": "Sütlüce",
+"ar": "سوتلوجي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.05102,
+"lng": 28.944692
+},
+{
+"name": "Taksim",
+"ar": "تقسيم",
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.03752,
+"lng": 28.985426
+},
+{
+"name": "Taksim Meydanı",
+"ar": "ميدان تقسيم",
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.037833,
+"lng": 28.985016
+},
+{
+"name": "Talimhane",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.038958,
+"lng": 28.984712
+},
+{
+"name": "Tarlabaşı",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.039116,
+"lng": 28.978863
+},
+{
+"name": "Tepebaşı",
+"ar": "تيبي باشِى",
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.032476,
+"lng": 28.973583
+},
+{
+"name": "Tomtom",
+"ar": "تومتوم",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.030207,
+"lng": 28.977544
+},
+{
+"name": "Tophane",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.027316,
+"lng": 28.98085
+},
+{
+"name": "Tünel",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.02902,
+"lng": 28.97481
+},
+{
+"name": "Yahya Kahya",
+"ar": "يحيى كاهيا",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.033947,
+"lng": 28.971531
+},
+{
+"name": "Yenişehir",
+"ar": "ينيشيهير",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.042293,
+"lng": 28.978154
+},
+{
+"name": "Çatma Mescit",
+"ar": "تشاتما مسجد",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.032171,
+"lng": 28.9718
+},
+{
+"name": "Çukur",
+"ar": "تشوكور",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.037198,
+"lng": 28.978095
+},
+{
+"name": "Çıksalın",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.046006,
+"lng": 28.948653
+},
+{
+"name": "Ömer Avni",
+"ar": "عمر أفني",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.03492,
+"lng": 28.991923
+},
+{
+"name": "Örnektepe",
+"ar": "أورنيكتيبي",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.057607,
+"lng": 28.951456
+},
+{
+"name": "İstiklal",
+"ar": "استقلال",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.041619,
+"lng": 28.969237
+},
+{
+"name": "Şahkulu",
+"ar": "شاهكلولو",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.02764,
+"lng": 28.974532
+},
+{
+"name": "Şehit Muhtar",
+"ar": "شهيد مختار",
+"kind": "macrohood",
+"district": "Beyoğlu",
+"lat": 41.036754,
+"lng": 28.981869
+},
+{
+"name": "Şehitler Tepesi",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.038606,
+"lng": 28.993254
+},
+{
+"name": "Şişhane",
+"ar": null,
+"kind": "microhood",
+"district": "Beyoğlu",
+"lat": 41.028712,
+"lng": 28.970466
+},
+{
+"name": "Abbasağa",
+"ar": "عباس أغا",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.049574,
+"lng": 29.005171
+},
+{
+"name": "Akaretler",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.042092,
+"lng": 29.002863
+},
+{
+"name": "Akat",
+"ar": "أكات",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.085858,
+"lng": 29.026253
+},
+{
+"name": "Arnavutköy",
+"ar": "أرنافوت كوي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.067234,
+"lng": 29.043254
+},
+{
+"name": "Aşiyan",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.08181,
+"lng": 29.054568
+},
+{
+"name": "Balmumcu",
+"ar": "بالمومجو",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.059038,
+"lng": 29.014769
+},
+{
+"name": "Bebek",
+"ar": "بيبيك",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.079016,
+"lng": 29.043959
+},
+{
+"name": "Beşiktaş",
+"ar": "بشكطاش",
+"kind": "county",
+"district": "Beşiktaş",
+"lat": 41.042847,
+"lng": 29.007528
+},
+{
+"name": "Beşiktaş Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.041761,
+"lng": 29.0075
+},
+{
+"name": "Cihannüma",
+"ar": "جيهانوما",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.047023,
+"lng": 29.008062
+},
+{
+"name": "Dikilitaş",
+"ar": "ديكيليتاش",
+"kind": "neighborhood",
+"district": "Beşiktaş",
+"lat": 41.055431,
+"lng": 29.004849
+},
+{
+"name": "Etiler",
+"ar": "إيتلار",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.084009,
+"lng": 29.036608
+},
+{
+"name": "Gayrettepe",
+"ar": "كايري تيبي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.062226,
+"lng": 29.006191
+},
+{
+"name": "Karanfilköy",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.09039,
+"lng": 29.026179
+},
+{
+"name": "Konaklar",
+"ar": "كوناك لار",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.094948,
+"lng": 29.015231
+},
+{
+"name": "Kuruçeşme",
+"ar": "كوروتشيشمي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.062372,
+"lng": 29.03454
+},
+{
+"name": "Kültür",
+"ar": "كولتور",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.072865,
+"lng": 29.032359
+},
+{
+"name": "Levazım",
+"ar": "ليفازِم",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.062727,
+"lng": 29.019614
+},
+{
+"name": "Levent",
+"ar": "ليفينت",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.081572,
+"lng": 29.01695
+},
+{
+"name": "Maçka",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.045073,
+"lng": 28.99603
+},
+{
+"name": "Mecidiye",
+"ar": "مجدية",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.052084,
+"lng": 29.020355
+},
+{
+"name": "Muradiye",
+"ar": "موراديّة",
+"kind": "neighborhood",
+"district": "Beşiktaş",
+"lat": 41.048095,
+"lng": 28.998998
+},
+{
+"name": "Nisbetiye",
+"ar": "نيسبتيّة",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.071211,
+"lng": 29.023819
+},
+{
+"name": "Ortaköy",
+"ar": "أورتاكوي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.054627,
+"lng": 29.02819
+},
+{
+"name": "Serencebey",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.048223,
+"lng": 29.009678
+},
+{
+"name": "Sinanpaşa",
+"ar": null,
+"kind": "neighborhood",
+"district": "Beşiktaş",
+"lat": 41.042639,
+"lng": 29.00473
+},
+{
+"name": "Türkali",
+"ar": "توركالي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.047674,
+"lng": 29.002305
+},
+{
+"name": "Ulus",
+"ar": "أولوس",
+"kind": "neighborhood",
+"district": "Beşiktaş",
+"lat": 41.064664,
+"lng": 29.027071
+},
+{
+"name": "Vişnezade",
+"ar": "فيشني زادي",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.041635,
+"lng": 28.998226
+},
+{
+"name": "Yıldız",
+"ar": "يلديز",
+"kind": "macrohood",
+"district": "Beşiktaş",
+"lat": 41.047971,
+"lng": 29.014524
+},
+{
+"name": "Çırağan",
+"ar": null,
+"kind": "microhood",
+"district": "Beşiktaş",
+"lat": 41.044793,
+"lng": 29.016062
+},
+{
+"name": "19 Mayıs",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.022483,
+"lng": 28.581827
+},
+{
+"name": "Ahmediye",
+"ar": null,
+"kind": "locality",
+"district": "Büyükçekmece",
+"lat": 41.090833,
+"lng": 28.51681
+},
+{
+"name": "Ahmediye Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 41.08872,
+"lng": 28.515672
+},
+{
+"name": "Alkent 2000",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.07716,
+"lng": 28.619418
+},
+{
+"name": "Atatürk",
+"ar": "أتاتورك",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.012264,
+"lng": 28.600402
+},
+{
+"name": "Bahçelievler",
+"ar": "بهتشإفلار",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.018145,
+"lng": 28.484357
+},
+{
+"name": "Batıköy",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 40.999645,
+"lng": 28.539057
+},
+{
+"name": "Beykent",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 41.014288,
+"lng": 28.62344
+},
+{
+"name": "Büyükçekmece",
+"ar": "بيوك جكمجة",
+"kind": "county",
+"district": "Büyükçekmece",
+"lat": 41.021654,
+"lng": 28.579757
+},
+{
+"name": "Celaliye",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.051736,
+"lng": 28.418484
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.018295,
+"lng": 28.61999
+},
+{
+"name": "Dizdariye",
+"ar": "ديزداريي",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.020602,
+"lng": 28.578448
+},
+{
+"name": "Ekinoba",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.010174,
+"lng": 28.542298
+},
+{
+"name": "Fatih",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.020829,
+"lng": 28.586099
+},
+{
+"name": "Güzelce",
+"ar": "قوزيلجي",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 40.999476,
+"lng": 28.512085
+},
+{
+"name": "Hürriyet",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.03162,
+"lng": 28.547424
+},
+{
+"name": "Kamiloba",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.046125,
+"lng": 28.43212
+},
+{
+"name": "Karaağaç",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.108652,
+"lng": 28.590807
+},
+{
+"name": "Kumburgaz",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.031106,
+"lng": 28.453743
+},
+{
+"name": "Kuvâ-yi Milliye Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 41.020538,
+"lng": 28.584292
+},
+{
+"name": "Mimaroba",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.004587,
+"lng": 28.537289
+},
+{
+"name": "Mimarsinan",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.016092,
+"lng": 28.560437
+},
+{
+"name": "Murat Çesme",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.017562,
+"lng": 28.540536
+},
+{
+"name": "Murat Çeşme",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.017562,
+"lng": 28.540536
+},
+{
+"name": "Pınartepe",
+"ar": "بينارتيبي",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.003226,
+"lng": 28.601853
+},
+{
+"name": "Sinanoba",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 40.997006,
+"lng": 28.536524
+},
+{
+"name": "Tepecik",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 41.030879,
+"lng": 28.548693
+},
+{
+"name": "Türkoba",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.034272,
+"lng": 28.523245
+},
+{
+"name": "Ulus",
+"ar": null,
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.030528,
+"lng": 28.549457
+},
+{
+"name": "Yenimahalle",
+"ar": "ينيمحلي",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.022076,
+"lng": 28.474104
+},
+{
+"name": "Çakmaklı",
+"ar": "تشاكماكلي",
+"kind": "macrohood",
+"district": "Büyükçekmece",
+"lat": 41.053318,
+"lng": 28.623106
+},
+{
+"name": "Çakmaklı Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Büyükçekmece",
+"lat": 41.053576,
+"lng": 28.624107
+},
+{
+"name": "15 Temmuz",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.062042,
+"lng": 28.877897
+},
+{
+"name": "Atışalanı",
+"ar": "هافاألاني",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.056387,
+"lng": 28.869402
+},
+{
+"name": "Birlik",
+"ar": "بيرليك",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.0516,
+"lng": 28.871564
+},
+{
+"name": "Davutpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.031703,
+"lng": 28.890691
+},
+{
+"name": "Esenler",
+"ar": "إسنلر",
+"kind": "county",
+"district": "Esenler",
+"lat": 41.037618,
+"lng": 28.882452
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.043386,
+"lng": 28.86747
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.038752,
+"lng": 28.883188
+},
+{
+"name": "Karabayır",
+"ar": null,
+"kind": "microhood",
+"district": "Esenler",
+"lat": 41.04374,
+"lng": 28.868953
+},
+{
+"name": "Kazım Karabekir",
+"ar": "كازم كارابكير",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.046408,
+"lng": 28.873158
+},
+{
+"name": "Kemer",
+"ar": "كيمير",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.052626,
+"lng": 28.876571
+},
+{
+"name": "Litros",
+"ar": null,
+"kind": "microhood",
+"district": "Esenler",
+"lat": 41.044691,
+"lng": 28.864464
+},
+{
+"name": "Menderes",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.039544,
+"lng": 28.88044
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنار",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.035897,
+"lng": 28.884876
+},
+{
+"name": "Namık Kemal",
+"ar": "ناميك كمال",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.031103,
+"lng": 28.895573
+},
+{
+"name": "Nine Hatun",
+"ar": "ناين هاتون",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.037024,
+"lng": 28.880242
+},
+{
+"name": "Oruçreis",
+"ar": "أوروتشريس",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.058872,
+"lng": 28.857486
+},
+{
+"name": "Sondurak",
+"ar": null,
+"kind": "microhood",
+"district": "Esenler",
+"lat": 41.044015,
+"lng": 28.879539
+},
+{
+"name": "Tuna",
+"ar": "تونا",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.052988,
+"lng": 28.858857
+},
+{
+"name": "Turgut Reis",
+"ar": "تورقوت رييس",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.061413,
+"lng": 28.864285
+},
+{
+"name": "Yavuz Selim",
+"ar": "يافوز سليم",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.035287,
+"lng": 28.892561
+},
+{
+"name": "Çifte Havuzlar",
+"ar": "تشيفتي هافوزلار",
+"kind": "macrohood",
+"district": "Esenler",
+"lat": 41.026789,
+"lng": 28.895426
+},
+{
+"name": "Çiftehavuzlar",
+"ar": null,
+"kind": "microhood",
+"district": "Esenler",
+"lat": 41.026669,
+"lng": 28.896045
+},
+{
+"name": "Akevler",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.01912,
+"lng": 28.67678
+},
+{
+"name": "Akevler Mahallesi 7 sokak",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.01912,
+"lng": 28.67678
+},
+{
+"name": "Akçaburgaz",
+"ar": "أكتشابورقار",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.073313,
+"lng": 28.633427
+},
+{
+"name": "Akşemseddin",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.017296,
+"lng": 28.694424
+},
+{
+"name": "Ardıçlı",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.046169,
+"lng": 28.67981
+},
+{
+"name": "Atatürk",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.037354,
+"lng": 28.634122
+},
+{
+"name": "Aşık Veysel",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.058536,
+"lng": 28.67389
+},
+{
+"name": "Balıkyolu",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.039661,
+"lng": 28.690428
+},
+{
+"name": "Barbaros Hayrettin Paşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.018251,
+"lng": 28.641448
+},
+{
+"name": "Battalgazi",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.039434,
+"lng": 28.656236
+},
+{
+"name": "Beylikdüzü 100. Yıl Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Esenyurt",
+"lat": 41.011817,
+"lng": 28.651249
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.016945,
+"lng": 28.648924
+},
+{
+"name": "Esenkent",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.059359,
+"lng": 28.680927
+},
+{
+"name": "Esenyurt",
+"ar": "اسن يورت",
+"kind": "county",
+"district": "Esenyurt",
+"lat": 41.034286,
+"lng": 28.680111
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.029897,
+"lng": 28.674647
+},
+{
+"name": "Gökevler",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.025264,
+"lng": 28.633573
+},
+{
+"name": "Güzelyurt",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.010589,
+"lng": 28.665561
+},
+{
+"name": "Haramidere",
+"ar": null,
+"kind": "microhood",
+"district": "Esenyurt",
+"lat": 41.005865,
+"lng": 28.67793
+},
+{
+"name": "Hürriyet",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.031599,
+"lng": 28.64667
+},
+{
+"name": "Koza",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.064574,
+"lng": 28.665285
+},
+{
+"name": "Kıraç",
+"ar": null,
+"kind": "microhood",
+"district": "Esenyurt",
+"lat": 41.038122,
+"lng": 28.647499
+},
+{
+"name": "Mehmet Akif Ersoy",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.013808,
+"lng": 28.666797
+},
+{
+"name": "Mehterçeşme",
+"ar": "مهتيرتشيشمي",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.018561,
+"lng": 28.662875
+},
+{
+"name": "Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.035041,
+"lng": 28.676
+},
+{
+"name": "Mevlana",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.012453,
+"lng": 28.656766
+},
+{
+"name": "Namık Kemal",
+"ar": "ناميك كمال",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.010101,
+"lng": 28.693804
+},
+{
+"name": "Necip Fazıl Kısakürek",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.03099,
+"lng": 28.652781
+},
+{
+"name": "Orhan Gazi",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.070991,
+"lng": 28.654212
+},
+{
+"name": "Osmangazi",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.041551,
+"lng": 28.645828
+},
+{
+"name": "Piri Reis",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.019971,
+"lng": 28.648085
+},
+{
+"name": "Pınar",
+"ar": "بينار",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.03351,
+"lng": 28.665581
+},
+{
+"name": "Saadetdere",
+"ar": "سعادتديري",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.008175,
+"lng": 28.697683
+},
+{
+"name": "Selahaddin Eyyubi",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.044908,
+"lng": 28.662212
+},
+{
+"name": "Sultaniye",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.033702,
+"lng": 28.684255
+},
+{
+"name": "Süleymaniye",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.04392,
+"lng": 28.681015
+},
+{
+"name": "Talatpaşa",
+"ar": "طلعت باشا",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.022996,
+"lng": 28.672115
+},
+{
+"name": "Turgut Özal",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.004649,
+"lng": 28.693882
+},
+{
+"name": "Yaşar Kemal Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Esenyurt",
+"lat": 41.028251,
+"lng": 28.666538
+},
+{
+"name": "Yenikent",
+"ar": "ينيكنت",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.036809,
+"lng": 28.680854
+},
+{
+"name": "Yeşilkent",
+"ar": "يشيلكينت",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.026532,
+"lng": 28.663726
+},
+{
+"name": "Yunus Emre",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.028557,
+"lng": 28.693938
+},
+{
+"name": "Zafer",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.01768,
+"lng": 28.685569
+},
+{
+"name": "Çınar",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.041161,
+"lng": 28.664209
+},
+{
+"name": "Örnek",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.044796,
+"lng": 28.67035
+},
+{
+"name": "Üçevler",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.026649,
+"lng": 28.680135
+},
+{
+"name": "İncirtepe",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.020677,
+"lng": 28.690998
+},
+{
+"name": "İnönü",
+"ar": "إنونو",
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.027091,
+"lng": 28.686637
+},
+{
+"name": "İstiklal",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.037017,
+"lng": 28.649004
+},
+{
+"name": "Şehitler",
+"ar": null,
+"kind": "macrohood",
+"district": "Esenyurt",
+"lat": 41.033297,
+"lng": 28.65505
+},
+{
+"name": "5. Levent",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.090057,
+"lng": 28.944706
+},
+{
+"name": "Akpınar",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.280502,
+"lng": 28.809507
+},
+{
+"name": "Akşemsettin",
+"ar": "أكشيمسيتين",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.084827,
+"lng": 28.927651
+},
+{
+"name": "Alibeyköy",
+"ar": "علي بيكوي",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.077272,
+"lng": 28.946901
+},
+{
+"name": "Ağaçlı",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.265858,
+"lng": 28.875342
+},
+{
+"name": "Defterdar",
+"ar": "ديفتردار",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.037201,
+"lng": 28.934288
+},
+{
+"name": "Düğmeciler",
+"ar": "دوغومجيلار",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.046627,
+"lng": 28.925506
+},
+{
+"name": "Emniyettepe",
+"ar": "إمنياتتيبي",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.070007,
+"lng": 28.949034
+},
+{
+"name": "Esentepe",
+"ar": "إيسينتيبي",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.068665,
+"lng": 28.939354
+},
+{
+"name": "Eyüpsultan",
+"ar": "أيوب",
+"kind": "county",
+"district": "Eyüpsultan",
+"lat": 41.165293,
+"lng": 28.88316
+},
+{
+"name": "Eyüpsultan Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Eyüpsultan",
+"lat": 41.047565,
+"lng": 28.933504
+},
+{
+"name": "Göktürk Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.178721,
+"lng": 28.890969
+},
+{
+"name": "Güzeltepe",
+"ar": "قوزيلتيبي",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.074622,
+"lng": 28.953195
+},
+{
+"name": "Işıklar",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.226734,
+"lng": 28.826625
+},
+{
+"name": "Karadolap",
+"ar": "كارادولاب",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.074785,
+"lng": 28.934217
+},
+{
+"name": "Kemerburgaz",
+"ar": null,
+"kind": "microhood",
+"district": "Eyüpsultan",
+"lat": 41.158859,
+"lng": 28.913138
+},
+{
+"name": "Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.047407,
+"lng": 28.935614
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سينان",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.159062,
+"lng": 28.914637
+},
+{
+"name": "Mithatpaşa",
+"ar": "مدحت باشا",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.160482,
+"lng": 28.913559
+},
+{
+"name": "Nişancı",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.043381,
+"lng": 28.936088
+},
+{
+"name": "Odayeri",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.236105,
+"lng": 28.853884
+},
+{
+"name": "Pirinççi",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.163231,
+"lng": 28.85065
+},
+{
+"name": "Pirinççi Camii Avlusu",
+"ar": null,
+"kind": "microhood",
+"district": "Eyüpsultan",
+"lat": 41.164108,
+"lng": 28.850706
+},
+{
+"name": "Rami",
+"ar": null,
+"kind": "microhood",
+"district": "Eyüpsultan",
+"lat": 41.048492,
+"lng": 28.920755
+},
+{
+"name": "Rami Cuma",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.049891,
+"lng": 28.921608
+},
+{
+"name": "Rami Yeni",
+"ar": null,
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.05153,
+"lng": 28.917575
+},
+{
+"name": "Sakarya",
+"ar": "سكاريا",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.064743,
+"lng": 28.940512
+},
+{
+"name": "Silahtarağa",
+"ar": "سلاحتارأغا",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.061326,
+"lng": 28.940346
+},
+{
+"name": "Topçular",
+"ar": "توبتشولار",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.041104,
+"lng": 28.925432
+},
+{
+"name": "Yeşilpınar",
+"ar": "يشيلبنار",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.078537,
+"lng": 28.919506
+},
+{
+"name": "Çiftalan",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.253113,
+"lng": 28.907819
+},
+{
+"name": "Çırçır",
+"ar": "تشيتشير",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.079895,
+"lng": 28.938296
+},
+{
+"name": "İhsaniye",
+"ar": null,
+"kind": "locality",
+"district": "Eyüpsultan",
+"lat": 41.240585,
+"lng": 28.808181
+},
+{
+"name": "İslambey",
+"ar": "إسلام بي",
+"kind": "macrohood",
+"district": "Eyüpsultan",
+"lat": 41.046715,
+"lng": 28.931475
+},
+{
+"name": "Akdeniz",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.017951,
+"lng": 28.944609
+},
+{
+"name": "Aksaray",
+"ar": "أكسراي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.008312,
+"lng": 28.950284
+},
+{
+"name": "Akşemsettin",
+"ar": "أكشامسيتين",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.018884,
+"lng": 28.946024
+},
+{
+"name": "Alemdar",
+"ar": "علمدار",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.009767,
+"lng": 28.976422
+},
+{
+"name": "Ali Kuşçu",
+"ar": "علي كوشكو",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.020696,
+"lng": 28.948447
+},
+{
+"name": "Atikali",
+"ar": "أتيكالي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.02451,
+"lng": 28.943829
+},
+{
+"name": "Ayvansaray",
+"ar": "إيوان سراي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.038176,
+"lng": 28.94257
+},
+{
+"name": "Balabanağa",
+"ar": "بالابان أغا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.010725,
+"lng": 28.958316
+},
+{
+"name": "Balat",
+"ar": "بالات",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.032003,
+"lng": 28.948293
+},
+{
+"name": "Beyazıt",
+"ar": "بيازيد",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.009722,
+"lng": 28.966506
+},
+{
+"name": "Beyazıt Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.010226,
+"lng": 28.964231
+},
+{
+"name": "Binbirdirek",
+"ar": "بنبيرديريك",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.007092,
+"lng": 28.972196
+},
+{
+"name": "Cankurtaran",
+"ar": "جانكورتاران",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.006285,
+"lng": 28.981144
+},
+{
+"name": "Cağaloğlu",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.011893,
+"lng": 28.975494
+},
+{
+"name": "Cerrahpaşa",
+"ar": "جراح باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.005246,
+"lng": 28.936253
+},
+{
+"name": "Cibali",
+"ar": "جيبالي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.023584,
+"lng": 28.959355
+},
+{
+"name": "Demirtaş",
+"ar": "ديميرتاش",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.017623,
+"lng": 28.966189
+},
+{
+"name": "Derviş Ali",
+"ar": "درويش علي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.029584,
+"lng": 28.939284
+},
+{
+"name": "Emin Sinan",
+"ar": "أمين سنان",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.007082,
+"lng": 28.969751
+},
+{
+"name": "Eminönü",
+"ar": "أمين أونو",
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.017536,
+"lng": 28.971015
+},
+{
+"name": "Eminönü Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.017448,
+"lng": 28.970779
+},
+{
+"name": "Fatih",
+"ar": "الفاتح",
+"kind": "county",
+"district": "Fatih",
+"lat": 41.019285,
+"lng": 28.94793
+},
+{
+"name": "Fener",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.029817,
+"lng": 28.950922
+},
+{
+"name": "Hacı Kadın",
+"ar": "حجي كادن",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.019228,
+"lng": 28.959705
+},
+{
+"name": "Haseki Sultan",
+"ar": "حسكي سلطان",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.009259,
+"lng": 28.945177
+},
+{
+"name": "Hobyar",
+"ar": "هوبيار",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.015497,
+"lng": 28.974402
+},
+{
+"name": "Hoca Gıyasettin",
+"ar": "هوجا غياث الدين",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.019722,
+"lng": 28.961686
+},
+{
+"name": "Hocapaşa",
+"ar": "هوجا باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.013878,
+"lng": 28.976508
+},
+{
+"name": "Hırka-i Şerif",
+"ar": "خرقة الشريف",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.024624,
+"lng": 28.940427
+},
+{
+"name": "Kalenderhane",
+"ar": "كالانديرهاني",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.014217,
+"lng": 28.958733
+},
+{
+"name": "Karagümrük",
+"ar": "قره كمرك",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.026882,
+"lng": 28.937388
+},
+{
+"name": "Karagümrük Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.024922,
+"lng": 28.93938
+},
+{
+"name": "Katip Kasım",
+"ar": "كاتب قاسم",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.006265,
+"lng": 28.95514
+},
+{
+"name": "Kemalpaşa",
+"ar": "كمال باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.011607,
+"lng": 28.955458
+},
+{
+"name": "Koca Mustafapaşa",
+"ar": "كوجا مصطفى باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 40.999686,
+"lng": 28.931261
+},
+{
+"name": "Kumkapı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.004215,
+"lng": 28.964692
+},
+{
+"name": "Küçük Ayasofya",
+"ar": "كتشوك اية صوفيا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.003162,
+"lng": 28.972162
+},
+{
+"name": "Küçükmustafapaşa",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.026196,
+"lng": 28.9559
+},
+{
+"name": "Laleli",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.009567,
+"lng": 28.957317
+},
+{
+"name": "Mahmutpaşa",
+"ar": "محمود باشا",
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.010462,
+"lng": 28.97119
+},
+{
+"name": "Mercan",
+"ar": "مرجان",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.013183,
+"lng": 28.967462
+},
+{
+"name": "Mesihpaşa",
+"ar": "مسيح باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.008239,
+"lng": 28.954614
+},
+{
+"name": "Mevlanakapı",
+"ar": "مولانا كابي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.013311,
+"lng": 28.923658
+},
+{
+"name": "Mimar Hayrettin",
+"ar": "معمار خيرالدين",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.007549,
+"lng": 28.967207
+},
+{
+"name": "Mimar Kemalettin",
+"ar": "معمار كمال الدين",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.008744,
+"lng": 28.963275
+},
+{
+"name": "Molla Fenari",
+"ar": "مولا فيناري",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.009371,
+"lng": 28.970635
+},
+{
+"name": "Molla Gürani",
+"ar": "مولا قوراني",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.012974,
+"lng": 28.941848
+},
+{
+"name": "Molla Hüsrev",
+"ar": "مولا هوسريف",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.015665,
+"lng": 28.958824
+},
+{
+"name": "Muhsine Hatun",
+"ar": "محسيني هاتون",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.004728,
+"lng": 28.962532
+},
+{
+"name": "Nişanca",
+"ar": "نيشانجا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.006884,
+"lng": 28.960263
+},
+{
+"name": "Rüstempaşa",
+"ar": "رستم باشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.016869,
+"lng": 28.970621
+},
+{
+"name": "Samatya",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.000679,
+"lng": 28.932665
+},
+{
+"name": "Saraç İshak",
+"ar": "ساراتش اسحاق",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.006561,
+"lng": 28.963701
+},
+{
+"name": "Sarıdemir",
+"ar": "ساريديمير",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.018273,
+"lng": 28.967174
+},
+{
+"name": "Seyyid Ömer",
+"ar": "سيد عمر",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.009479,
+"lng": 28.931379
+},
+{
+"name": "Silivrikapı",
+"ar": "سيليفريكابي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.005407,
+"lng": 28.926893
+},
+{
+"name": "Sultan Ahmet",
+"ar": "سلطان أحمد",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.004114,
+"lng": 28.976909
+},
+{
+"name": "Sultanahmet Meydanı",
+"ar": "ميدان السلطان أحمد",
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.006516,
+"lng": 28.975977
+},
+{
+"name": "Sururi",
+"ar": "سوروري",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.013325,
+"lng": 28.971638
+},
+{
+"name": "Süleymaniye",
+"ar": "سليمانية",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.015013,
+"lng": 28.965508
+},
+{
+"name": "Sümbül Efendi",
+"ar": "سونبول أفندي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.001734,
+"lng": 28.926766
+},
+{
+"name": "Tahtakale",
+"ar": "تهتاكالي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.016285,
+"lng": 28.968911
+},
+{
+"name": "Tarihi At Pazarı Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.018411,
+"lng": 28.952643
+},
+{
+"name": "Taya Hatun",
+"ar": "تايا هاتون",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.012102,
+"lng": 28.969444
+},
+{
+"name": "Topkapı",
+"ar": "طوب قابي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.020711,
+"lng": 28.928168
+},
+{
+"name": "Topkapı Kaleiçi Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.021146,
+"lng": 28.927022
+},
+{
+"name": "Unkapanı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.022117,
+"lng": 28.960883
+},
+{
+"name": "Vefa",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.016614,
+"lng": 28.958904
+},
+{
+"name": "Yavuz Sinan",
+"ar": "يافوز سنان",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.020257,
+"lng": 28.962571
+},
+{
+"name": "Yavuz Sultan Selim",
+"ar": "يافوز سلطان سليم",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.027041,
+"lng": 28.955065
+},
+{
+"name": "Yedikule",
+"ar": "يديكولي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 40.994377,
+"lng": 28.924567
+},
+{
+"name": "Yenikapı",
+"ar": null,
+"kind": "microhood",
+"district": "Fatih",
+"lat": 41.004323,
+"lng": 28.950232
+},
+{
+"name": "Zeyrek",
+"ar": "زايرك",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.017212,
+"lng": 28.953344
+},
+{
+"name": "İskenderpaşa",
+"ar": "اسكندرباشا",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.01539,
+"lng": 28.950272
+},
+{
+"name": "İstanbul",
+"ar": "إسطنبول",
+"kind": "locality",
+"district": "Fatih",
+"lat": 41.006381,
+"lng": 28.975872
+},
+{
+"name": "Şehremini",
+"ar": "شهريميني",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.013883,
+"lng": 28.932716
+},
+{
+"name": "Şehsuvar Bey",
+"ar": "شهسوفاربي",
+"kind": "macrohood",
+"district": "Fatih",
+"lat": 41.004713,
+"lng": 28.967211
+},
+{
+"name": "Barbaros Hayrettin Paşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.074104,
+"lng": 28.890356
+},
+{
+"name": "Bağlarbaşı",
+"ar": "باغلارباشي",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.063115,
+"lng": 28.914384
+},
+{
+"name": "Beşyüzevler",
+"ar": null,
+"kind": "microhood",
+"district": "Gaziosmanpaşa",
+"lat": 41.075439,
+"lng": 28.882385
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.071672,
+"lng": 28.904803
+},
+{
+"name": "Gaziosmanpaşa",
+"ar": "غازي عثمان باشا",
+"kind": "county",
+"district": "Gaziosmanpaşa",
+"lat": 41.057831,
+"lng": 28.912245
+},
+{
+"name": "Gaziosmanpaşa Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Gaziosmanpaşa",
+"lat": 41.058068,
+"lng": 28.913066
+},
+{
+"name": "Hürriyet",
+"ar": "حرييت",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.066896,
+"lng": 28.900284
+},
+{
+"name": "Karadeniz",
+"ar": null,
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.081018,
+"lng": 28.881989
+},
+{
+"name": "Karayolları",
+"ar": null,
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.085209,
+"lng": 28.898642
+},
+{
+"name": "Karlıtepe",
+"ar": null,
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.058774,
+"lng": 28.928284
+},
+{
+"name": "Kazım Karabekir",
+"ar": "كازم كارابكير",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.080295,
+"lng": 28.91072
+},
+{
+"name": "Küçükköy",
+"ar": null,
+"kind": "microhood",
+"district": "Gaziosmanpaşa",
+"lat": 41.073639,
+"lng": 28.903029
+},
+{
+"name": "Küçükköy Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Gaziosmanpaşa",
+"lat": 41.073216,
+"lng": 28.903308
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.057317,
+"lng": 28.911799
+},
+{
+"name": "Mevlana",
+"ar": null,
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.086125,
+"lng": 28.913648
+},
+{
+"name": "Pazariçi",
+"ar": "بازارتشي",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.05912,
+"lng": 28.934477
+},
+{
+"name": "Sarıgöl",
+"ar": "ساريقول",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.058849,
+"lng": 28.917935
+},
+{
+"name": "Yeni Mahalle",
+"ar": "يني محلي",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.075744,
+"lng": 28.902054
+},
+{
+"name": "Yenidoğan",
+"ar": "ينيدوغان",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.058575,
+"lng": 28.923575
+},
+{
+"name": "Yıldıztabya",
+"ar": "يلديزتابيا",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.064656,
+"lng": 28.931006
+},
+{
+"name": "Şemsipaşa",
+"ar": "شمسي باشا",
+"kind": "macrohood",
+"district": "Gaziosmanpaşa",
+"lat": 41.06756,
+"lng": 28.908025
+},
+{
+"name": "Abdurrahman Nafiz Gürman",
+"ar": null,
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.005998,
+"lng": 28.888545
+},
+{
+"name": "Akıncılar",
+"ar": "أكنجيلار",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.016006,
+"lng": 28.871019
+},
+{
+"name": "Cömertkent",
+"ar": null,
+"kind": "microhood",
+"district": "Güngören",
+"lat": 41.018605,
+"lng": 28.899979
+},
+{
+"name": "Gençosman",
+"ar": "قينتشوسمان",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.028479,
+"lng": 28.877674
+},
+{
+"name": "Güneştepe",
+"ar": "قونيش تيبي",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.025967,
+"lng": 28.864918
+},
+{
+"name": "Güngören",
+"ar": "كنكورة",
+"kind": "county",
+"district": "Güngören",
+"lat": 41.025283,
+"lng": 28.87265
+},
+{
+"name": "Güven",
+"ar": "قوفين",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.011614,
+"lng": 28.873384
+},
+{
+"name": "Haznedar",
+"ar": "هازنيدار",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.010466,
+"lng": 28.870778
+},
+{
+"name": "Mareşal Çakmak",
+"ar": "ماريشال تشاكماك",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.018861,
+"lng": 28.864553
+},
+{
+"name": "Mehmet Nesih Özmen",
+"ar": "محمد نصيح أوزمان",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.013117,
+"lng": 28.89095
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.024394,
+"lng": 28.871981
+},
+{
+"name": "Merter",
+"ar": null,
+"kind": "microhood",
+"district": "Güngören",
+"lat": 41.009311,
+"lng": 28.885991
+},
+{
+"name": "Sanayi",
+"ar": "سانايي",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.019138,
+"lng": 28.880888
+},
+{
+"name": "Tozkoparan",
+"ar": "توزكوبانار",
+"kind": "macrohood",
+"district": "Güngören",
+"lat": 41.014823,
+"lng": 28.896607
+},
+{
+"name": "Üçyüzlü",
+"ar": null,
+"kind": "microhood",
+"district": "Güngören",
+"lat": 41.038293,
+"lng": 28.871379
+},
+{
+"name": "19 Mayıs",
+"ar": "19 مايو",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.977008,
+"lng": 29.089437
+},
+{
+"name": "Acıbadem",
+"ar": "أجيباديم",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 41.003768,
+"lng": 29.043716
+},
+{
+"name": "Altıyol Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.990454,
+"lng": 29.029218
+},
+{
+"name": "Ayşekadın",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.965709,
+"lng": 29.087404
+},
+{
+"name": "Bahariye",
+"ar": "بهاريي",
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.985664,
+"lng": 29.030672
+},
+{
+"name": "Bostancı",
+"ar": "بوستانجي",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.958168,
+"lng": 29.096805
+},
+{
+"name": "Caddebostan",
+"ar": "جاديبوستان",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.967019,
+"lng": 29.062925
+},
+{
+"name": "Caferağa",
+"ar": "جعفر أغا",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.98504,
+"lng": 29.02481
+},
+{
+"name": "Dumlupınar",
+"ar": "دوملوبينار",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.992971,
+"lng": 29.059742
+},
+{
+"name": "Erenköy",
+"ar": "ايرينكوي",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.972178,
+"lng": 29.07589
+},
+{
+"name": "Eğitim",
+"ar": "إييتم",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.989033,
+"lng": 29.049089
+},
+{
+"name": "Fenerbahçe",
+"ar": "فينر بهجى",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.969555,
+"lng": 29.037547
+},
+{
+"name": "Feneryolu",
+"ar": "فيناريولو",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.982072,
+"lng": 29.049944
+},
+{
+"name": "Fikirtepe",
+"ar": "فكيرتيبى",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.993218,
+"lng": 29.051621
+},
+{
+"name": "Gözcübaba",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.988305,
+"lng": 29.060587
+},
+{
+"name": "Göztepe",
+"ar": "كوزتبى",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.978718,
+"lng": 29.066683
+},
+{
+"name": "Hasanpaşa",
+"ar": "حسن باشا",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.996708,
+"lng": 29.044091
+},
+{
+"name": "Kadıköy",
+"ar": "قاضي كوي",
+"kind": "county",
+"district": "Kadıköy",
+"lat": 40.991295,
+"lng": 29.024563
+},
+{
+"name": "Kalamış",
+"ar": "كالامش",
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.978693,
+"lng": 29.040174
+},
+{
+"name": "Kazasker",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.9701,
+"lng": 29.084232
+},
+{
+"name": "Kozyatağı",
+"ar": "كوزياتاغي",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.968513,
+"lng": 29.092423
+},
+{
+"name": "Koşuyolu",
+"ar": "كوشويولو",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 41.006938,
+"lng": 29.035024
+},
+{
+"name": "Kızıltoprak",
+"ar": "كزلتوبراك",
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.983855,
+"lng": 29.03984
+},
+{
+"name": "Merdivenköy",
+"ar": "ميرديفانكويو",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.987753,
+"lng": 29.067699
+},
+{
+"name": "Osmanağa",
+"ar": "عثمان أغا",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.98926,
+"lng": 29.030389
+},
+{
+"name": "Rasimpaşa",
+"ar": "رسم باشا",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.997027,
+"lng": 29.026541
+},
+{
+"name": "Rıhtım Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.991247,
+"lng": 29.021595
+},
+{
+"name": "Sahrayıcedit",
+"ar": "سهرايجيت",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.983173,
+"lng": 29.083188
+},
+{
+"name": "Selamiçeşme",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.975921,
+"lng": 29.050929
+},
+{
+"name": "Suadiye",
+"ar": "سوأدييي",
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.959402,
+"lng": 29.082813
+},
+{
+"name": "Ziverbey",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.988613,
+"lng": 29.041814
+},
+{
+"name": "Zühtüpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Kadıköy",
+"lat": 40.98771,
+"lng": 29.039792
+},
+{
+"name": "Çiftehavuzlar",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.973873,
+"lng": 29.055353
+},
+{
+"name": "Şaşkınbakkal",
+"ar": "شاشكينباككال",
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.962641,
+"lng": 29.076484
+},
+{
+"name": "Şenesenevler",
+"ar": null,
+"kind": "microhood",
+"district": "Kadıköy",
+"lat": 40.962511,
+"lng": 29.096912
+},
+{
+"name": "Atalar",
+"ar": "اتالار",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.902383,
+"lng": 29.17311
+},
+{
+"name": "Cevizli",
+"ar": null,
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.913193,
+"lng": 29.168735
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.907783,
+"lng": 29.221308
+},
+{
+"name": "Dragos",
+"ar": null,
+"kind": "microhood",
+"district": "Kartal",
+"lat": 40.907322,
+"lng": 29.143723
+},
+{
+"name": "Esentepe",
+"ar": "ايسينتيبي",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.906918,
+"lng": 29.186878
+},
+{
+"name": "Gümüşpınar",
+"ar": "قوموشبينار",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.918042,
+"lng": 29.205269
+},
+{
+"name": "Hürriyet",
+"ar": "حرييت",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.902607,
+"lng": 29.230658
+},
+{
+"name": "Karlıktepe",
+"ar": "كارليكتيبي",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.891152,
+"lng": 29.190907
+},
+{
+"name": "Kartal",
+"ar": "قرتال",
+"kind": "county",
+"district": "Kartal",
+"lat": 40.888504,
+"lng": 29.18589
+},
+{
+"name": "Kordonboyu",
+"ar": null,
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.888429,
+"lng": 29.189611
+},
+{
+"name": "Kurfalı",
+"ar": null,
+"kind": "microhood",
+"district": "Kartal",
+"lat": 40.90739,
+"lng": 29.225767
+},
+{
+"name": "Orhantepe",
+"ar": "أورهان تيبي",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.906185,
+"lng": 29.161458
+},
+{
+"name": "Orta",
+"ar": "أورتا",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.914313,
+"lng": 29.201898
+},
+{
+"name": "Petrol İş",
+"ar": "بيترول اش",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.896569,
+"lng": 29.179735
+},
+{
+"name": "Soğanlık",
+"ar": "سوغانلِك",
+"kind": "microhood",
+"district": "Kartal",
+"lat": 40.916334,
+"lng": 29.199677
+},
+{
+"name": "Soğanlık Yeni",
+"ar": "سوغانلك يني",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.917185,
+"lng": 29.194908
+},
+{
+"name": "Topselvi",
+"ar": "توبسيلفي",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.893943,
+"lng": 29.215386
+},
+{
+"name": "Topselvi Mahalesi",
+"ar": null,
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.893943,
+"lng": 29.215386
+},
+{
+"name": "Uğur Mumcu",
+"ar": "أوغور مومجو",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.932693,
+"lng": 29.212746
+},
+{
+"name": "Yakacık",
+"ar": "ياكاتشك",
+"kind": "microhood",
+"district": "Kartal",
+"lat": 40.919097,
+"lng": 29.224767
+},
+{
+"name": "Yakacık Yeni",
+"ar": "ياكاجك يني",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.920474,
+"lng": 29.224656
+},
+{
+"name": "Yakacık Çarşı",
+"ar": null,
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.918492,
+"lng": 29.225775
+},
+{
+"name": "Yalı",
+"ar": "يالي",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.89199,
+"lng": 29.220571
+},
+{
+"name": "Yukarı",
+"ar": "يوكاري",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.890099,
+"lng": 29.184534
+},
+{
+"name": "Yunus",
+"ar": "يونس",
+"kind": "neighborhood",
+"district": "Kartal",
+"lat": 40.890842,
+"lng": 29.212871
+},
+{
+"name": "Çavuşoğlu",
+"ar": "تشافوش أوغلو",
+"kind": "macrohood",
+"district": "Kartal",
+"lat": 40.891031,
+"lng": 29.196829
+},
+{
+"name": "Emniyet Evleri",
+"ar": "أمنيات ايفلاري",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.085877,
+"lng": 29.004944
+},
+{
+"name": "Emniyetevleri",
+"ar": null,
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.085877,
+"lng": 29.004944
+},
+{
+"name": "Gültepe",
+"ar": "قولتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.081002,
+"lng": 28.994907
+},
+{
+"name": "Gürsel",
+"ar": "قورسيل",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.070926,
+"lng": 28.972669
+},
+{
+"name": "Hamidiye",
+"ar": "حميديي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.094522,
+"lng": 28.970815
+},
+{
+"name": "Harmantepe",
+"ar": "هرمانتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.081739,
+"lng": 28.99118
+},
+{
+"name": "Hürriyet",
+"ar": "حرييت",
+"kind": "neighborhood",
+"district": "Kâğıthane",
+"lat": 41.073692,
+"lng": 28.985296
+},
+{
+"name": "Kağıthane Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Kâğıthane",
+"lat": 41.080352,
+"lng": 28.971604
+},
+{
+"name": "Kâğıthane",
+"ar": "كاغد خانة",
+"kind": "county",
+"district": "Kâğıthane",
+"lat": 41.081209,
+"lng": 28.973015
+},
+{
+"name": "Mehmet Akif Ersoy",
+"ar": "محمد عاكف آرصوي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.0593,
+"lng": 28.956404
+},
+{
+"name": "Merkez",
+"ar": "ميركز",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.080076,
+"lng": 28.971191
+},
+{
+"name": "Nurtepe",
+"ar": "نورتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.074985,
+"lng": 28.961878
+},
+{
+"name": "Ortabayır",
+"ar": "أورتابايير",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.078094,
+"lng": 29.003989
+},
+{
+"name": "Seyrantepe",
+"ar": "سيرانتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.096812,
+"lng": 28.989215
+},
+{
+"name": "Sultan Selim",
+"ar": "سانايي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.090967,
+"lng": 28.997842
+},
+{
+"name": "Talatpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.063141,
+"lng": 28.963523
+},
+{
+"name": "Telsizler",
+"ar": "تيلسيزلار",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.07821,
+"lng": 28.998206
+},
+{
+"name": "Yahya Kemal",
+"ar": "يحيى كمال",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.08524,
+"lng": 28.987206
+},
+{
+"name": "Yeşilce",
+"ar": "يشيلجي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.095617,
+"lng": 29.000601
+},
+{
+"name": "Çağlayan",
+"ar": "تشاغلايان",
+"kind": "neighborhood",
+"district": "Kâğıthane",
+"lat": 41.074626,
+"lng": 28.979989
+},
+{
+"name": "Çağlayan Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Kâğıthane",
+"lat": 41.069745,
+"lng": 28.978828
+},
+{
+"name": "Çeliktepe",
+"ar": "تشيليكتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.083673,
+"lng": 28.999785
+},
+{
+"name": "Şirintepe",
+"ar": "شيرينتيبي",
+"kind": "macrohood",
+"district": "Kâğıthane",
+"lat": 41.088907,
+"lng": 28.99098
+},
+{
+"name": "Atakent",
+"ar": "أتاكنت",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.055331,
+"lng": 28.781933
+},
+{
+"name": "Atatürk",
+"ar": "أتاتورك",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.050435,
+"lng": 28.797372
+},
+{
+"name": "Beşyol",
+"ar": "بيشيول",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.993315,
+"lng": 28.796305
+},
+{
+"name": "Cennet",
+"ar": "جنَِِت",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.989663,
+"lng": 28.777567
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهوريت",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.996729,
+"lng": 28.771205
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.992042,
+"lng": 28.76962
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكمك",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.00446,
+"lng": 28.789427
+},
+{
+"name": "Fevzi Çakmak Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 41.008104,
+"lng": 28.792686
+},
+{
+"name": "Gültepe",
+"ar": "جول تيبي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.994299,
+"lng": 28.791149
+},
+{
+"name": "Halkalı",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 41.02594,
+"lng": 28.775044
+},
+{
+"name": "Halkalı Merkez",
+"ar": "هاكالي مركزي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.035634,
+"lng": 28.792569
+},
+{
+"name": "Kanarya",
+"ar": "كاناريا",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.008684,
+"lng": 28.777456
+},
+{
+"name": "Kartaltepe",
+"ar": "كاراتالتيبي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.00195,
+"lng": 28.799693
+},
+{
+"name": "Kemalpaşa",
+"ar": "كمال باشا",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.000889,
+"lng": 28.795921
+},
+{
+"name": "Küçükçekmece",
+"ar": "كوجك جكمجة",
+"kind": "county",
+"district": "Küçükçekmece",
+"lat": 40.991874,
+"lng": 28.771196
+},
+{
+"name": "Küçükçekmece Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 40.990963,
+"lng": 28.771256
+},
+{
+"name": "Mehmet Akif",
+"ar": "محمد عاكف",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.053104,
+"lng": 28.805859
+},
+{
+"name": "Sefaköy",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 41.004258,
+"lng": 28.797984
+},
+{
+"name": "Sultan Murat",
+"ar": "سلطان مراد",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.001906,
+"lng": 28.786257
+},
+{
+"name": "Söğütlü Çeşme",
+"ar": null,
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.020991,
+"lng": 28.786814
+},
+{
+"name": "Söğütlüçeşme",
+"ar": "سوغوتلوا تشيشمي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.020991,
+"lng": 28.786814
+},
+{
+"name": "Tevfikbey",
+"ar": "توفيق بي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.00801,
+"lng": 28.799458
+},
+{
+"name": "Yarımburgaz",
+"ar": "ياريمبورقاز",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.048612,
+"lng": 28.753853
+},
+{
+"name": "Yeni Mahalle",
+"ar": "يني محلي",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.992622,
+"lng": 28.773674
+},
+{
+"name": "Yeşilova",
+"ar": "يشيلأوفا",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 40.98988,
+"lng": 28.786185
+},
+{
+"name": "Özgürlük Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 41.037279,
+"lng": 28.779176
+},
+{
+"name": "İkitelli",
+"ar": null,
+"kind": "microhood",
+"district": "Küçükçekmece",
+"lat": 41.061791,
+"lng": 28.791995
+},
+{
+"name": "İnönü",
+"ar": "إنونو",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.023446,
+"lng": 28.796511
+},
+{
+"name": "İstasyon",
+"ar": "استاسيون",
+"kind": "macrohood",
+"district": "Küçükçekmece",
+"lat": 41.028291,
+"lng": 28.772043
+},
+{
+"name": "Altayçeşme",
+"ar": "ألتايتشيشمي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.927884,
+"lng": 29.131346
+},
+{
+"name": "Altıntepe",
+"ar": "آلتنتيبي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.951875,
+"lng": 29.101665
+},
+{
+"name": "Aydınevler",
+"ar": null,
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.949026,
+"lng": 29.128156
+},
+{
+"name": "Bağlarbaşı",
+"ar": null,
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.925573,
+"lng": 29.139982
+},
+{
+"name": "Başıbüyük",
+"ar": "باشى بويوك",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.958558,
+"lng": 29.148541
+},
+{
+"name": "Büyükbakkalköy",
+"ar": "بيوكبكالكوي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.970546,
+"lng": 29.198618
+},
+{
+"name": "Cevizli",
+"ar": "جيفيزلي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.916285,
+"lng": 29.14704
+},
+{
+"name": "Esenkent",
+"ar": "ايسينكينت",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.92864,
+"lng": 29.16732
+},
+{
+"name": "Feyzullah",
+"ar": "فيزوالله",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.924802,
+"lng": 29.129127
+},
+{
+"name": "Fındıklı",
+"ar": "فينديكلي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.971356,
+"lng": 29.130262
+},
+{
+"name": "Girne",
+"ar": null,
+"kind": "neighborhood",
+"district": "Maltepe",
+"lat": 40.94119,
+"lng": 29.137805
+},
+{
+"name": "Gülensu",
+"ar": "جولينسو",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.937678,
+"lng": 29.160211
+},
+{
+"name": "Gülsuyu",
+"ar": "قول سويو",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.927768,
+"lng": 29.157724
+},
+{
+"name": "Küçükyalı",
+"ar": null,
+"kind": "microhood",
+"district": "Maltepe",
+"lat": 40.947151,
+"lng": 29.107585
+},
+{
+"name": "Küçükyalı Merkez",
+"ar": "كوتشوك يالى",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.947671,
+"lng": 29.106954
+},
+{
+"name": "Maltepe",
+"ar": "مال تبة",
+"kind": "county",
+"district": "Maltepe",
+"lat": 40.924754,
+"lng": 29.131078
+},
+{
+"name": "Maltepe Sanat",
+"ar": null,
+"kind": "microhood",
+"district": "Maltepe",
+"lat": 40.925067,
+"lng": 29.131203
+},
+{
+"name": "Miting alanı",
+"ar": null,
+"kind": "microhood",
+"district": "Maltepe",
+"lat": 40.920402,
+"lng": 29.124339
+},
+{
+"name": "Süreyyaplajı",
+"ar": null,
+"kind": "microhood",
+"district": "Maltepe",
+"lat": 40.926866,
+"lng": 29.124484
+},
+{
+"name": "Yalı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Maltepe",
+"lat": 40.920189,
+"lng": 29.127739
+},
+{
+"name": "Zümrütevler",
+"ar": "زمردإفلار",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.936395,
+"lng": 29.147589
+},
+{
+"name": "Çınar",
+"ar": "تشينار",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.944145,
+"lng": 29.112796
+},
+{
+"name": "İdealtepe",
+"ar": "إدلتيبي",
+"kind": "macrohood",
+"district": "Maltepe",
+"lat": 40.939145,
+"lng": 29.118366
+},
+{
+"name": "Ahmet Yesevi",
+"ar": "أحمد يسيفي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.868385,
+"lng": 29.308793
+},
+{
+"name": "Atabey",
+"ar": null,
+"kind": "microhood",
+"district": "Pendik",
+"lat": 40.876106,
+"lng": 29.285559
+},
+{
+"name": "Bahçelievler",
+"ar": "باهتشيايفلار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.883911,
+"lng": 29.235379
+},
+{
+"name": "Ballıca",
+"ar": null,
+"kind": "locality",
+"district": "Pendik",
+"lat": 40.990429,
+"lng": 29.401439
+},
+{
+"name": "Batı",
+"ar": "باتي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.877182,
+"lng": 29.230314
+},
+{
+"name": "Dolayoba",
+"ar": null,
+"kind": "microhood",
+"district": "Pendik",
+"lat": 40.893374,
+"lng": 29.24402
+},
+{
+"name": "Doğu",
+"ar": "روغو",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.878166,
+"lng": 29.236748
+},
+{
+"name": "Dumlupınar",
+"ar": "دوملوبينار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.892099,
+"lng": 29.248322
+},
+{
+"name": "Emirli",
+"ar": null,
+"kind": "locality",
+"district": "Pendik",
+"lat": 40.990317,
+"lng": 29.339462
+},
+{
+"name": "Ertuğrul Gazi",
+"ar": "ارتيغول غازي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.919104,
+"lng": 29.263751
+},
+{
+"name": "Esenler",
+"ar": "ايسينلار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.885199,
+"lng": 29.272698
+},
+{
+"name": "Esenyalı",
+"ar": "ايسينيالي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.862496,
+"lng": 29.295047
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.867686,
+"lng": 29.297711
+},
+{
+"name": "Fevzi Çakmak",
+"ar": "فوزي تشاكماك",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.878071,
+"lng": 29.263908
+},
+{
+"name": "Gözdağı",
+"ar": null,
+"kind": "microhood",
+"district": "Pendik",
+"lat": 40.890241,
+"lng": 29.253343
+},
+{
+"name": "Göçbeyli",
+"ar": null,
+"kind": "locality",
+"district": "Pendik",
+"lat": 40.969167,
+"lng": 29.458541
+},
+{
+"name": "Güllü Bağlar",
+"ar": "قولوبينار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.896909,
+"lng": 29.274365
+},
+{
+"name": "Güzelyalı",
+"ar": "كوزيليالي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.860571,
+"lng": 29.282181
+},
+{
+"name": "Harmandere",
+"ar": "هرمانديري",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.928606,
+"lng": 29.324079
+},
+{
+"name": "Kavakpınar",
+"ar": "كافاك بينار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.881138,
+"lng": 29.286823
+},
+{
+"name": "Kaynarca",
+"ar": "كاينارجا",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.875242,
+"lng": 29.255296
+},
+{
+"name": "Kurna",
+"ar": null,
+"kind": "locality",
+"district": "Pendik",
+"lat": 40.955604,
+"lng": 29.335286
+},
+{
+"name": "Kurtdoğmuş",
+"ar": null,
+"kind": "locality",
+"district": "Pendik",
+"lat": 41.011912,
+"lng": 29.3605
+},
+{
+"name": "Kurtköy",
+"ar": "كورتكوي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.914205,
+"lng": 29.300273
+},
+{
+"name": "Kurtköy Metro Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Pendik",
+"lat": 40.910058,
+"lng": 29.29701
+},
+{
+"name": "Orhangazi",
+"ar": "أورهان غازي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.86609,
+"lng": 29.289425
+},
+{
+"name": "Orta",
+"ar": "أورتا",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.890364,
+"lng": 29.241912
+},
+{
+"name": "Pendik",
+"ar": "بنديك",
+"kind": "county",
+"district": "Pendik",
+"lat": 40.957303,
+"lng": 29.354853
+},
+{
+"name": "Pendik Sahil Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Pendik",
+"lat": 40.876075,
+"lng": 29.235187
+},
+{
+"name": "Ramazanoğlu",
+"ar": "رمضان أوغلو",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.89662,
+"lng": 29.286522
+},
+{
+"name": "Sanayi",
+"ar": "سانايي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.90557,
+"lng": 29.299163
+},
+{
+"name": "Sapan Bağları",
+"ar": "سابان باغلاري",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.885576,
+"lng": 29.221618
+},
+{
+"name": "Sülüntepe",
+"ar": "سولونتيبي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.913072,
+"lng": 29.277954
+},
+{
+"name": "Velibaba",
+"ar": "والي باب",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.904488,
+"lng": 29.254384
+},
+{
+"name": "Yayalar",
+"ar": "يايالار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.9028,
+"lng": 29.267275
+},
+{
+"name": "Yeni",
+"ar": "يني محليي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.883202,
+"lng": 29.230909
+},
+{
+"name": "Yenişehir",
+"ar": "ينيشهير",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.931292,
+"lng": 29.304338
+},
+{
+"name": "Yeşilbağlar",
+"ar": "يشيلباغلار",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.892912,
+"lng": 29.225626
+},
+{
+"name": "Çamlık",
+"ar": "تشامكلك",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.928438,
+"lng": 29.283495
+},
+{
+"name": "Çamçeşme",
+"ar": "تشامتشيشمي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.872231,
+"lng": 29.270513
+},
+{
+"name": "Çınardere",
+"ar": "تشينارديري",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.894557,
+"lng": 29.239569
+},
+{
+"name": "Şeyhli",
+"ar": "شيخلي",
+"kind": "macrohood",
+"district": "Pendik",
+"lat": 40.906932,
+"lng": 29.284499
+},
+{
+"name": "Abdurrahmangazi",
+"ar": null,
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.992318,
+"lng": 29.233385
+},
+{
+"name": "Akpınar",
+"ar": "أكبينار",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.967016,
+"lng": 29.230382
+},
+{
+"name": "Atatürk",
+"ar": "أتاتورك",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.010627,
+"lng": 29.223279
+},
+{
+"name": "Emek",
+"ar": "إميك",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.005333,
+"lng": 29.193672
+},
+{
+"name": "Emek Kent Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sancaktepe",
+"lat": 41.003879,
+"lng": 29.199545
+},
+{
+"name": "Eyüp Sultan",
+"ar": "أيوب سلطان",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.984127,
+"lng": 29.225779
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.957679,
+"lng": 29.214312
+},
+{
+"name": "Hilal",
+"ar": "هلال",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.022375,
+"lng": 29.25177
+},
+{
+"name": "Kemal Türkler",
+"ar": null,
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.006994,
+"lng": 29.217651
+},
+{
+"name": "Meclis",
+"ar": null,
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.010412,
+"lng": 29.204878
+},
+{
+"name": "Merve",
+"ar": "ميرفي",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.006145,
+"lng": 29.240544
+},
+{
+"name": "Mevlana",
+"ar": "مولانا",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.012734,
+"lng": 29.259298
+},
+{
+"name": "Ortadağ",
+"ar": null,
+"kind": "microhood",
+"district": "Sancaktepe",
+"lat": 40.961279,
+"lng": 29.215363
+},
+{
+"name": "Osmangazi",
+"ar": "عصمان غازي",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.986513,
+"lng": 29.23598
+},
+{
+"name": "Paşaköy",
+"ar": null,
+"kind": "locality",
+"district": "Sancaktepe",
+"lat": 41.017826,
+"lng": 29.278295
+},
+{
+"name": "Safa",
+"ar": "سافا",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.008608,
+"lng": 29.245677
+},
+{
+"name": "Samandıra",
+"ar": "ساماندِرا",
+"kind": "microhood",
+"district": "Sancaktepe",
+"lat": 40.985521,
+"lng": 29.229601
+},
+{
+"name": "Samandıra Meydan",
+"ar": null,
+"kind": "microhood",
+"district": "Sancaktepe",
+"lat": 40.985819,
+"lng": 29.228815
+},
+{
+"name": "Sancaktepe",
+"ar": "سانجاكتيبي",
+"kind": "county",
+"district": "Sancaktepe",
+"lat": 40.99052,
+"lng": 29.228862
+},
+{
+"name": "Sarıgazi",
+"ar": null,
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.006958,
+"lng": 29.211214
+},
+{
+"name": "Veysel Karani",
+"ar": "فيصل كاراني",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 40.963315,
+"lng": 29.242283
+},
+{
+"name": "Yenidoğan",
+"ar": "يني دوغان",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.013189,
+"lng": 29.241696
+},
+{
+"name": "Yunus Emre",
+"ar": "يونس إمري",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.018175,
+"lng": 29.249504
+},
+{
+"name": "İnönü",
+"ar": "إنونو",
+"kind": "macrohood",
+"district": "Sancaktepe",
+"lat": 41.011293,
+"lng": 29.212255
+},
+{
+"name": "250. Yıl Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sarıyer",
+"lat": 41.102994,
+"lng": 29.023331
+},
+{
+"name": "Ayazağa",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.11575,
+"lng": 28.99856
+},
+{
+"name": "Ayazağa Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sarıyer",
+"lat": 41.115361,
+"lng": 28.998703
+},
+{
+"name": "Bahçeköy",
+"ar": null,
+"kind": "microhood",
+"district": "Sarıyer",
+"lat": 41.174584,
+"lng": 28.991246
+},
+{
+"name": "Bahçeköy Kemer",
+"ar": "كيمير",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.168997,
+"lng": 28.989673
+},
+{
+"name": "Bahçeköy Merkez",
+"ar": "باهتشيكوي ميركيز",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.179267,
+"lng": 28.991782
+},
+{
+"name": "Bahçeköy Yeni",
+"ar": "يني محالي باهتشيكوي",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.179138,
+"lng": 28.992829
+},
+{
+"name": "Bahçeköy Yeni Mahalle",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.179138,
+"lng": 28.992829
+},
+{
+"name": "Baltalimanı",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.095558,
+"lng": 29.052582
+},
+{
+"name": "Boyacıköy",
+"ar": null,
+"kind": "microhood",
+"district": "Sarıyer",
+"lat": 41.100989,
+"lng": 29.052873
+},
+{
+"name": "Büyükdere",
+"ar": "بيوك ديري",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.160249,
+"lng": 29.042146
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.147831,
+"lng": 29.034713
+},
+{
+"name": "Darüşşafaka",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.124717,
+"lng": 29.03509
+},
+{
+"name": "Demirciköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.234838,
+"lng": 29.055922
+},
+{
+"name": "Derbent",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.128502,
+"lng": 29.031167
+},
+{
+"name": "Emirgan",
+"ar": "اميرجان",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.103131,
+"lng": 29.053689
+},
+{
+"name": "Fatih Sultan Mehmet",
+"ar": "أف إس أم ماهلاسي",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.095747,
+"lng": 29.035438
+},
+{
+"name": "Ferahevler",
+"ar": "فراحإيفلار",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.129619,
+"lng": 29.044275
+},
+{
+"name": "Garipçe",
+"ar": null,
+"kind": "locality",
+"district": "Sarıyer",
+"lat": 41.214791,
+"lng": 29.10854
+},
+{
+"name": "Gümüşdere",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.236736,
+"lng": 28.985106
+},
+{
+"name": "Huzur",
+"ar": "هوزور",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.104967,
+"lng": 28.998336
+},
+{
+"name": "Kazım Karabekir Paşa",
+"ar": "كاظم كارابكير باشا",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.162616,
+"lng": 29.027866
+},
+{
+"name": "Kefeliköy",
+"ar": null,
+"kind": "microhood",
+"district": "Sarıyer",
+"lat": 41.153509,
+"lng": 29.03738
+},
+{
+"name": "Kireçburnu",
+"ar": "كيريتشبورنو",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.145974,
+"lng": 29.046525
+},
+{
+"name": "Kocataş",
+"ar": "كوجاتاش",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.16893,
+"lng": 29.03526
+},
+{
+"name": "Kumköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.245339,
+"lng": 29.037104
+},
+{
+"name": "Kumköy (Kilyos)",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.245339,
+"lng": 29.037104
+},
+{
+"name": "Kısırkaya",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.251854,
+"lng": 28.977451
+},
+{
+"name": "Maden",
+"ar": "معدن",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.1818,
+"lng": 29.037983
+},
+{
+"name": "Maslak",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.109999,
+"lng": 29.020591
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "neighborhood",
+"district": "Sarıyer",
+"lat": 41.171731,
+"lng": 29.051836
+},
+{
+"name": "PTT Evleri",
+"ar": "بي تي تي أيفلاري",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.157397,
+"lng": 29.022069
+},
+{
+"name": "Poligon",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.117034,
+"lng": 29.041331
+},
+{
+"name": "Pınar",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.113526,
+"lng": 29.032017
+},
+{
+"name": "Reşitpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.106881,
+"lng": 29.041115
+},
+{
+"name": "Rumelifeneri",
+"ar": null,
+"kind": "locality",
+"district": "Sarıyer",
+"lat": 41.233404,
+"lng": 29.110933
+},
+{
+"name": "Rumelihisarı",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.088594,
+"lng": 29.055163
+},
+{
+"name": "Rumelikavağı",
+"ar": "روميلي كافاغى",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.182472,
+"lng": 29.073413
+},
+{
+"name": "Sarıyer",
+"ar": "سارييير",
+"kind": "county",
+"district": "Sarıyer",
+"lat": 41.16858,
+"lng": 29.057262
+},
+{
+"name": "Sarıyer Merkez",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.169534,
+"lng": 29.055516
+},
+{
+"name": "Tarabya",
+"ar": "تارابيا",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.138574,
+"lng": 29.053042
+},
+{
+"name": "Uskumruköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.219877,
+"lng": 29.022463
+},
+{
+"name": "Yeni Mahalle",
+"ar": "يني محليي ساريير",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.172736,
+"lng": 29.060802
+},
+{
+"name": "Yeniköy",
+"ar": "يني كوي",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.123155,
+"lng": 29.070613
+},
+{
+"name": "Zekeriyaköy",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.196381,
+"lng": 29.0292
+},
+{
+"name": "Çamlıtepe",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.128502,
+"lng": 29.031167
+},
+{
+"name": "Çayırbaşı",
+"ar": "تشايير باشا",
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.15872,
+"lng": 29.0326
+},
+{
+"name": "İstinye",
+"ar": null,
+"kind": "macrohood",
+"district": "Sarıyer",
+"lat": 41.115051,
+"lng": 29.055486
+},
+{
+"name": "Akören",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.196175,
+"lng": 28.336208
+},
+{
+"name": "Alibey",
+"ar": "علي بي",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.073216,
+"lng": 28.250207
+},
+{
+"name": "Alipaşa",
+"ar": "علي باشا",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.111113,
+"lng": 28.221133
+},
+{
+"name": "Bekirli",
+"ar": "بيكيرلي",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.226886,
+"lng": 28.299281
+},
+{
+"name": "Beyciler",
+"ar": "بيجلر",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.235941,
+"lng": 28.115909
+},
+{
+"name": "Büyük Kılıçlı",
+"ar": "بيوك كلتشلى",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.163228,
+"lng": 28.190187
+},
+{
+"name": "Büyük Sinekli",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.224677,
+"lng": 28.210763
+},
+{
+"name": "Büyük Çavuşlu",
+"ar": "بيوك جافوسلو",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.23843,
+"lng": 28.060543
+},
+{
+"name": "Büyükçavuşlu",
+"ar": "بويوك تشافوشلو",
+"kind": "neighborhood",
+"district": "Silivri",
+"lat": 41.2251,
+"lng": 28.046784
+},
+{
+"name": "Büyükçavuşlu Kasaba Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.242565,
+"lng": 28.064254
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.069743,
+"lng": 28.261253
+},
+{
+"name": "Danamandıra",
+"ar": "دانا ماندِرا",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.307926,
+"lng": 28.242407
+},
+{
+"name": "Değirmenköy",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.098915,
+"lng": 28.007976
+},
+{
+"name": "Değirmenköy Fevzipaşa",
+"ar": "ديارمنكوي فوزي باشا",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.095693,
+"lng": 28.008119
+},
+{
+"name": "Değirmenköy İsmetpaşa",
+"ar": "ديغيرمينكوي إسميتباشا",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.102297,
+"lng": 28.011458
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.070705,
+"lng": 28.247869
+},
+{
+"name": "Fener",
+"ar": "فينير",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.150482,
+"lng": 28.236966
+},
+{
+"name": "Gazitepe",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.128601,
+"lng": 28.323416
+},
+{
+"name": "Gümüşyaka",
+"ar": "قوموشياكا",
+"kind": "neighborhood",
+"district": "Silivri",
+"lat": 41.059947,
+"lng": 28.02374
+},
+{
+"name": "Kadıköy",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.136646,
+"lng": 28.363672
+},
+{
+"name": "Kavaklı",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.092245,
+"lng": 28.332563
+},
+{
+"name": "Kavaklı Hürriyet",
+"ar": "كافاكلي حرييت",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.092394,
+"lng": 28.335627
+},
+{
+"name": "Kavaklı İstiklal",
+"ar": null,
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.091515,
+"lng": 28.32873
+},
+{
+"name": "Kurfallı",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.200897,
+"lng": 28.261278
+},
+{
+"name": "Küçük Kılıçlı",
+"ar": "كوتشوككيليتشي",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.131903,
+"lng": 28.205291
+},
+{
+"name": "Küçük Sinekli",
+"ar": "كوجوك سينيكلي",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.229173,
+"lng": 28.191577
+},
+{
+"name": "Kınalı",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.077402,
+"lng": 28.138367
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنان",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.085082,
+"lng": 28.240602
+},
+{
+"name": "Ortaköy",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.101814,
+"lng": 28.375131
+},
+{
+"name": "Piri Mehmet Paşa",
+"ar": "بيري محمد باشا",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.075487,
+"lng": 28.242642
+},
+{
+"name": "Sayalar",
+"ar": null,
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.316915,
+"lng": 28.175073
+},
+{
+"name": "Selimpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.054733,
+"lng": 28.36662
+},
+{
+"name": "Semizkumlar",
+"ar": "سيميزكوملار",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.074987,
+"lng": 28.174612
+},
+{
+"name": "Seymen",
+"ar": "سيّمين",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.15645,
+"lng": 28.170454
+},
+{
+"name": "Seymen Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.156368,
+"lng": 28.170385
+},
+{
+"name": "Silivri",
+"ar": "سلوري",
+"kind": "county",
+"district": "Silivri",
+"lat": 41.19791,
+"lng": 28.195709
+},
+{
+"name": "Yeni",
+"ar": null,
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.080786,
+"lng": 28.257317
+},
+{
+"name": "Yeni Mahalle",
+"ar": null,
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.080786,
+"lng": 28.257317
+},
+{
+"name": "Yolçatı",
+"ar": "يولجاتى",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.132469,
+"lng": 28.127191
+},
+{
+"name": "Çanta",
+"ar": null,
+"kind": "microhood",
+"district": "Silivri",
+"lat": 41.070321,
+"lng": 28.100445
+},
+{
+"name": "Çanta Balaban",
+"ar": "بلابان",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.079838,
+"lng": 28.08135
+},
+{
+"name": "Çanta Sancaktepe",
+"ar": "سانجاكتيبي",
+"kind": "macrohood",
+"district": "Silivri",
+"lat": 41.077446,
+"lng": 28.085155
+},
+{
+"name": "Çayırdere",
+"ar": "تشايدري",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.281857,
+"lng": 28.144777
+},
+{
+"name": "Çeltik",
+"ar": "جيلتيك",
+"kind": "locality",
+"district": "Silivri",
+"lat": 41.110078,
+"lng": 28.11918
+},
+{
+"name": "Abdurrahmangazi",
+"ar": "عبدالرحمن غازي",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.96873,
+"lng": 29.260566
+},
+{
+"name": "Adil",
+"ar": "عدل",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.977703,
+"lng": 29.263541
+},
+{
+"name": "Ahmet Yesevi",
+"ar": "أحمد يسفي",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.971291,
+"lng": 29.273628
+},
+{
+"name": "Akşemsettin",
+"ar": "أكشامسيتين",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.94778,
+"lng": 29.299405
+},
+{
+"name": "Battalgazi",
+"ar": "بتالغازي",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.978967,
+"lng": 29.269996
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.958347,
+"lng": 29.274547
+},
+{
+"name": "Hamidiye",
+"ar": "الحميدية",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.953655,
+"lng": 29.285281
+},
+{
+"name": "Hasanpaşa",
+"ar": "حسن باشا",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.968145,
+"lng": 29.250189
+},
+{
+"name": "Mecidiye",
+"ar": "مجدية",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.957529,
+"lng": 29.296574
+},
+{
+"name": "Mehmet Akif",
+"ar": "محمد عاكف",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.968107,
+"lng": 29.267687
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنان",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.995093,
+"lng": 29.2648
+},
+{
+"name": "Necip Fazıl",
+"ar": "نجيب فاضل",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.94141,
+"lng": 29.275252
+},
+{
+"name": "Orhangazi",
+"ar": "أورهانغازي",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.938555,
+"lng": 29.286972
+},
+{
+"name": "Sultanbeyli",
+"ar": "سلطان بيلي",
+"kind": "county",
+"district": "Sultanbeyli",
+"lat": 40.967024,
+"lng": 29.267131
+},
+{
+"name": "Sultanbeyli Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sultanbeyli",
+"lat": 40.967423,
+"lng": 29.265699
+},
+{
+"name": "Turgut Reis",
+"ar": "تورجوت رييس",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.964906,
+"lng": 29.277741
+},
+{
+"name": "Uzundere",
+"ar": null,
+"kind": "microhood",
+"district": "Sultanbeyli",
+"lat": 40.959189,
+"lng": 29.29589
+},
+{
+"name": "Yavuz Selim",
+"ar": "يفوز سليم",
+"kind": "macrohood",
+"district": "Sultanbeyli",
+"lat": 40.949399,
+"lng": 29.278486
+},
+{
+"name": "15 Temmuz Demokrasi ve Şehitler Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sultangazi",
+"lat": 41.104708,
+"lng": 28.862756
+},
+{
+"name": "50. Yıl",
+"ar": "ايليينجي يل",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.089883,
+"lng": 28.870192
+},
+{
+"name": "75. Yıl",
+"ar": null,
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.098314,
+"lng": 28.902305
+},
+{
+"name": "Cebeci",
+"ar": null,
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.122872,
+"lng": 28.879239
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.087488,
+"lng": 28.875977
+},
+{
+"name": "Esentepe",
+"ar": "إيسينتيبي",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.099194,
+"lng": 28.878856
+},
+{
+"name": "Eski Habipler",
+"ar": null,
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.13288,
+"lng": 28.831716
+},
+{
+"name": "Gazi",
+"ar": "غازي",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.103289,
+"lng": 28.897642
+},
+{
+"name": "Habibler",
+"ar": "حبيبلار",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.133131,
+"lng": 28.839027
+},
+{
+"name": "Habibler Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Sultangazi",
+"lat": 41.13274,
+"lng": 28.832283
+},
+{
+"name": "Malkoçoğlu",
+"ar": "مالكوتشو أوغلو",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.117013,
+"lng": 28.848638
+},
+{
+"name": "Sultangazi",
+"ar": "سلطان غازي",
+"kind": "county",
+"district": "Sultangazi",
+"lat": 41.104334,
+"lng": 28.861437
+},
+{
+"name": "Sultançiftliği",
+"ar": "سلطانتشيفتلغي",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.100394,
+"lng": 28.860903
+},
+{
+"name": "Uğur Mumcu",
+"ar": "أوغور مومجو",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.096848,
+"lng": 28.865172
+},
+{
+"name": "Yayla",
+"ar": "يايلا",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.147332,
+"lng": 28.855323
+},
+{
+"name": "Yunus Emre",
+"ar": "يونس إمري",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.097448,
+"lng": 28.891543
+},
+{
+"name": "Zübeyde Hanım",
+"ar": "زبيدة هانم",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.100278,
+"lng": 28.907478
+},
+{
+"name": "İsmetpaşa",
+"ar": "عصمت باشا",
+"kind": "macrohood",
+"district": "Sultangazi",
+"lat": 41.111598,
+"lng": 28.855827
+},
+{
+"name": "Akfırat",
+"ar": "أكفيرات",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.925184,
+"lng": 29.417775
+},
+{
+"name": "Anadolu",
+"ar": "أناضولو",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.906849,
+"lng": 29.375089
+},
+{
+"name": "Aydınlı",
+"ar": "ايدينلي",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.867227,
+"lng": 29.328067
+},
+{
+"name": "Aydıntepe",
+"ar": "أيدينتيبي",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.853276,
+"lng": 29.297684
+},
+{
+"name": "Cami",
+"ar": "جامع",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.81588,
+"lng": 29.305366
+},
+{
+"name": "Evliya Çelebi",
+"ar": "إيفيلياشلبي",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.842592,
+"lng": 29.298457
+},
+{
+"name": "Fatih",
+"ar": "فاتح",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.929832,
+"lng": 29.343362
+},
+{
+"name": "Mescit",
+"ar": "مسجد",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.895791,
+"lng": 29.353928
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنان",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.835214,
+"lng": 29.36315
+},
+{
+"name": "Orhanlı",
+"ar": "أورهانلي",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.894181,
+"lng": 29.356909
+},
+{
+"name": "Orta",
+"ar": "أورتا",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.902331,
+"lng": 29.378032
+},
+{
+"name": "Postane",
+"ar": "بوستاني",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.816859,
+"lng": 29.298028
+},
+{
+"name": "Tepeören",
+"ar": null,
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.909828,
+"lng": 29.389197
+},
+{
+"name": "Tuzla",
+"ar": "طوزله",
+"kind": "county",
+"district": "Tuzla",
+"lat": 40.816173,
+"lng": 29.303419
+},
+{
+"name": "Tuzla Sahil",
+"ar": null,
+"kind": "microhood",
+"district": "Tuzla",
+"lat": 40.815951,
+"lng": 29.300072
+},
+{
+"name": "Tören Alanı",
+"ar": null,
+"kind": "microhood",
+"district": "Tuzla",
+"lat": 40.814515,
+"lng": 29.304914
+},
+{
+"name": "Yayla",
+"ar": "يايلا",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.830657,
+"lng": 29.311073
+},
+{
+"name": "İstasyon",
+"ar": "استاسيون",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.827363,
+"lng": 29.321378
+},
+{
+"name": "İçmeler",
+"ar": "اتشميلار",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.849205,
+"lng": 29.305049
+},
+{
+"name": "Şifa",
+"ar": "شيفا",
+"kind": "macrohood",
+"district": "Tuzla",
+"lat": 40.82752,
+"lng": 29.356684
+},
+{
+"name": "Ambarlar",
+"ar": null,
+"kind": "microhood",
+"district": "Zeytinburnu",
+"lat": 41.008735,
+"lng": 28.903073
+},
+{
+"name": "Beştelsiz",
+"ar": "بشتيلسيز",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.999487,
+"lng": 28.904502
+},
+{
+"name": "Cevizlibağ",
+"ar": null,
+"kind": "microhood",
+"district": "Zeytinburnu",
+"lat": 41.015649,
+"lng": 28.907823
+},
+{
+"name": "Gökalp",
+"ar": "قوكالب",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.993493,
+"lng": 28.905468
+},
+{
+"name": "Kazlıçeşme",
+"ar": "كازليتشيشمي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.988112,
+"lng": 28.909346
+},
+{
+"name": "Maltepe",
+"ar": "مالتيبي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 41.027777,
+"lng": 28.909692
+},
+{
+"name": "Merkezefendi",
+"ar": "ميركيزيإفيندي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 41.014371,
+"lng": 28.918986
+},
+{
+"name": "Nuripaşa",
+"ar": "نوري باشا",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.988124,
+"lng": 28.902526
+},
+{
+"name": "Seyitnizam",
+"ar": "سيدنظام",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 41.006495,
+"lng": 28.908933
+},
+{
+"name": "Sümer",
+"ar": "سومير",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.986405,
+"lng": 28.895472
+},
+{
+"name": "Telsiz",
+"ar": "تيلسيز",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.999455,
+"lng": 28.912113
+},
+{
+"name": "Veliefendi",
+"ar": "فيليإيفيندي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.995942,
+"lng": 28.897893
+},
+{
+"name": "Yenidoğan",
+"ar": "ينيدوغان",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.988253,
+"lng": 28.904704
+},
+{
+"name": "Yeşiltepe",
+"ar": "يشيلتيبي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 40.991249,
+"lng": 28.902307
+},
+{
+"name": "Zeytinburnu",
+"ar": "زيتون بورنو",
+"kind": "county",
+"district": "Zeytinburnu",
+"lat": 40.989865,
+"lng": 28.903747
+},
+{
+"name": "Çırpıcı",
+"ar": "تشيربيجي",
+"kind": "macrohood",
+"district": "Zeytinburnu",
+"lat": 41.000225,
+"lng": 28.896244
+},
+{
+"name": "Akalan",
+"ar": "اكالان",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.257679,
+"lng": 28.419617
+},
+{
+"name": "Atatürk",
+"ar": null,
+"kind": "macrohood",
+"district": "Çatalca",
+"lat": 41.412154,
+"lng": 28.185183
+},
+{
+"name": "Aydınlar",
+"ar": "ايدِن لار",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.375065,
+"lng": 28.205531
+},
+{
+"name": "Bahşayiş",
+"ar": "باهشايش",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.111266,
+"lng": 28.540792
+},
+{
+"name": "Başak",
+"ar": "باشاك",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.332478,
+"lng": 28.444862
+},
+{
+"name": "Belgrat",
+"ar": "بيلغرات",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.378427,
+"lng": 28.384048
+},
+{
+"name": "Binkılıç",
+"ar": "بينكلِج",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.413624,
+"lng": 28.185537
+},
+{
+"name": "Celep",
+"ar": "جيليب كوي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.365407,
+"lng": 28.499759
+},
+{
+"name": "Celepköy",
+"ar": null,
+"kind": "neighborhood",
+"district": "Çatalca",
+"lat": 41.365407,
+"lng": 28.499759
+},
+{
+"name": "Cumhuriyet Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Çatalca",
+"lat": 41.143732,
+"lng": 28.460736
+},
+{
+"name": "Dağyenice",
+"ar": "داغيّنجي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.273354,
+"lng": 28.482552
+},
+{
+"name": "Elbasan",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.139164,
+"lng": 28.415209
+},
+{
+"name": "Fatih",
+"ar": null,
+"kind": "macrohood",
+"district": "Çatalca",
+"lat": 41.413669,
+"lng": 28.188297
+},
+{
+"name": "Ferhatpaşa",
+"ar": null,
+"kind": "macrohood",
+"district": "Çatalca",
+"lat": 41.141659,
+"lng": 28.463054
+},
+{
+"name": "Gökçeali",
+"ar": "غوكجي ألي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.20112,
+"lng": 28.443521
+},
+{
+"name": "Gümüşpınar",
+"ar": "كوموش بِنار",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.314438,
+"lng": 28.285694
+},
+{
+"name": "Hallaçlı",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.320428,
+"lng": 28.100004
+},
+{
+"name": "Hisarbeyli",
+"ar": "هيسار بيّلي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.368565,
+"lng": 28.474049
+},
+{
+"name": "Kabakça",
+"ar": "كاباكجا",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.22846,
+"lng": 28.369591
+},
+{
+"name": "Kaleiçi",
+"ar": null,
+"kind": "macrohood",
+"district": "Çatalca",
+"lat": 41.14452,
+"lng": 28.458221
+},
+{
+"name": "Kalfa",
+"ar": "كالفا كوري",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.289814,
+"lng": 28.437193
+},
+{
+"name": "Karacaköy",
+"ar": "كاراكا كوي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.40225,
+"lng": 28.381668
+},
+{
+"name": "Karacaköy Merkez",
+"ar": null,
+"kind": "neighborhood",
+"district": "Çatalca",
+"lat": 41.40225,
+"lng": 28.381668
+},
+{
+"name": "Karamandere",
+"ar": "كارامانديرى",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.376106,
+"lng": 28.3065
+},
+{
+"name": "Kestanelik",
+"ar": "كيستانى ليك",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.235188,
+"lng": 28.495035
+},
+{
+"name": "Kızılcaali",
+"ar": "كيزيلجألي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.23623,
+"lng": 28.559404
+},
+{
+"name": "Muratbey",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.095697,
+"lng": 28.493027
+},
+{
+"name": "Muratbey Merkez",
+"ar": null,
+"kind": "neighborhood",
+"district": "Çatalca",
+"lat": 41.095783,
+"lng": 28.493608
+},
+{
+"name": "Nakkaş",
+"ar": "ناكّاش",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.187286,
+"lng": 28.556106
+},
+{
+"name": "Oklalı",
+"ar": "اوكل ألى",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.224525,
+"lng": 28.475758
+},
+{
+"name": "Ormanlı",
+"ar": "اورمانلى",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.392712,
+"lng": 28.453407
+},
+{
+"name": "Ovayenice",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.100868,
+"lng": 28.419697
+},
+{
+"name": "Subaşı",
+"ar": "شوبأسى",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.226772,
+"lng": 28.458469
+},
+{
+"name": "Yalıköy",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.477085,
+"lng": 28.296103
+},
+{
+"name": "Yaylacık",
+"ar": "ياي لاجِك",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.357117,
+"lng": 28.219895
+},
+{
+"name": "Yazlık",
+"ar": "يازلِك",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.293289,
+"lng": 28.518435
+},
+{
+"name": "Çakıl",
+"ar": null,
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.124771,
+"lng": 28.448528
+},
+{
+"name": "Çanakça",
+"ar": "جاناكجا",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.245892,
+"lng": 28.49407
+},
+{
+"name": "Çatalca",
+"ar": "جتالجة",
+"kind": "county",
+"district": "Çatalca",
+"lat": 41.319577,
+"lng": 28.413797
+},
+{
+"name": "Çiftlikköy",
+"ar": "جيفتليك كوي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.340626,
+"lng": 28.407293
+},
+{
+"name": "Örcünlü",
+"ar": "اورجونلو",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.223648,
+"lng": 28.523932
+},
+{
+"name": "Örencik",
+"ar": "اورينجيك",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.329559,
+"lng": 28.482586
+},
+{
+"name": "İhsaniye",
+"ar": "اهسانيّة",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.254476,
+"lng": 28.358587
+},
+{
+"name": "İnceğiz",
+"ar": "إنسيغيز",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.185901,
+"lng": 28.403509
+},
+{
+"name": "İzzettin",
+"ar": "ايزيتّين كوي",
+"kind": "locality",
+"district": "Çatalca",
+"lat": 41.176704,
+"lng": 28.503924
+},
+{
+"name": "Alemdağ",
+"ar": "أليمداغ",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.049693,
+"lng": 29.237004
+},
+{
+"name": "Aydınlar",
+"ar": "آيدينلار",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.017369,
+"lng": 29.230441
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.022797,
+"lng": 29.224459
+},
+{
+"name": "Ekşioğlu",
+"ar": "إكشيأوغلو",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.030133,
+"lng": 29.239491
+},
+{
+"name": "Güngören",
+"ar": "قونقورين",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.026871,
+"lng": 29.220149
+},
+{
+"name": "Hamidiye",
+"ar": "حمدية",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.026863,
+"lng": 29.18851
+},
+{
+"name": "Hüseyinli",
+"ar": "هوسينلي",
+"kind": "locality",
+"district": "Çekmeköy",
+"lat": 41.122304,
+"lng": 29.292764
+},
+{
+"name": "Kirazlıdere",
+"ar": "كيرازليديري",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.019753,
+"lng": 29.216081
+},
+{
+"name": "Koçullu",
+"ar": null,
+"kind": "locality",
+"district": "Çekmeköy",
+"lat": 41.077287,
+"lng": 29.348507
+},
+{
+"name": "Mehmet Akif",
+"ar": "محمد عاكف",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.020825,
+"lng": 29.185831
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.036909,
+"lng": 29.177109
+},
+{
+"name": "Mimar Sinan",
+"ar": null,
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.032758,
+"lng": 29.175097
+},
+{
+"name": "Nişantepe",
+"ar": "نيشانتيبي",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.040895,
+"lng": 29.26561
+},
+{
+"name": "Reşadiye",
+"ar": null,
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.078464,
+"lng": 29.254966
+},
+{
+"name": "Soğukpınar",
+"ar": "سوغوكبينار",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.024699,
+"lng": 29.234024
+},
+{
+"name": "Sultançiftliği",
+"ar": "سلطانتشيفتليي",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.033147,
+"lng": 29.223646
+},
+{
+"name": "Sırapınar",
+"ar": null,
+"kind": "locality",
+"district": "Çekmeköy",
+"lat": 41.101765,
+"lng": 29.328174
+},
+{
+"name": "Taşdelen",
+"ar": "تاشديلان",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.031185,
+"lng": 29.231131
+},
+{
+"name": "Çamlık",
+"ar": null,
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.017222,
+"lng": 29.193114
+},
+{
+"name": "Çatalmeşe",
+"ar": "تشاتالميشري",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.050156,
+"lng": 29.243863
+},
+{
+"name": "Çekmeköy",
+"ar": "شكمة كوي",
+"kind": "county",
+"district": "Çekmeköy",
+"lat": 41.035158,
+"lng": 29.173915
+},
+{
+"name": "Ömerli",
+"ar": "اومرلي",
+"kind": "macrohood",
+"district": "Çekmeköy",
+"lat": 41.077004,
+"lng": 29.330393
+},
+{
+"name": "Şahinbey",
+"ar": null,
+"kind": "microhood",
+"district": "Çekmeköy",
+"lat": 41.021349,
+"lng": 29.193051
+},
+{
+"name": "Adem Yavuz",
+"ar": "آدم يافوز",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.019737,
+"lng": 29.155592
+},
+{
+"name": "Altınşehir",
+"ar": "آلتنشهير",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.013967,
+"lng": 29.142543
+},
+{
+"name": "Armağanevler",
+"ar": "أرماغانإيفلار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.018148,
+"lng": 29.115596
+},
+{
+"name": "Atakent",
+"ar": "أتاكنت",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.020712,
+"lng": 29.108735
+},
+{
+"name": "Atatürk",
+"ar": "أتاتورك",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.025269,
+"lng": 29.09201
+},
+{
+"name": "Aşağı Dudullu",
+"ar": "أشاغي دودولو",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.019058,
+"lng": 29.163442
+},
+{
+"name": "Cemil Meriç",
+"ar": "جميل مريش",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.020055,
+"lng": 29.14259
+},
+{
+"name": "Dudullu",
+"ar": null,
+"kind": "microhood",
+"district": "Ümraniye",
+"lat": 41.016369,
+"lng": 29.163551
+},
+{
+"name": "Dudullu OSB",
+"ar": null,
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.00086,
+"lng": 29.16578
+},
+{
+"name": "Dumlupınar",
+"ar": "دوملوبينار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.049046,
+"lng": 29.094224
+},
+{
+"name": "Elmalıkent",
+"ar": "إلماليكنت",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.035266,
+"lng": 29.097731
+},
+{
+"name": "Esenevler",
+"ar": "إيسينإيفلار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.012188,
+"lng": 29.092247
+},
+{
+"name": "Esenkent",
+"ar": "إيسينكينت",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.005215,
+"lng": 29.183004
+},
+{
+"name": "Esenşehir",
+"ar": "ايسينشيهير",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.008828,
+"lng": 29.167283
+},
+{
+"name": "Fatih Sultan Mehmet",
+"ar": "فاتح سولطان أحمد",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.024964,
+"lng": 29.122599
+},
+{
+"name": "Finanskent",
+"ar": null,
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.001366,
+"lng": 29.113475
+},
+{
+"name": "Hekimbaşı",
+"ar": "حكيم باشا",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.059559,
+"lng": 29.097907
+},
+{
+"name": "Huzur",
+"ar": "هوزور",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.026469,
+"lng": 29.161273
+},
+{
+"name": "Ihlamurkuyu",
+"ar": "إهلاموركويو",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.019124,
+"lng": 29.135189
+},
+{
+"name": "Kazım Karabekir",
+"ar": "كازم كارابيكير",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.039155,
+"lng": 29.102567
+},
+{
+"name": "Madenler",
+"ar": "معدنلار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.012306,
+"lng": 29.187047
+},
+{
+"name": "Mehmet Akif",
+"ar": "محمد أكيف",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.007466,
+"lng": 29.137987
+},
+{
+"name": "Namık Kemal",
+"ar": "ناميك كمال",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.021101,
+"lng": 29.091952
+},
+{
+"name": "Necip Fazıl",
+"ar": null,
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.017507,
+"lng": 29.17528
+},
+{
+"name": "Parseller",
+"ar": "بارسيلار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.025695,
+"lng": 29.156907
+},
+{
+"name": "Site",
+"ar": null,
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.009655,
+"lng": 29.117487
+},
+{
+"name": "Tantavi",
+"ar": "تنتافي",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.030535,
+"lng": 29.08702
+},
+{
+"name": "Tatlısu",
+"ar": "تاتلِى سو",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.004237,
+"lng": 29.133964
+},
+{
+"name": "Tepeüstü",
+"ar": "تيبيؤستو",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.016809,
+"lng": 29.131364
+},
+{
+"name": "Topağacı",
+"ar": "توبأغاجي",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.047647,
+"lng": 29.101498
+},
+{
+"name": "Yamanevler",
+"ar": "يمنإيفلار",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.026289,
+"lng": 29.101753
+},
+{
+"name": "Yukarı Dudullu",
+"ar": "يوكاري دودولو",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.011068,
+"lng": 29.152573
+},
+{
+"name": "Çakmak",
+"ar": "تشاكماك",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.014262,
+"lng": 29.128439
+},
+{
+"name": "Çamlık",
+"ar": "تشاملك",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.003261,
+"lng": 29.124335
+},
+{
+"name": "Ümraniye",
+"ar": "عمرانية",
+"kind": "county",
+"district": "Ümraniye",
+"lat": 41.025636,
+"lng": 29.096305
+},
+{
+"name": "Ümraniye 15 Temmuz Şehitler Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Ümraniye",
+"lat": 41.024599,
+"lng": 29.091719
+},
+{
+"name": "İnkılap",
+"ar": "إنقلاب",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.033066,
+"lng": 29.105891
+},
+{
+"name": "İstanbul Finans Merkezi",
+"ar": null,
+"kind": "neighborhood",
+"district": "Ümraniye",
+"lat": 41.001623,
+"lng": 29.109724
+},
+{
+"name": "İstiklal",
+"ar": "إستقلال",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.023539,
+"lng": 29.101752
+},
+{
+"name": "Şerifali",
+"ar": "شريفالي",
+"kind": "macrohood",
+"district": "Ümraniye",
+"lat": 41.000472,
+"lng": 29.1458
+},
+{
+"name": "Acıbadem",
+"ar": null,
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.006233,
+"lng": 29.052894
+},
+{
+"name": "Ahmediye",
+"ar": "أحمدية",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.01849,
+"lng": 29.016439
+},
+{
+"name": "Altunizade",
+"ar": "آلتونيزادي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.018351,
+"lng": 29.044244
+},
+{
+"name": "Aziz Mahmut Hüdayi",
+"ar": "عزيز محمود هودايي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.022494,
+"lng": 29.011705
+},
+{
+"name": "Bahçelievler",
+"ar": "باهتشي إفلار",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.053384,
+"lng": 29.07971
+},
+{
+"name": "Barbaros",
+"ar": "برباروس",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.012698,
+"lng": 29.031529
+},
+{
+"name": "Bağlarbaşı",
+"ar": null,
+"kind": "microhood",
+"district": "Üsküdar",
+"lat": 41.020521,
+"lng": 29.034612
+},
+{
+"name": "Beylerbeyi",
+"ar": "بيلاربيي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.041793,
+"lng": 29.046546
+},
+{
+"name": "Bulgurlu",
+"ar": "بلقورلو",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.018331,
+"lng": 29.079324
+},
+{
+"name": "Burhaniye",
+"ar": "برهانيي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.02872,
+"lng": 29.052767
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.01088,
+"lng": 29.080759
+},
+{
+"name": "Ferah",
+"ar": "فيراح",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.032996,
+"lng": 29.072434
+},
+{
+"name": "Fıstıkağacı",
+"ar": null,
+"kind": "microhood",
+"district": "Üsküdar",
+"lat": 41.029715,
+"lng": 29.028201
+},
+{
+"name": "Güzeltepe",
+"ar": "قوزيل تيبي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.049861,
+"lng": 29.069938
+},
+{
+"name": "Kandilli",
+"ar": "قانديللي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.07261,
+"lng": 29.057699
+},
+{
+"name": "Kirazlıtepe",
+"ar": "كيرازليتيبي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.039161,
+"lng": 29.061563
+},
+{
+"name": "Kuleli",
+"ar": "كوليلي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.059283,
+"lng": 29.058913
+},
+{
+"name": "Kuzguncuk",
+"ar": "كوزكونجوك",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.03216,
+"lng": 29.036026
+},
+{
+"name": "Küplüce",
+"ar": "كوبلوجي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.034939,
+"lng": 29.056506
+},
+{
+"name": "Küçük Çamlıca",
+"ar": null,
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.015111,
+"lng": 29.064057
+},
+{
+"name": "Küçüksu",
+"ar": "كوتشوكسو",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.065641,
+"lng": 29.070935
+},
+{
+"name": "Küçükçamlıca",
+"ar": "كوتشوكتشاملجا",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.015111,
+"lng": 29.064057
+},
+{
+"name": "Kısıklı",
+"ar": "كسيكلي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.024911,
+"lng": 29.071085
+},
+{
+"name": "Libadiye",
+"ar": null,
+"kind": "microhood",
+"district": "Üsküdar",
+"lat": 41.014345,
+"lng": 29.073987
+},
+{
+"name": "Mehmet Akif Ersoy",
+"ar": "أحمد عاكف إرسوي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.041315,
+"lng": 29.071714
+},
+{
+"name": "Mimar Sinan",
+"ar": "معمار سنان",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.023607,
+"lng": 29.018414
+},
+{
+"name": "Muratreis",
+"ar": "مراد رييس",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.021979,
+"lng": 29.02961
+},
+{
+"name": "Salacak",
+"ar": "سالاجاك",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.01663,
+"lng": 29.011821
+},
+{
+"name": "Selami Ali",
+"ar": "سلامي علي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.025509,
+"lng": 29.029078
+},
+{
+"name": "Selimiye",
+"ar": "سليميي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.005842,
+"lng": 29.017748
+},
+{
+"name": "Sultantepe",
+"ar": "سلطانتيبي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.028837,
+"lng": 29.021781
+},
+{
+"name": "Valide-i Atik",
+"ar": "فاليدياتك",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.018479,
+"lng": 29.027025
+},
+{
+"name": "Validebağ",
+"ar": null,
+"kind": "microhood",
+"district": "Üsküdar",
+"lat": 41.01062,
+"lng": 29.045353
+},
+{
+"name": "Vaniköy",
+"ar": null,
+"kind": "microhood",
+"district": "Üsküdar",
+"lat": 41.062041,
+"lng": 29.053939
+},
+{
+"name": "Yavuztürk",
+"ar": "يافوزتورك",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.041238,
+"lng": 29.084927
+},
+{
+"name": "Zeynep Kamil",
+"ar": "زينب كمال",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.015098,
+"lng": 29.021384
+},
+{
+"name": "Çengelköy",
+"ar": "تشينكيل كوي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.050918,
+"lng": 29.053802
+},
+{
+"name": "Ünalan",
+"ar": "أونالان",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.001911,
+"lng": 29.064935
+},
+{
+"name": "Üsküdar",
+"ar": "أسكدار",
+"kind": "county",
+"district": "Üsküdar",
+"lat": 41.02655,
+"lng": 29.015132
+},
+{
+"name": "İcadiye",
+"ar": "إجاديي",
+"kind": "macrohood",
+"district": "Üsküdar",
+"lat": 41.028607,
+"lng": 29.034119
+},
+{
+"name": "Ahmetli",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.146116,
+"lng": 29.577684
+},
+{
+"name": "Akçakese",
+"ar": "أكجا كيسي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.142642,
+"lng": 29.718435
+},
+{
+"name": "Alacalı",
+"ar": "ألاجالِى",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.184952,
+"lng": 29.457851
+},
+{
+"name": "Artvinler",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.069738,
+"lng": 29.460835
+},
+{
+"name": "Avcıkoru",
+"ar": "أفجى كورو",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.120241,
+"lng": 29.413947
+},
+{
+"name": "Ağaçdere",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.040279,
+"lng": 29.706234
+},
+{
+"name": "Ağva",
+"ar": "أغفا",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.138056,
+"lng": 29.856667
+},
+{
+"name": "Ağva Merkez",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.138056,
+"lng": 29.856667
+},
+{
+"name": "Ağva Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şile",
+"lat": 41.138957,
+"lng": 29.854506
+},
+{
+"name": "Balibey",
+"ar": "باليبي",
+"kind": "macrohood",
+"district": "Şile",
+"lat": 41.170939,
+"lng": 29.630339
+},
+{
+"name": "Bozgoca",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.141599,
+"lng": 29.775227
+},
+{
+"name": "Bucaklı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.117376,
+"lng": 29.890795
+},
+{
+"name": "Büyük Aşağı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.118558,
+"lng": 29.873593
+},
+{
+"name": "Bıçkıdere",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.07016,
+"lng": 29.474415
+},
+{
+"name": "Darlık",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.042969,
+"lng": 29.574676
+},
+{
+"name": "Davutlu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.102407,
+"lng": 29.79065
+},
+{
+"name": "Demircili",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.036389,
+"lng": 29.650771
+},
+{
+"name": "Denizli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.091764,
+"lng": 29.789462
+},
+{
+"name": "Değirmen Çayırı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 40.978237,
+"lng": 29.665927
+},
+{
+"name": "Değirmençayırı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 40.978021,
+"lng": 29.662076
+},
+{
+"name": "Dikbucaklı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.126817,
+"lng": 29.868292
+},
+{
+"name": "Doğancılı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.192477,
+"lng": 29.439503
+},
+{
+"name": "Edeyli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.085918,
+"lng": 29.82517
+},
+{
+"name": "Embeyli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.08033,
+"lng": 29.800525
+},
+{
+"name": "Erenler",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.117444,
+"lng": 29.566399
+},
+{
+"name": "Esenceli",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.053787,
+"lng": 29.392412
+},
+{
+"name": "Evrenli",
+"ar": "ايفرنلي",
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.101716,
+"lng": 29.762112
+},
+{
+"name": "Ezili",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 40.996095,
+"lng": 29.645882
+},
+{
+"name": "Geredeli",
+"ar": "كيريدلي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.094664,
+"lng": 29.862305
+},
+{
+"name": "Gökmaşlı",
+"ar": "كوك ماسلى",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.097841,
+"lng": 29.804489
+},
+{
+"name": "Göksu",
+"ar": "كوكسو",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.079148,
+"lng": 29.775257
+},
+{
+"name": "Göçe",
+"ar": "كوجي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.10752,
+"lng": 29.85322
+},
+{
+"name": "Göçe Yeniköy",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.116321,
+"lng": 29.849252
+},
+{
+"name": "Hacı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.086047,
+"lng": 29.877512
+},
+{
+"name": "Hacı Kasım",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.178504,
+"lng": 29.609562
+},
+{
+"name": "Hacıkasım",
+"ar": "حجي كاسم",
+"kind": "macrohood",
+"district": "Şile",
+"lat": 41.178504,
+"lng": 29.609562
+},
+{
+"name": "Hacıllı",
+"ar": "هاجيلى",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.045479,
+"lng": 29.769446
+},
+{
+"name": "Hacımustafa",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.094829,
+"lng": 29.841185
+},
+{
+"name": "Haliloğlu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.088829,
+"lng": 29.854338
+},
+{
+"name": "Hallı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.058812,
+"lng": 29.652368
+},
+{
+"name": "Hamitli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.136876,
+"lng": 29.799868
+},
+{
+"name": "Hasanlı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.018068,
+"lng": 29.66488
+},
+{
+"name": "Hatipler",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.094004,
+"lng": 29.87174
+},
+{
+"name": "Kabakoz",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.144225,
+"lng": 29.688731
+},
+{
+"name": "Kadıköy",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.110086,
+"lng": 29.904812
+},
+{
+"name": "Kalealtı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.120675,
+"lng": 29.507499
+},
+{
+"name": "Kalem",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.087923,
+"lng": 29.845205
+},
+{
+"name": "Karabeyli",
+"ar": "كارابيّلي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.105362,
+"lng": 29.734
+},
+{
+"name": "Karaca",
+"ar": "كاراكا",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.151335,
+"lng": 29.769297
+},
+{
+"name": "Karacaköy",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.151335,
+"lng": 29.769297
+},
+{
+"name": "Karakiraz",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.178679,
+"lng": 29.349037
+},
+{
+"name": "Karamandere",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.137421,
+"lng": 29.590057
+},
+{
+"name": "Kemalli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.100353,
+"lng": 29.766822
+},
+{
+"name": "Keramettin",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.092419,
+"lng": 29.880645
+},
+{
+"name": "Kervansaray",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.072013,
+"lng": 29.453233
+},
+{
+"name": "Koltu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.105378,
+"lng": 29.833647
+},
+{
+"name": "Korucu",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.122966,
+"lng": 29.568171
+},
+{
+"name": "Kumbaba",
+"ar": "كومبابا",
+"kind": "macrohood",
+"district": "Şile",
+"lat": 41.166034,
+"lng": 29.581111
+},
+{
+"name": "Kumca",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 40.980745,
+"lng": 29.677562
+},
+{
+"name": "Kurfallı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.133468,
+"lng": 29.825704
+},
+{
+"name": "Kurna",
+"ar": "كورنا",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.195678,
+"lng": 29.364822
+},
+{
+"name": "Kömürlük",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.079368,
+"lng": 29.436768
+},
+{
+"name": "Kılıçlar",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.109737,
+"lng": 29.84391
+},
+{
+"name": "Kızılca",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.155083,
+"lng": 29.539887
+},
+{
+"name": "Kızılcaköy",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.155083,
+"lng": 29.539887
+},
+{
+"name": "Manşar",
+"ar": "مانشار",
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.115243,
+"lng": 29.741193
+},
+{
+"name": "Meşrutiyet",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.158806,
+"lng": 29.562439
+},
+{
+"name": "Oruçoğlu",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.062778,
+"lng": 29.489167
+},
+{
+"name": "Osmanköy",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.081332,
+"lng": 29.730814
+},
+{
+"name": "Ovacık",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.119023,
+"lng": 29.618122
+},
+{
+"name": "Sahilköy",
+"ar": "ساهيل كوي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.201856,
+"lng": 29.413787
+},
+{
+"name": "Sarıkavak",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.025919,
+"lng": 29.64908
+},
+{
+"name": "Satmazlı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.12923,
+"lng": 29.556829
+},
+{
+"name": "Sinekli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.076602,
+"lng": 29.670725
+},
+{
+"name": "Sofular",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.172778,
+"lng": 29.494167
+},
+{
+"name": "Sortullu",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.069372,
+"lng": 29.735683
+},
+{
+"name": "Soğullar",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.141006,
+"lng": 29.79214
+},
+{
+"name": "Soğullu",
+"ar": "سوغللو",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.095516,
+"lng": 29.821445
+},
+{
+"name": "Sungurlu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.079091,
+"lng": 29.867177
+},
+{
+"name": "Sığıllı",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.086224,
+"lng": 29.782682
+},
+{
+"name": "Teke",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.06764,
+"lng": 29.662644
+},
+{
+"name": "Ubeyli",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.100156,
+"lng": 29.782829
+},
+{
+"name": "Ulupelit",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.087231,
+"lng": 29.51486
+},
+{
+"name": "Yaka",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 40.991955,
+"lng": 29.653442
+},
+{
+"name": "Yakuplu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.131745,
+"lng": 29.841442
+},
+{
+"name": "Yaylalı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.092882,
+"lng": 29.67205
+},
+{
+"name": "Yazımanayır",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.068767,
+"lng": 29.684862
+},
+{
+"name": "Yeniköy",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.122939,
+"lng": 29.650967
+},
+{
+"name": "Yeşilvadi",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.123056,
+"lng": 29.475732
+},
+{
+"name": "Yumuşak",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.077119,
+"lng": 29.880516
+},
+{
+"name": "Çataklı",
+"ar": "جاتاكلى",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.074556,
+"lng": 29.799534
+},
+{
+"name": "Çavuş",
+"ar": "تشافوش",
+"kind": "macrohood",
+"district": "Şile",
+"lat": 41.163375,
+"lng": 29.607551
+},
+{
+"name": "Çayırbaşı",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.150843,
+"lng": 29.649612
+},
+{
+"name": "Çelebi",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.095688,
+"lng": 29.905857
+},
+{
+"name": "Çengilli",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.004983,
+"lng": 29.671413
+},
+{
+"name": "Örcünlü",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 40.985154,
+"lng": 29.656038
+},
+{
+"name": "Üvezli",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.11453,
+"lng": 29.44495
+},
+{
+"name": "İhsanoğlu",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şile",
+"lat": 41.090508,
+"lng": 29.808788
+},
+{
+"name": "İmrendere",
+"ar": null,
+"kind": "locality",
+"district": "Şile",
+"lat": 41.142136,
+"lng": 29.598705
+},
+{
+"name": "İmrenli",
+"ar": "أمرينلي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.146246,
+"lng": 29.739024
+},
+{
+"name": "İsaköy",
+"ar": "اساكوي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.108208,
+"lng": 29.823936
+},
+{
+"name": "Şile",
+"ar": "شيلا",
+"kind": "county",
+"district": "Şile",
+"lat": 41.174407,
+"lng": 29.612522
+},
+{
+"name": "Şile Demokrasi Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şile",
+"lat": 41.177602,
+"lng": 29.612846
+},
+{
+"name": "Şile Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şile",
+"lat": 41.175576,
+"lng": 29.60466
+},
+{
+"name": "Şuayipli",
+"ar": "شويابيلي",
+"kind": "locality",
+"district": "Şile",
+"lat": 41.133808,
+"lng": 29.802081
+},
+{
+"name": "19 Mayıs",
+"ar": "اوندوكوز ماييز",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.059865,
+"lng": 28.991444
+},
+{
+"name": "Bomonti",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.058542,
+"lng": 28.981145
+},
+{
+"name": "Bozkurt",
+"ar": "بوزكورت",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.049899,
+"lng": 28.984135
+},
+{
+"name": "Cumhuriyet",
+"ar": "جمهورييت",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.055686,
+"lng": 28.981893
+},
+{
+"name": "Duatepe",
+"ar": "دعاءتيبي",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.053418,
+"lng": 28.980791
+},
+{
+"name": "Ergenekon",
+"ar": "ارقينيكون",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.04898,
+"lng": 28.986406
+},
+{
+"name": "Esentepe",
+"ar": "ايسينتيبي",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.070774,
+"lng": 29.010812
+},
+{
+"name": "Eskişehir",
+"ar": "اسكيشهير",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.045237,
+"lng": 28.980852
+},
+{
+"name": "Feriköy",
+"ar": "فيريكوي",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.049085,
+"lng": 28.97941
+},
+{
+"name": "Fulya",
+"ar": "فوليا",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.058389,
+"lng": 28.997936
+},
+{
+"name": "Gülbahar",
+"ar": "قولباهار",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.072051,
+"lng": 29.000066
+},
+{
+"name": "Halaskargazi",
+"ar": "هالاسكارقازي",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.051484,
+"lng": 28.988848
+},
+{
+"name": "Halide Edip Adıvar",
+"ar": "هاليدي ايديب اديفار",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.061652,
+"lng": 28.977054
+},
+{
+"name": "Halil Rıfat Paşa",
+"ar": "خليل رأفت باشا",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.057535,
+"lng": 28.968705
+},
+{
+"name": "Harbiye",
+"ar": "حربية",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.045238,
+"lng": 28.991014
+},
+{
+"name": "Inönü",
+"ar": "إنونو",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.043874,
+"lng": 28.984403
+},
+{
+"name": "Kaptanpaşa",
+"ar": "قبطان باشا",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.065241,
+"lng": 28.972787
+},
+{
+"name": "Kurtuluş",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.047608,
+"lng": 28.980742
+},
+{
+"name": "Kuştepe",
+"ar": "كوشتيبي",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.071982,
+"lng": 28.990967
+},
+{
+"name": "Mahmut Şevket Paşa",
+"ar": "محمود شوكت باشا",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.052502,
+"lng": 28.965487
+},
+{
+"name": "Mecidiyeköy",
+"ar": "مجدييكوي",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.070042,
+"lng": 28.996253
+},
+{
+"name": "Mecidiyeköy Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.066466,
+"lng": 28.995354
+},
+{
+"name": "Merkez",
+"ar": "ميركيز",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.063406,
+"lng": 28.984527
+},
+{
+"name": "Meşrutiyet",
+"ar": null,
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.054875,
+"lng": 28.991224
+},
+{
+"name": "Nişantaşı",
+"ar": "نيشانتشى",
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.051687,
+"lng": 28.991696
+},
+{
+"name": "Okmeydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.062381,
+"lng": 28.969916
+},
+{
+"name": "Osmanbey",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.061071,
+"lng": 28.989007
+},
+{
+"name": "Pangaltı",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.04766,
+"lng": 28.985968
+},
+{
+"name": "Paşa",
+"ar": "باشا",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.054032,
+"lng": 28.972912
+},
+{
+"name": "Taşkışla",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.04112,
+"lng": 28.989101
+},
+{
+"name": "Teşvikiye",
+"ar": "تشويكيّة",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.051937,
+"lng": 28.996637
+},
+{
+"name": "Yayla",
+"ar": "يايلا",
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.048398,
+"lng": 28.975396
+},
+{
+"name": "Zincirlikuyu",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.067348,
+"lng": 29.011416
+},
+{
+"name": "İnönü",
+"ar": null,
+"kind": "macrohood",
+"district": "Şişli",
+"lat": 41.043874,
+"lng": 28.984403
+},
+{
+"name": "İzzetpaşa",
+"ar": "عزت باشا",
+"kind": "neighborhood",
+"district": "Şişli",
+"lat": 41.069325,
+"lng": 28.986319
+},
+{
+"name": "Şişli",
+"ar": "شيشلي",
+"kind": "county",
+"district": "Şişli",
+"lat": 41.063789,
+"lng": 28.983164
+},
+{
+"name": "Şişli Meydanı",
+"ar": null,
+"kind": "microhood",
+"district": "Şişli",
+"lat": 41.061015,
+"lng": 28.987577
+}
+]

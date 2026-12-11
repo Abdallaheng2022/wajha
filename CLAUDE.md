@@ -77,7 +77,10 @@ infra/db/                    # مخطط قاعدة البيانات وبيانا
     بلا ساعات عمل = «غير معروفة» (`has_hours`)، لا «مغلق».
     الأماكن العامة (جوامع، صيدليات بلا علامة): مجموعة `brands.kind='public'` لكل نوع (`groupPublicPlaces`)،
     كل مكان فرع فيها باسمه. لا يمكن المطالبة بها، وتُستورد في نفس الاستعلام (الاستيراد يخفي ما غاب عن اللقطة).
-14. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
+14. **الأحياء** (`localities`، `npm run import-localities`): أسماء من Overture divisions في `infra/areas/istanbul-areas.json`
+    (يُعاد توليده بـ `fetch_overture.py`). المطابقة متسامحة: مفاتيح بلا مسافات + كتابة عربية تلقائية (`trToArabic`)
+    + هيكل الحروف الساكنة (`arabicSkeleton`: حريات = حرييت). اختيار حيّ في الواجهة يجعله موقع المستخدم.
+15. **البحث:** Meilisearch للمطابقة والترتيب، وPostgreSQL للحقول الحيّة. إن تعطّل Meilisearch
     يجب أن يبقى البحث يعمل عبر fallback. بعد تعديل فرع استدعِ `enqueueMeiliSync(ids)` و`bumpCacheVersion("search")`.
 
 ## قواعد الـ Frontend
